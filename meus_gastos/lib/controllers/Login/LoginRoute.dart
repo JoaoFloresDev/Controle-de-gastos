@@ -7,11 +7,16 @@ import 'package:meus_gastos/controllers/Purchase/ProModal.dart';
 import 'package:meus_gastos/controllers/Purchase/ProModalAndroid.dart';
 import 'package:meus_gastos/designSystem/ImplDS.dart';
 import 'package:meus_gastos/l10n/app_localizations.dart';
+import 'package:meus_gastos/services/AnalyticsService.dart';
 import 'package:meus_gastos/services/ProManeger.dart';
 import 'package:provider/provider.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 class LoginRoute {
+  /// Cloud sync/backup is the paid feature behind every paywall opened from here.
+  static const String _gateFeature = 'cloud_sync';
+  static const String _gateSource = 'gate_$_gateFeature';
+
   void loginScrean(
     BuildContext context,
     LoginViewModel viewModel,
@@ -22,6 +27,7 @@ class LoginRoute {
     // de abrir a tela de login bloqueada.
     if (!proViewModel.isPro) {
       FocusScope.of(context).unfocus();
+      AnalyticsService().premiumGateHit(_gateFeature);
       _showProModal(context, proViewModel);
       return;
     }
@@ -48,6 +54,7 @@ class LoginRoute {
                 },
                 isPro: proViewModel.isPro,
                 showProModal: (context) {
+                  AnalyticsService().premiumGateHit(_gateFeature);
                   _showProModal(context, proViewModel);
                 },
                 showSyncModel: () async {
@@ -71,6 +78,7 @@ class LoginRoute {
         if (Platform.isIOS || Platform.isMacOS) {
           return ProModal(
             isLoading: false,
+            source: _gateSource,
             onSubscriptionPurchased: () {
               proViewModel.checkUserProStatus();
             },
@@ -78,6 +86,7 @@ class LoginRoute {
         } else {
           return ProModalAndroid(
             isLoading: false,
+            source: _gateSource,
             onSubscriptionPurchased: () {
               proViewModel.checkUserProStatus();
             },

@@ -150,9 +150,23 @@ class _Exportexcelscreen extends State<Exportexcelscreen> {
   }
 
 
+  /// Analytics id of the selected format; the segment keys are UI values.
+  String get _formatId {
+    switch (_selectedFormat) {
+      case 'Excel':
+        return 'excel';
+      case 'PDF':
+        return 'pdf';
+      case 'Texto':
+        return 'text';
+      default:
+        return 'unknown';
+    }
+  }
+
   //mark - Share Data
   Future<void> _shareData() async {
-    AnalyticsService().exportShared(_selectedFormat);
+    AnalyticsService().shareTapped(kind: 'expenses', format: _formatId);
     AnalyticsService().featureUsed('export', source: 'tab');
     setState(() {
       _isLoadingShare = true;

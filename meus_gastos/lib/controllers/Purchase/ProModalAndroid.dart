@@ -9,10 +9,14 @@ class ProModalAndroid extends StatefulWidget {
   final bool isLoading;
   final VoidCallback onSubscriptionPurchased;
 
+  /// Where the paywall was opened from: `onboarding`, `settings` or `gate_<feature>`.
+  final String source;
+
   const ProModalAndroid({
     super.key,
     required this.isLoading,
     required this.onSubscriptionPurchased,
+    required this.source,
   });
 
   @override
@@ -42,13 +46,18 @@ class _ProModalAndroidState extends State<ProModalAndroid> {
   late bool isMonthlyPro;
   bool isLoadingPrice = true;
 
+  /// The restore on open is automatic; only a tap on "Restore" is a user restore.
+  bool _restoreRequested = false;
+  final Set<String> _restoredLogged = {};
+
   final String YearlyProKey = "yearly.pro";
   final String monthlyProKey = 'monthly.pro';
 
   @override
   void initState() {
     super.initState();
-    AnalyticsService().paywallViewed('pro_modal');
+    AnalyticsService().logScreen('paywall');
+    AnalyticsService().paywallShown(source: widget.source, placement: 'pro_modal_android');
     updateProStatus();
 
     _inAppPurchase.purchaseStream.listen((list) {
@@ -104,9 +113,10 @@ class _ProModalAndroidState extends State<ProModalAndroid> {
       if ((purchase.status == PurchaseStatus.restored) ||
           (purchase.status == PurchaseStatus.purchased)) {
         if (purchase.status == PurchaseStatus.purchased) {
-          AnalyticsService().purchaseCompleted(purchase.productID);
-        } else {
-          AnalyticsService().purchaseRestored();
+          AnalyticsService().purchaseCompleted(purchase.productID,
+              period: _periodOf(purchase.productID), source: widget.source);
+        } else if (_restoreRequested && _restoredLogged.add(purchase.productID)) {
+          AnalyticsService().purchaseRestored(purchase.productID);
         }
         // Identificar produto comprado
         if (_storeProductIds[0] == purchase.productID) {
@@ -235,7 +245,10 @@ Widget build(BuildContext context) {
                   ),
                   const SizedBox(height: 15),
                   TextButton(
-                    onPressed: _restorePurchases,
+                    onPressed: () {
+                      _restoreRequested = true;
+                      _restorePurchases();
+                    },
                     child: Text(
                       AppLocalizations.of(context)!.restorePurchases,
                       style: const TextStyle(
@@ -284,8 +297,15 @@ Widget build(BuildContext context) {
   );
 }
 
+  String _periodOf(String productId) {
+    if (productId == _storeProductIds[0]) return 'monthly';
+    if (productId == _storeProductIds[1]) return 'yearly';
+    return 'unknown';
+  }
+
   Future<void> _buySubscription(String productId) async {
-    AnalyticsService().purchaseStarted(productId);
+    AnalyticsService().purchaseStarted(productId,
+        period: _periodOf(productId), source: widget.source);
     setState(() {
       loadingPurchases.add(productId);
     });

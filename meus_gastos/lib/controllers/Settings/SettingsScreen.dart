@@ -14,6 +14,7 @@ import 'package:meus_gastos/controllers/RecurrentExpense/RecurrentExpenseScreen.
 import 'package:meus_gastos/designSystem/Constants/AppColors.dart';
 import 'package:meus_gastos/l10n/app_localizations.dart';
 import 'package:meus_gastos/AppInfo.dart';
+import 'package:meus_gastos/services/AnalyticsService.dart';
 import 'package:meus_gastos/services/ProManeger.dart';
 import 'package:in_app_review/in_app_review.dart';
 import 'package:provider/provider.dart';
@@ -97,7 +98,7 @@ class SettingsScreenCompact extends StatelessWidget {
     return Padding(
       padding: const EdgeInsets.fromLTRB(16, 4, 16, 12),
       child: GestureDetector(
-        onTap: () => _showProModal(context),
+        onTap: () => _showProModal(context, source: 'settings'),
         child: Container(
           padding: const EdgeInsets.all(16),
           decoration: BoxDecoration(
@@ -597,6 +598,7 @@ class SettingsScreenCompact extends StatelessWidget {
   }
 
   void _showPremiumAlert(BuildContext context, ProManeger proManeger) {
+    AnalyticsService().premiumGateHit('cloud_sync');
     showCupertinoDialog(
       context: context,
       builder: (ctx) => CupertinoAlertDialog(
@@ -607,7 +609,7 @@ class SettingsScreenCompact extends StatelessWidget {
             child: Text(AppLocalizations.of(context)!.ok),
             onPressed: () {
               Navigator.of(ctx).pop();
-              _showProModal(context);
+              _showProModal(context, source: 'gate_cloud_sync');
             },
           ),
         ],
@@ -615,7 +617,8 @@ class SettingsScreenCompact extends StatelessWidget {
     );
   }
 
-  void _showProModal(BuildContext context) {
+  /// [source]: `settings` (the Pro card) or `gate_cloud_sync` (backup row).
+  void _showProModal(BuildContext context, {required String source}) {
     ProManeger proViewModel = context.read<ProManeger>();
     showModalBottomSheet(
       context: context,
@@ -624,6 +627,7 @@ class SettingsScreenCompact extends StatelessWidget {
         if (Platform.isIOS || Platform.isMacOS) {
           return ProModal(
             isLoading: false,
+            source: source,
             onSubscriptionPurchased: () {
               proViewModel.checkUserProStatus();
             },
@@ -632,6 +636,7 @@ class SettingsScreenCompact extends StatelessWidget {
           return SizedBox(
               child: ProModalAndroid(
             isLoading: false,
+            source: source,
             onSubscriptionPurchased: () {
               proViewModel.checkUserProStatus();
             },

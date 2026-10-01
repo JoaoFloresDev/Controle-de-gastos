@@ -6,6 +6,7 @@ import 'package:meus_gastos/controllers/Purchase/ProModal.dart';
 import 'package:meus_gastos/controllers/Purchase/ProModalAndroid.dart';
 import 'package:meus_gastos/designSystem/ImplDS.dart';
 import 'package:meus_gastos/l10n/app_localizations.dart';
+import 'package:meus_gastos/services/AnalyticsService.dart';
 import 'package:meus_gastos/services/ProManeger.dart';
 import 'package:provider/provider.dart';
 import 'LoginRoute.dart';
@@ -79,6 +80,7 @@ class LoginButtonScrean extends StatelessWidget {
   }
 
   void _showPremiumAlert(BuildContext context, ProManeger proManeger) {
+    AnalyticsService().premiumGateHit('cloud_sync');
     showCupertinoDialog(
       context: context,
       builder: (ctx) => CupertinoAlertDialog(
@@ -111,6 +113,7 @@ class LoginButtonScrean extends StatelessWidget {
         if (Platform.isIOS || Platform.isMacOS) {
           return ProModal(
             isLoading: false,
+            source: 'gate_cloud_sync',
             onSubscriptionPurchased: () {
               proManeger.checkUserProStatus();
             },
@@ -119,6 +122,7 @@ class LoginButtonScrean extends StatelessWidget {
           return SizedBox(
             child: ProModalAndroid(
               isLoading: false,
+              source: 'gate_cloud_sync',
               onSubscriptionPurchased: () {
                 proManeger.checkUserProStatus();
               },

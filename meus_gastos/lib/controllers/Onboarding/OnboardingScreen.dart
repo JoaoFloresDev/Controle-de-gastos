@@ -17,11 +17,14 @@ class OnboardingScreen extends StatefulWidget {
 }
 
 class _OnboardingPage {
+  /// Analytics `step_name`: stable across versions, never the localized title.
+  final String stepName;
   final String heroAsset;
   final String Function(AppLocalizations) title;
   final String Function(AppLocalizations) description;
 
   const _OnboardingPage({
+    required this.stepName,
     required this.heroAsset,
     required this.title,
     required this.description,
@@ -30,20 +33,27 @@ class _OnboardingPage {
 
 class _OnboardingScreenState extends State<OnboardingScreen> {
   final PageController _controller = PageController();
+  /// Bump when the steps change, so funnels split by onboarding version.
+  static const String _onboardingVersion = '1';
+
   int _currentPage = 0;
+  final DateTime _shownAt = DateTime.now();
 
   static final List<_OnboardingPage> _pages = [
     _OnboardingPage(
+      stepName: 'feature_1',
       heroAsset: 'assets/onboarding/hero_track.png',
       title: (l) => l.onboardingTrackTitle,
       description: (l) => l.onboardingTrackDesc,
     ),
     _OnboardingPage(
+      stepName: 'feature_2',
       heroAsset: 'assets/onboarding/hero_charts.png',
       title: (l) => l.onboardingChartsTitle,
       description: (l) => l.onboardingChartsDesc,
     ),
     _OnboardingPage(
+      stepName: 'feature_3',
       heroAsset: 'assets/onboarding/hero_goals.png',
       title: (l) => l.onboardingGoalsTitle,
       description: (l) => l.onboardingGoalsDesc,
@@ -53,8 +63,14 @@ class _OnboardingScreenState extends State<OnboardingScreen> {
   @override
   void initState() {
     super.initState();
-    AnalyticsService().onboardingStarted();
-    AnalyticsService().onboardingStepViewed(0);
+    AnalyticsService().logScreen('onboarding');
+    AnalyticsService().setUserProperty('onboarding_version', _onboardingVersion);
+    _logStepViewed(0);
+  }
+
+  void _logStepViewed(int index) {
+    if (index < 0 || index >= _pages.length) return;
+    AnalyticsService().onboardingStepViewed(index + 1, _pages[index].stepName);
   }
 
   @override
@@ -72,7 +88,10 @@ class _OnboardingScreenState extends State<OnboardingScreen> {
   void _next() {
     HapticFeedback.lightImpact();
     if (_currentPage == _pages.length - 1) {
-      AnalyticsService().onboardingCompleted();
+      AnalyticsService().onboardingCompleted(
+        steps: _pages.length,
+        seconds: DateTime.now().difference(_shownAt).inSeconds,
+      );
       _persistAndFinish();
     } else {
       _controller.nextPage(
@@ -83,7 +102,7 @@ class _OnboardingScreenState extends State<OnboardingScreen> {
   }
 
   void _skip() {
-    AnalyticsService().onboardingSkipped(_currentPage);
+    AnalyticsService().onboardingSkipped(_currentPage + 1);
     _persistAndFinish();
   }
 
@@ -119,7 +138,7 @@ class _OnboardingScreenState extends State<OnboardingScreen> {
                 itemCount: _pages.length,
                 onPageChanged: (index) {
                   setState(() => _currentPage = index);
-                  AnalyticsService().onboardingStepViewed(index);
+                  _logStepViewed(index);
                 },
                 itemBuilder: (context, index) {
                   final page = _pages[index];

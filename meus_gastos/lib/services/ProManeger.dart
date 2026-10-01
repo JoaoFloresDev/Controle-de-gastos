@@ -1,4 +1,5 @@
 import 'package:flutter/foundation.dart';
+import 'package:meus_gastos/services/AnalyticsService.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 class ProManeger extends ChangeNotifier {
@@ -11,6 +12,7 @@ class ProManeger extends ChangeNotifier {
     bool isYearlyPro = prefs.getBool('yearly.pro') ?? false;
     bool isMonthlyPro = prefs.getBool('monthly.pro') ?? false;
     _isPro = isYearlyPro || isMonthlyPro;
+    AnalyticsService().setPremium(_isPro);
     notifyListeners();
     return isYearlyPro || isMonthlyPro;
   }
@@ -19,6 +21,7 @@ class ProManeger extends ChangeNotifier {
     final prefs = await SharedPreferences.getInstance();
     prefs.setBool(keyTypePro, newProState);
     _isPro = newProState;
+    AnalyticsService().setPremium(_isPro);
     notifyListeners();
   }
 }

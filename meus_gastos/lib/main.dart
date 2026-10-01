@@ -76,6 +76,7 @@ void main() async {
     await WidgetBridge.init();
   } catch (_) {}
   final prefs = await SharedPreferences.getInstance();
+  AnalyticsService().resolveInstallDate(prefs);
   final hasSeenOnboarding =
       prefs.getBool(OnboardingScreen.hasSeenKey) ?? false;
   runApp(
@@ -164,6 +165,7 @@ class _RootGateState extends State<RootGate> {
       CupertinoPageRoute(
         builder: (routeContext) => ProModal(
           isLoading: false,
+          source: 'onboarding',
           onSubscriptionPurchased: () => _goHome(routeContext),
           onClose: () => _goHome(routeContext),
         ),
@@ -285,6 +287,7 @@ class MyHomePageState extends State<MyHomePage> with TickerProviderStateMixin {
     setState(() => selectedTab = index);
     if (index >= 0 && index < _tabScreenNames.length) {
       AnalyticsService().logScreen(_tabScreenNames[index]);
+      AnalyticsService().tabViewed(_tabScreenNames[index]);
     }
     if (!_isDesktop) HapticFeedback.lightImpact();
   }

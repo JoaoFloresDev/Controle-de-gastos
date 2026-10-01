@@ -1,4 +1,5 @@
 import 'dart:async';
+import 'dart:convert';
 import 'package:url_launcher/url_launcher.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 import 'package:flutter/cupertino.dart';
@@ -17,10 +18,15 @@ class ProModal extends StatefulWidget {
   /// Called when the user dismisses the paywall. Defaults to popping the route.
   final VoidCallback? onClose;
 
+  /// Where the paywall was opened from: `onboarding`, `settings` or `gate_<feature>`.
+  /// Travels with every paywall and purchase event.
+  final String source;
+
   const ProModal({
     super.key,
     required this.isLoading,
     required this.onSubscriptionPurchased,
+    required this.source,
     this.onClose,
   });
 
@@ -46,10 +52,23 @@ class _ProModalState extends State<ProModal> {
   late InAppPurchase _inAppPurchase;
   StreamSubscription<List<PurchaseDetails>>? _purchaseSubscription;
 
+  // MARK: - Analytics state
+  static const String _placement = 'pro_modal';
+  final DateTime _shownAt = DateTime.now();
+  final Map<String, ProductDetails> _productsById = {};
+
+  /// A purchase or restore closed the paywall, so leaving it is not a dismissal.
+  bool _settled = false;
+
+  /// The restore on open is automatic; only a tap on "Restore" is a user restore.
+  bool _restoreRequested = false;
+  final Set<String> _restoredLogged = {};
+
   @override
   void initState() {
     super.initState();
-    AnalyticsService().paywallViewed('pro_modal');
+    AnalyticsService().logScreen('paywall');
+    AnalyticsService().paywallShown(source: widget.source, placement: _placement);
     _inAppPurchase = InAppPurchase.instance;
     _purchaseSubscription = _inAppPurchase.purchaseStream.listen(
       _listenToPurchaseUpdated,
@@ -66,6 +85,12 @@ class _ProModalState extends State<ProModal> {
   @override
   void dispose() {
     _purchaseSubscription?.cancel();
+    if (!_settled) {
+      AnalyticsService().paywallDismissed(
+        source: widget.source,
+        seconds: DateTime.now().difference(_shownAt).inSeconds,
+      );
+    }
     super.dispose();
   }
 
@@ -85,10 +110,10 @@ class _ProModalState extends State<ProModal> {
       if (purchaseDetails.status == PurchaseStatus.purchased ||
           purchaseDetails.status == PurchaseStatus.restored) {
         if (purchaseDetails.status == PurchaseStatus.purchased) {
-          AnalyticsService().purchaseCompleted(purchaseDetails.productID,
-              period: _periodOf(purchaseDetails.productID));
-        } else {
-          AnalyticsService().purchaseRestored();
+          _logPurchaseSuccess(purchaseDetails);
+        } else if (_restoreRequested &&
+            _restoredLogged.add(purchaseDetails.productID)) {
+          AnalyticsService().purchaseRestored(purchaseDetails.productID);
         }
         _deliverProduct(purchaseDetails);
         isPurchaseUpdated = true;
@@ -100,11 +125,12 @@ class _ProModalState extends State<ProModal> {
         }
       } else if (purchaseDetails.status == PurchaseStatus.error) {
         AnalyticsService().purchaseAbandoned(purchaseDetails.productID, 'failed',
-            errorCode: purchaseDetails.error?.code);
+            errorCode: purchaseDetails.error?.code, source: widget.source);
       } else if (purchaseDetails.status == PurchaseStatus.canceled) {
-        // The user closed the App Store sheet. Before this branch the cancel
-        // logged nothing, so abandonment at the sheet was invisible in GA4.
-        AnalyticsService().purchaseAbandoned(purchaseDetails.productID, 'cancelled');
+        // StoreKit 1 only; with StoreKit 2 a cancel is thrown by
+        // buyNonConsumable (see _purchaseNotCompleted).
+        AnalyticsService().purchaseAbandoned(purchaseDetails.productID, 'cancelled',
+            source: widget.source);
       }
       // StoreKit reports every purchase as `pending` (purchasing) before the outcome,
       // so pending is neither an abandonment nor a reason to drop the spinner.
@@ -117,6 +143,7 @@ class _ProModalState extends State<ProModal> {
     }
 
     if (isPurchaseUpdated) {
+      _settled = true;
       widget.onSubscriptionPurchased();
     }
     if (!mounted) return;
@@ -170,6 +197,9 @@ class _ProModalState extends State<ProModal> {
       return;
     }
 
+    for (final product in response.productDetails) {
+      _productsById[product.id] = product;
+    }
     setState(() {
       yearlyProductDetails = response.productDetails
           .firstWhere((product) => product.id == yearlyProId);
@@ -209,20 +239,46 @@ class _ProModalState extends State<ProModal> {
     }
 
     final purchaseParam = PurchaseParam(productDetails: response.productDetails.first);
+    _productsById[productId] = response.productDetails.first;
     // Logged here, right before the App Store sheet is requested: a tap that dies
     // earlier is not a purchase attempt the user saw.
-    AnalyticsService().purchaseStarted(productId, period: _periodOf(productId));
+    AnalyticsService().purchaseStarted(productId,
+        period: _periodOf(productId), source: widget.source);
     try {
       await InAppPurchase.instance.buyNonConsumable(purchaseParam: purchaseParam);
+    } on PlatformException catch (e) {
+      _purchaseNotCompleted(productId, e.code);
     } catch (e) {
-      _purchaseUnavailable(productId, e is PlatformException ? e.code : e.runtimeType.toString());
+      _purchaseUnavailable(productId, e.runtimeType.toString());
     }
+  }
+
+  /// With StoreKit 2 (the plugin default) a cancelled or pending purchase never
+  /// reaches `purchaseStream`: `buyNonConsumable` throws with these codes instead.
+  /// Neither is an error to show the user.
+  void _purchaseNotCompleted(String productId, String code) {
+    final String? reason = switch (code) {
+      'storekit2_purchase_cancelled' => 'cancelled',
+      'storekit2_purchase_pending' => 'pending',
+      _ => null,
+    };
+    if (reason == null) {
+      _purchaseUnavailable(productId, code);
+      return;
+    }
+    AnalyticsService().purchaseAbandoned(productId, reason, source: widget.source);
+    if (!mounted) return;
+    setState(() {
+      loadingPurchases.remove(productId);
+    });
   }
 
   /// The tap could not reach the App Store sheet. Before, this path removed the
   /// spinner and did nothing else — the user saw no reason and GA4 saw no event.
   void _purchaseUnavailable(String productId, String errorCode) {
-    AnalyticsService().purchaseAbandoned(productId, 'failed', errorCode: errorCode);
+    AnalyticsService().purchaseAbandoned(productId, 'failed',
+        errorCode: errorCode, source: widget.source);
+    AnalyticsService().errorShown(errorCode, screen: 'paywall');
     if (!mounted) return;
     setState(() {
       loadingPurchases.remove(productId);
@@ -249,8 +305,58 @@ class _ProModalState extends State<ProModal> {
     return 'unknown';
   }
 
+  // MARK: - Analytics
+
+  void _logPurchaseSuccess(PurchaseDetails purchase) {
+    final product = _productsById[purchase.productID];
+    AnalyticsService().purchaseCompleted(
+      purchase.productID,
+      period: _periodOf(purchase.productID),
+      source: widget.source,
+      trial: _isFreeTrial(purchase),
+      value: product?.rawPrice,
+      currency: product?.currencyCode,
+    );
+  }
+
+  /// Reads the StoreKit 2 transaction JSON the plugin hands back in
+  /// `localVerificationData`. `offerType` 1 is an introductory offer;
+  /// `offerDiscountType` says whether it was a free trial (older payloads lack it,
+  /// then a zero price is the tell). Null when the payload can't be read, so the
+  /// event omits `trial` instead of guessing.
+  bool? _isFreeTrial(PurchaseDetails purchase) {
+    try {
+      final decoded = jsonDecode(purchase.verificationData.localVerificationData);
+      if (decoded is! Map) return null;
+      if (decoded['productId'] == null && decoded['transactionId'] == null) {
+        return null;
+      }
+      final offerType = decoded['offerType'];
+      if (offerType == null) return false;
+      if (offerType.toString() != '1') return false;
+      final discount = decoded['offerDiscountType'];
+      if (discount != null) return discount.toString() == 'FREE_TRIAL';
+      final price = decoded['price'];
+      return price is num && price == 0;
+    } catch (_) {
+      return null;
+    }
+  }
+
+  void _selectPlan(String productId) {
+    if (productId == selectedPlanId) return;
+    setState(() => selectedPlanId = productId);
+    AnalyticsService().planSelected(productId,
+        period: _periodOf(productId), source: widget.source);
+  }
+
   Future<void> _restorePurchases() async {
     await InAppPurchase.instance.restorePurchases();
+  }
+
+  Future<void> _userRestorePurchases() async {
+    _restoreRequested = true;
+    await _restorePurchases();
   }
 
   bool get _isPro => isYearlyPro || isMonthlyPro;
@@ -432,7 +538,7 @@ class _ProModalState extends State<ProModal> {
               child: Row(
                 mainAxisAlignment: MainAxisAlignment.center,
                 children: [
-                  _buildFooterLink(l.restorePurchases, _restorePurchases),
+                  _buildFooterLink(l.restorePurchases, _userRestorePurchases),
                   _footerDot(),
                   _buildFooterLink(
                     l.privacyPolicy,
@@ -565,7 +671,7 @@ class _ProModalState extends State<ProModal> {
     final bool isSelected = selectedPlanId == productId;
 
     return GestureDetector(
-      onTap: () => setState(() => selectedPlanId = productId),
+      onTap: () => _selectPlan(productId),
       child: AnimatedContainer(
         duration: const Duration(milliseconds: 200),
         padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 16),
