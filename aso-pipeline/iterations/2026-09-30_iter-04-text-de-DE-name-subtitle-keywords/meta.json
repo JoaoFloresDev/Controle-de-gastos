@@ -217,7 +217,12 @@
       "reason": "Manter as 40 posicoes <=#50 enquanto elas trazem trafego (21 casal, 9 compartilhados, 7 do, 3 planilha — todas MISMATCH).",
       "trade_off_aceito": "A promessa de casal segue viva no SUBTITLE sem a feature existir (CardModel sem campo de pessoa; todo path do Firestore e .collection(userId)). Aceito conscientemente: risco de nota no unico locale com massa de avaliacao (BR, 18 ratings, 37% das instalacoes) e risco de App Review 2.3.1 por descrever funcao inexistente.",
       "reabrir_B_quando": "(1) a nota do BR virar o gargalo MEDIDO (nao suposto), ou (2) o app ganhar modo casal de verdade. Se B entrar, entra inteira — tirar casal e manter compartilhados e a pior das tres opcoes.",
-      "nota_de_procedencia": "A variante A nao existia mais em disco nem em git (a pasta da iteracao e untracked). As strings vieram da mensagem do coordenador e foram conferidas contra 4 restricoes independentes do composition_rationale.md: len=98 (\"sobraram 2 chars na hipotese com casal\"), 1 aposta unica (\"pt-BR A ficou com 1\"), unico token removido vs live = contas (\"duplicata exata do NAME\"), e subtitle identico ao \"Antes (vivo)\" registrado na §2."
+      "nota_de_procedencia": "A variante A nao existia mais em disco nem em git (a pasta da iteracao e untracked). As strings vieram da mensagem do coordenador e foram conferidas contra 4 restricoes independentes do composition_rationale.md: len=98 (\"sobraram 2 chars na hipotese com casal\"), 1 aposta unica (\"pt-BR A ficou com 1\"), unico token removido vs live = contas (\"duplicata exata do NAME\"), e subtitle identico ao \"Antes (vivo)\" registrado na §2.",
+      "reaffirmed": {
+        "date": "2026-10-01",
+        "decision": "KEEP — deixa como está, não mexe",
+        "context": "Reafirmado depois de ver o volume oficial da Apple (termos de casal em finanças abaixo do corte; 'casal' sozinho = 52 em Lifestyle) e o gate do app novo de casais (NO-GO). Variante sem casal segue guardada em proposed/metadata/pt-BR__sem-casal/, sem gatilho automático de reabertura."
+      }
     },
     "excel_keyword": {
       "decision": "MANTER excel. Nenhum campo mudou por causa disso; e registro.",
