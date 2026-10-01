@@ -783,4 +783,8 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String get startFreeTrial => 'Start free trial';
+
+  @override
+  String get purchaseUnavailable =>
+      'Impossible de joindre l\'App Store. Vérifiez votre connexion et réessayez.';
 }

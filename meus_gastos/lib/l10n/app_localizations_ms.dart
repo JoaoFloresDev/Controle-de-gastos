@@ -782,4 +782,8 @@ class AppLocalizationsMs extends AppLocalizations {
 
   @override
   String get startFreeTrial => 'Mulakan percubaan percuma';
+
+  @override
+  String get purchaseUnavailable =>
+      'Tidak dapat menyambung ke App Store. Semak sambungan anda dan cuba lagi.';
 }

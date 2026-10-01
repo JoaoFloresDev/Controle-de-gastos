@@ -3,6 +3,7 @@ import 'package:url_launcher/url_launcher.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 import 'package:flutter/cupertino.dart';
 import 'package:flutter/material.dart';
+import 'package:flutter/services.dart';
 import 'package:meus_gastos/designSystem/ImplDS.dart';
 import 'package:in_app_purchase/in_app_purchase.dart';
 import 'package:intl/intl.dart';
@@ -78,12 +79,14 @@ class _ProModalState extends State<ProModal> {
 
   void _listenToPurchaseUpdated(List<PurchaseDetails> purchaseDetailsList) {
     bool isPurchaseUpdated = false;
+    final Set<String> settledProductIds = {};
 
     for (var purchaseDetails in purchaseDetailsList) {
       if (purchaseDetails.status == PurchaseStatus.purchased ||
           purchaseDetails.status == PurchaseStatus.restored) {
         if (purchaseDetails.status == PurchaseStatus.purchased) {
-          AnalyticsService().purchaseCompleted(purchaseDetails.productID);
+          AnalyticsService().purchaseCompleted(purchaseDetails.productID,
+              period: _periodOf(purchaseDetails.productID));
         } else {
           AnalyticsService().purchaseRestored();
         }
@@ -96,7 +99,17 @@ class _ProModalState extends State<ProModal> {
           saveIsPremiummonthly();
         }
       } else if (purchaseDetails.status == PurchaseStatus.error) {
-        AnalyticsService().purchaseFailed(purchaseDetails.productID);
+        AnalyticsService().purchaseAbandoned(purchaseDetails.productID, 'failed',
+            errorCode: purchaseDetails.error?.code);
+      } else if (purchaseDetails.status == PurchaseStatus.canceled) {
+        // The user closed the App Store sheet. Before this branch the cancel
+        // logged nothing, so abandonment at the sheet was invisible in GA4.
+        AnalyticsService().purchaseAbandoned(purchaseDetails.productID, 'cancelled');
+      }
+      // StoreKit reports every purchase as `pending` (purchasing) before the outcome,
+      // so pending is neither an abandonment nor a reason to drop the spinner.
+      if (purchaseDetails.status != PurchaseStatus.pending) {
+        settledProductIds.add(purchaseDetails.productID);
       }
       if (purchaseDetails.pendingCompletePurchase) {
         InAppPurchase.instance.completePurchase(purchaseDetails);
@@ -106,8 +119,9 @@ class _ProModalState extends State<ProModal> {
     if (isPurchaseUpdated) {
       widget.onSubscriptionPurchased();
     }
+    if (!mounted) return;
     setState(() {
-      loadingPurchases.clear();
+      loadingPurchases.removeAll(settledProductIds);
     });
   }
 
@@ -173,31 +187,66 @@ class _ProModalState extends State<ProModal> {
     return format.format(price);
   }
 
+  // MARK: - Purchase flow
+
   Future<void> _buySubscription(String productId) async {
-    AnalyticsService().purchaseStarted(productId);
+    if (loadingPurchases.contains(productId)) return;
     setState(() {
       loadingPurchases.add(productId);
     });
 
     final bool available = await InAppPurchase.instance.isAvailable();
     if (!available) {
-      setState(() {
-        loadingPurchases.remove(productId);
-      });
+      _purchaseUnavailable(productId, 'store_unavailable');
       return;
     }
 
     final ProductDetailsResponse response =
         await InAppPurchase.instance.queryProductDetails({productId});
-    if (response.error == null && response.productDetails.isNotEmpty) {
-      final productDetails = response.productDetails.first;
-      final purchaseParam = PurchaseParam(productDetails: productDetails);
-      InAppPurchase.instance.buyNonConsumable(purchaseParam: purchaseParam);
-    } else {
-      setState(() {
-        loadingPurchases.remove(productId);
-      });
+    if (response.error != null || response.productDetails.isEmpty) {
+      _purchaseUnavailable(productId, response.error?.code ?? 'product_not_found');
+      return;
     }
+
+    final purchaseParam = PurchaseParam(productDetails: response.productDetails.first);
+    // Logged here, right before the App Store sheet is requested: a tap that dies
+    // earlier is not a purchase attempt the user saw.
+    AnalyticsService().purchaseStarted(productId, period: _periodOf(productId));
+    try {
+      await InAppPurchase.instance.buyNonConsumable(purchaseParam: purchaseParam);
+    } catch (e) {
+      _purchaseUnavailable(productId, e is PlatformException ? e.code : e.runtimeType.toString());
+    }
+  }
+
+  /// The tap could not reach the App Store sheet. Before, this path removed the
+  /// spinner and did nothing else — the user saw no reason and GA4 saw no event.
+  void _purchaseUnavailable(String productId, String errorCode) {
+    AnalyticsService().purchaseAbandoned(productId, 'failed', errorCode: errorCode);
+    if (!mounted) return;
+    setState(() {
+      loadingPurchases.remove(productId);
+    });
+    final l = AppLocalizations.of(context)!;
+    showCupertinoDialog<void>(
+      context: context,
+      builder: (dialogContext) => CupertinoAlertDialog(
+        title: Text(l.errorTitle),
+        content: Text(l.purchaseUnavailable),
+        actions: [
+          CupertinoDialogAction(
+            onPressed: () => Navigator.of(dialogContext).pop(),
+            child: Text(l.ok),
+          ),
+        ],
+      ),
+    );
+  }
+
+  String _periodOf(String productId) {
+    if (productId == yearlyProId) return 'yearly';
+    if (productId == monthlyProId) return 'monthly';
+    return 'unknown';
   }
 
   Future<void> _restorePurchases() async {

@@ -237,5 +237,6 @@
     "customPeriod": "فترة مخصصة",
     "selectPeriod": "اختر الفترة",
     "startDate": "تاريخ البدء",
-    "endDate": "تاريخ الانتهاء"
+    "endDate": "تاريخ الانتهاء",
+    "purchaseUnavailable": "تعذّر الاتصال بـ App Store. تحقّق من اتصالك وحاول مرة أخرى."
 }

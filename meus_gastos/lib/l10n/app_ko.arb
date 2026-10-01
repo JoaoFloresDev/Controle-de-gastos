@@ -237,5 +237,6 @@
     "customPeriod": "사용자 지정 기간",
     "selectPeriod": "기간 선택",
     "startDate": "시작일",
-    "endDate": "종료일"
+    "endDate": "종료일",
+    "purchaseUnavailable": "App Store에 연결할 수 없습니다. 연결 상태를 확인한 후 다시 시도하세요."
 }

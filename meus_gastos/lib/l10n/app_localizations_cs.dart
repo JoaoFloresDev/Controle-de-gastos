@@ -773,4 +773,8 @@ class AppLocalizationsCs extends AppLocalizations {
 
   @override
   String get startFreeTrial => 'Vyzkoušet zdarma';
+
+  @override
+  String get purchaseUnavailable =>
+      'Nepodařilo se připojit k App Store. Zkontrolujte připojení a zkuste to znovu.';
 }

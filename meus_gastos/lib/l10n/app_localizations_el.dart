@@ -782,4 +782,8 @@ class AppLocalizationsEl extends AppLocalizations {
 
   @override
   String get startFreeTrial => 'Έναρξη δωρεάν δοκιμής';
+
+  @override
+  String get purchaseUnavailable =>
+      'Δεν ήταν δυνατή η σύνδεση με το App Store. Ελέγξτε τη σύνδεσή σας και δοκιμάστε ξανά.';
 }

@@ -782,4 +782,8 @@ class AppLocalizationsCa extends AppLocalizations {
 
   @override
   String get startFreeTrial => 'Comença la prova gratuïta';
+
+  @override
+  String get purchaseUnavailable =>
+      'No s\'ha pogut connectar amb l\'App Store. Comprova la connexió i torna-ho a provar.';
 }

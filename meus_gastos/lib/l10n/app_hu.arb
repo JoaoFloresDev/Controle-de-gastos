@@ -244,5 +244,6 @@
     "planYearly": "Éves",
     "planMonthly": "Havi",
     "freeTrial3Days": "3 nap ingyen",
-    "startFreeTrial": "Ingyenes próba indítása"
+    "startFreeTrial": "Ingyenes próba indítása",
+    "purchaseUnavailable": "Nem sikerült csatlakozni az App Store-hoz. Ellenőrizd a kapcsolatot, és próbáld újra."
 }

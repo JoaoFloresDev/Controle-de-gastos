@@ -244,5 +244,6 @@
     "planYearly": "שנתי",
     "planMonthly": "חודשי",
     "freeTrial3Days": "3 ימים חינם",
-    "startFreeTrial": "התחל ניסיון חינם"
+    "startFreeTrial": "התחל ניסיון חינם",
+    "purchaseUnavailable": "לא ניתן להתחבר ל-App Store. בדקו את החיבור ונסו שוב."
 }

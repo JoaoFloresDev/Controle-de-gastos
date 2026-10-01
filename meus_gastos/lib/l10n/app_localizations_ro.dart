@@ -777,4 +777,8 @@ class AppLocalizationsRo extends AppLocalizations {
 
   @override
   String get startFreeTrial => 'Încearcă gratuit 3 zile';
+
+  @override
+  String get purchaseUnavailable =>
+      'Nu s-a putut realiza conexiunea cu App Store. Verifică conexiunea și încearcă din nou.';
 }

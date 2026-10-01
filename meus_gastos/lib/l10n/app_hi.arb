@@ -244,5 +244,6 @@
     "planYearly": "वार्षिक",
     "planMonthly": "मासिक",
     "freeTrial3Days": "3 दिन मुफ़्त",
-    "startFreeTrial": "मुफ़्त ट्रायल शुरू करें"
+    "startFreeTrial": "मुफ़्त ट्रायल शुरू करें",
+    "purchaseUnavailable": "App Store से कनेक्ट नहीं हो सका। अपना कनेक्शन जांचें और फिर से कोशिश करें।"
 }

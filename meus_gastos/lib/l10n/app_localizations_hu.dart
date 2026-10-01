@@ -779,4 +779,8 @@ class AppLocalizationsHu extends AppLocalizations {
 
   @override
   String get startFreeTrial => 'Ingyenes próba indítása';
+
+  @override
+  String get purchaseUnavailable =>
+      'Nem sikerült csatlakozni az App Store-hoz. Ellenőrizd a kapcsolatot, és próbáld újra.';
 }

@@ -1633,6 +1633,12 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Start free trial'**
   String get startFreeTrial;
+
+  /// Shown when a purchase tap cannot reach the App Store (store unavailable or product not loaded).
+  ///
+  /// In en, this message translates to:
+  /// **'Couldn\'t reach the App Store. Check your connection and try again.'**
+  String get purchaseUnavailable;
 }
 
 class _AppLocalizationsDelegate

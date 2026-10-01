@@ -237,5 +237,6 @@
     "customPeriod": "自定义期间",
     "selectPeriod": "选择期间",
     "startDate": "开始日期",
-    "endDate": "结束日期"
+    "endDate": "结束日期",
+    "purchaseUnavailable": "无法连接到 App Store。请检查网络连接后重试。"
 }

@@ -779,4 +779,8 @@ class AppLocalizationsHr extends AppLocalizations {
 
   @override
   String get startFreeTrial => 'Započni besplatno probno razdoblje';
+
+  @override
+  String get purchaseUnavailable =>
+      'Nije moguće povezati se s App Storeom. Provjerite vezu i pokušajte ponovno.';
 }

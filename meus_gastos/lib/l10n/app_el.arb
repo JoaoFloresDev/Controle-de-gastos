@@ -244,5 +244,6 @@
     "planYearly": "Ετήσιο",
     "planMonthly": "Μηνιαίο",
     "freeTrial3Days": "3 ημέρες δωρεάν",
-    "startFreeTrial": "Έναρξη δωρεάν δοκιμής"
+    "startFreeTrial": "Έναρξη δωρεάν δοκιμής",
+    "purchaseUnavailable": "Δεν ήταν δυνατή η σύνδεση με το App Store. Ελέγξτε τη σύνδεσή σας και δοκιμάστε ξανά."
 }

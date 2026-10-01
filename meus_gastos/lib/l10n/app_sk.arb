@@ -244,5 +244,6 @@
     "planYearly": "Ročne",
     "planMonthly": "Mesačne",
     "freeTrial3Days": "3 dni zadarmo",
-    "startFreeTrial": "Začať bezplatnú skúšobnú verziu"
+    "startFreeTrial": "Začať bezplatnú skúšobnú verziu",
+    "purchaseUnavailable": "Nepodarilo sa pripojiť k App Store. Skontrolujte pripojenie a skúste to znova."
 }

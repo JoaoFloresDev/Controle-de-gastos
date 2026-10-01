@@ -776,4 +776,8 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String get startFreeTrial => 'Bắt đầu dùng thử miễn phí';
+
+  @override
+  String get purchaseUnavailable =>
+      'Không thể kết nối với App Store. Hãy kiểm tra kết nối và thử lại.';
 }

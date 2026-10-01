@@ -746,4 +746,8 @@ class AppLocalizationsKo extends AppLocalizations {
 
   @override
   String get startFreeTrial => 'Start free trial';
+
+  @override
+  String get purchaseUnavailable =>
+      'App Store에 연결할 수 없습니다. 연결 상태를 확인한 후 다시 시도하세요.';
 }

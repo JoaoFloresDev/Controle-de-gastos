@@ -770,4 +770,8 @@ class AppLocalizationsFi extends AppLocalizations {
 
   @override
   String get startFreeTrial => 'Aloita ilmainen kokeilu';
+
+  @override
+  String get purchaseUnavailable =>
+      'App Storeen ei saatu yhteyttä. Tarkista yhteys ja yritä uudelleen.';
 }

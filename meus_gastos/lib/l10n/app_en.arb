@@ -244,5 +244,9 @@
     "planYearly": "Yearly",
     "planMonthly": "Monthly",
     "freeTrial3Days": "3 days free",
-    "startFreeTrial": "Start free trial"
+    "startFreeTrial": "Start free trial",
+    "purchaseUnavailable": "Couldn't reach the App Store. Check your connection and try again.",
+    "@purchaseUnavailable": {
+        "description": "Shown when a purchase tap cannot reach the App Store (store unavailable or product not loaded)."
+    }
 }

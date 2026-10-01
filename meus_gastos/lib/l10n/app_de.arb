@@ -237,5 +237,6 @@
     "customPeriod": "Eigener Zeitraum",
     "selectPeriod": "Zeitraum wählen",
     "startDate": "Startdatum",
-    "endDate": "Enddatum"
+    "endDate": "Enddatum",
+    "purchaseUnavailable": "Der App Store ist gerade nicht erreichbar. Prüfe deine Verbindung und versuche es erneut."
 }

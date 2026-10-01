@@ -244,5 +244,6 @@
     "planYearly": "Vuosittain",
     "planMonthly": "Kuukausittain",
     "freeTrial3Days": "3 päivää ilmaiseksi",
-    "startFreeTrial": "Aloita ilmainen kokeilu"
+    "startFreeTrial": "Aloita ilmainen kokeilu",
+    "purchaseUnavailable": "App Storeen ei saatu yhteyttä. Tarkista yhteys ja yritä uudelleen."
 }

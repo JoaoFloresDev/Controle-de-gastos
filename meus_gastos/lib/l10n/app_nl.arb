@@ -244,5 +244,6 @@
     "planYearly": "Jaarlijks",
     "planMonthly": "Maandelijks",
     "freeTrial3Days": "3 dagen gratis",
-    "startFreeTrial": "Start gratis proefperiode"
+    "startFreeTrial": "Start gratis proefperiode",
+    "purchaseUnavailable": "Kan geen verbinding maken met de App Store. Controleer je verbinding en probeer het opnieuw."
 }

@@ -246,5 +246,6 @@
     "planYearly": "Anual",
     "planMonthly": "Mensual",
     "freeTrial3Days": "3 días gratis",
-    "startFreeTrial": "Iniciar prueba gratis"
+    "startFreeTrial": "Iniciar prueba gratis",
+    "purchaseUnavailable": "No se pudo conectar con la App Store. Revisa tu conexión e inténtalo de nuevo."
 }

@@ -237,5 +237,6 @@
     "customPeriod": "カスタム期間",
     "selectPeriod": "期間を選択",
     "startDate": "開始日",
-    "endDate": "終了日"
+    "endDate": "終了日",
+    "purchaseUnavailable": "App Storeに接続できませんでした。接続を確認して、もう一度お試しください。"
 }

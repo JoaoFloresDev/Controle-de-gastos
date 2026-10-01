@@ -779,4 +779,8 @@ class AppLocalizationsNl extends AppLocalizations {
 
   @override
   String get startFreeTrial => 'Start gratis proefperiode';
+
+  @override
+  String get purchaseUnavailable =>
+      'Kan geen verbinding maken met de App Store. Controleer je verbinding en probeer het opnieuw.';
 }

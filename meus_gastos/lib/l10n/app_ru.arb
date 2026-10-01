@@ -244,5 +244,6 @@
     "planYearly": "Годовой",
     "planMonthly": "Ежемесячный",
     "freeTrial3Days": "3 дня бесплатно",
-    "startFreeTrial": "Попробовать бесплатно"
+    "startFreeTrial": "Попробовать бесплатно",
+    "purchaseUnavailable": "Не удалось подключиться к App Store. Проверьте подключение и повторите попытку."
 }

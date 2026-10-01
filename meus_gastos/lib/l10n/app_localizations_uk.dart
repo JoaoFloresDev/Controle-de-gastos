@@ -777,4 +777,8 @@ class AppLocalizationsUk extends AppLocalizations {
 
   @override
   String get startFreeTrial => 'Спробувати безкоштовно';
+
+  @override
+  String get purchaseUnavailable =>
+      'Не вдалося підключитися до App Store. Перевірте з\'єднання та спробуйте ще раз.';
 }

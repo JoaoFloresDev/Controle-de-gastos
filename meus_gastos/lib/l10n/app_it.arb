@@ -237,5 +237,6 @@
     "customPeriod": "Periodo personalizzato",
     "selectPeriod": "Seleziona periodo",
     "startDate": "Data iniziale",
-    "endDate": "Data finale"
+    "endDate": "Data finale",
+    "purchaseUnavailable": "Impossibile raggiungere l'App Store. Controlla la connessione e riprova."
 }

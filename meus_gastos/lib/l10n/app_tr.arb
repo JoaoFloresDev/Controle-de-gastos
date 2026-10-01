@@ -237,5 +237,6 @@
     "customPeriod": "Özel dönem",
     "selectPeriod": "Dönem seç",
     "startDate": "Başlangıç tarihi",
-    "endDate": "Bitiş tarihi"
+    "endDate": "Bitiş tarihi",
+    "purchaseUnavailable": "App Store'a bağlanılamadı. Bağlantınızı kontrol edip tekrar deneyin."
 }

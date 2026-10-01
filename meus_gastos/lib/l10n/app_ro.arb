@@ -244,5 +244,6 @@
     "planYearly": "Anual",
     "planMonthly": "Lunar",
     "freeTrial3Days": "3 zile gratuite",
-    "startFreeTrial": "Încearcă gratuit 3 zile"
+    "startFreeTrial": "Încearcă gratuit 3 zile",
+    "purchaseUnavailable": "Nu s-a putut realiza conexiunea cu App Store. Verifică conexiunea și încearcă din nou."
 }

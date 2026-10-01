@@ -244,5 +244,6 @@
     "planYearly": "Hàng năm",
     "planMonthly": "Hàng tháng",
     "freeTrial3Days": "Miễn phí 3 ngày",
-    "startFreeTrial": "Bắt đầu dùng thử miễn phí"
+    "startFreeTrial": "Bắt đầu dùng thử miễn phí",
+    "purchaseUnavailable": "Không thể kết nối với App Store. Hãy kiểm tra kết nối và thử lại."
 }

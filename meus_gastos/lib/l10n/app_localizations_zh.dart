@@ -745,4 +745,7 @@ class AppLocalizationsZh extends AppLocalizations {
 
   @override
   String get startFreeTrial => 'Start free trial';
+
+  @override
+  String get purchaseUnavailable => '无法连接到 App Store。请检查网络连接后重试。';
 }

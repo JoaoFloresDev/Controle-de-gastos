@@ -772,4 +772,8 @@ class AppLocalizationsId extends AppLocalizations {
 
   @override
   String get startFreeTrial => 'Start free trial';
+
+  @override
+  String get purchaseUnavailable =>
+      'Tidak dapat terhubung ke App Store. Periksa koneksi Anda dan coba lagi.';
 }

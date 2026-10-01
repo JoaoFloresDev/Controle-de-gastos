@@ -770,4 +770,8 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String get startFreeTrial => 'Start free trial';
+
+  @override
+  String get purchaseUnavailable =>
+      'App Store\'a bağlanılamadı. Bağlantınızı kontrol edip tekrar deneyin.';
 }

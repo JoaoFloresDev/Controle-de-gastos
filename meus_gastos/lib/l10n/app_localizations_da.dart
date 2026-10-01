@@ -775,4 +775,8 @@ class AppLocalizationsDa extends AppLocalizations {
 
   @override
   String get startFreeTrial => 'Start gratis prøveperiode';
+
+  @override
+  String get purchaseUnavailable =>
+      'Kunne ikke oprette forbindelse til App Store. Tjek din forbindelse, og prøv igen.';
 }

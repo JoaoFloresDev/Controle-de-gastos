@@ -244,5 +244,6 @@
     "planYearly": "Årlig",
     "planMonthly": "Månedlig",
     "freeTrial3Days": "3 dage gratis",
-    "startFreeTrial": "Start gratis prøveperiode"
+    "startFreeTrial": "Start gratis prøveperiode",
+    "purchaseUnavailable": "Kunne ikke oprette forbindelse til App Store. Tjek din forbindelse, og prøv igen."
 }

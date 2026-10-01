@@ -777,4 +777,8 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get startFreeTrial => 'Iniciar prueba gratis';
+
+  @override
+  String get purchaseUnavailable =>
+      'No se pudo conectar con la App Store. Revisa tu conexión e inténtalo de nuevo.';
 }

@@ -773,4 +773,8 @@ class AppLocalizationsSv extends AppLocalizations {
 
   @override
   String get startFreeTrial => 'Starta gratis provperiod';
+
+  @override
+  String get purchaseUnavailable =>
+      'Det gick inte att ansluta till App Store. Kontrollera anslutningen och försök igen.';
 }

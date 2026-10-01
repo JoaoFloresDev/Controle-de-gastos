@@ -777,4 +777,8 @@ class AppLocalizationsHi extends AppLocalizations {
 
   @override
   String get startFreeTrial => 'मुफ़्त ट्रायल शुरू करें';
+
+  @override
+  String get purchaseUnavailable =>
+      'App Store से कनेक्ट नहीं हो सका। अपना कनेक्शन जांचें और फिर से कोशिश करें।';
 }

@@ -244,5 +244,6 @@
     "planYearly": "Godišnje",
     "planMonthly": "Mjesečno",
     "freeTrial3Days": "3 dana besplatno",
-    "startFreeTrial": "Započni besplatno probno razdoblje"
+    "startFreeTrial": "Započni besplatno probno razdoblje",
+    "purchaseUnavailable": "Nije moguće povezati se s App Storeom. Provjerite vezu i pokušajte ponovno."
 }

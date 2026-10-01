@@ -758,4 +758,8 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get startFreeTrial => 'Start free trial';
+
+  @override
+  String get purchaseUnavailable =>
+      'تعذّر الاتصال بـ App Store. تحقّق من اتصالك وحاول مرة أخرى.';
 }

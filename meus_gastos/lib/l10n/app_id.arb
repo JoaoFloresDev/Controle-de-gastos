@@ -237,5 +237,6 @@
     "customPeriod": "Periode kustom",
     "selectPeriod": "Pilih periode",
     "startDate": "Tanggal mulai",
-    "endDate": "Tanggal akhir"
+    "endDate": "Tanggal akhir",
+    "purchaseUnavailable": "Tidak dapat terhubung ke App Store. Periksa koneksi Anda dan coba lagi."
 }

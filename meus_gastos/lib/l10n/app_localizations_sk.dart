@@ -774,4 +774,8 @@ class AppLocalizationsSk extends AppLocalizations {
 
   @override
   String get startFreeTrial => 'Začať bezplatnú skúšobnú verziu';
+
+  @override
+  String get purchaseUnavailable =>
+      'Nepodarilo sa pripojiť k App Store. Skontrolujte pripojenie a skúste to znova.';
 }
