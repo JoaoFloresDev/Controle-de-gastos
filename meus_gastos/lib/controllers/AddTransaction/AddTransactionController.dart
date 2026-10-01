@@ -230,7 +230,7 @@ class _AddTransactionControllerState extends State<AddTransactionController>
                               onAddClicked: (card) async {
                                 await context
                                     .read<TransactionsViewModel>()
-                                    .addCard(card);
+                                    .addCard(card, origin: 'suggestion_confirmed');
                                 await context
                                     .read<TransactionsViewModel>()
                                     .loadCards();

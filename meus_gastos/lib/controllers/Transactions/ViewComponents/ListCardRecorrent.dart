@@ -74,7 +74,7 @@ class _ListCardRecorrentState extends State<ListCardRecorrent>
       id: CardService().generateUniqueId(),
       idFixoControl: widget.card.idFixoControl,
     );
-    await context.read<TransactionsViewModel>().addCard(newCard);
+    await context.read<TransactionsViewModel>().addCard(newCard, origin: 'suggestion_confirmed');
     await widget.onAddClicked;
   }
 

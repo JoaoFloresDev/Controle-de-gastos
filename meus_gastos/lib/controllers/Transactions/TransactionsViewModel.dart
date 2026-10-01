@@ -7,6 +7,7 @@ import 'package:meus_gastos/controllers/Transactions/data/ITransactionsRepositor
 import 'package:meus_gastos/controllers/RecurrentExpense/fixedExpensesModel.dart';
 import 'package:meus_gastos/controllers/RecurrentExpense/fixedExpensesServiceRefatore.dart';
 import 'package:meus_gastos/models/CardModel.dart';
+import 'package:meus_gastos/services/AnalyticsService.dart';
 import 'package:meus_gastos/services/ReviewPrompt.dart';
 
 class TransactionsViewModel extends ChangeNotifier {
@@ -54,7 +55,10 @@ class TransactionsViewModel extends ChangeNotifier {
   }
 
   /// Returns whether the card was persisted.
-  Future<bool> addCard(CardModel card) async {
+  /// [origin]: who inserted it — `manual`, `widget`, `suggestion_confirmed`
+  /// (user actions, count as activation) or `auto_recurring` / `system` (never).
+  /// Zeroed recurring entries (a dismissed suggestion) log nothing.
+  Future<bool> addCard(CardModel card, {String origin = 'system'}) async {
     // Optimistic update: card aparece na lista imediatamente. Se o repo falhar,
     // removemos para que o usuário veja claramente que não foi persistido,
     // em vez do bug antigo (card aparecia, falha silenciosa, sumia no próximo
@@ -63,6 +67,13 @@ class TransactionsViewModel extends ChangeNotifier {
     notifyListeners();
     try {
       await repository.addCard(card);
+      if (card.amount > 0) {
+        AnalyticsService().transactionAdded(
+          category: card.category.name,
+          isRecurrent: card.idFixoControl.isNotEmpty,
+          origin: origin,
+        );
+      }
       return true;
     } catch (_) {
       cardList.remove(card);
@@ -75,7 +86,7 @@ class TransactionsViewModel extends ChangeNotifier {
   /// additions, widget drains and zeroed recurring entries go through [addCard]
   /// and never count as the aha-moment.
   Future<void> addManualCard(CardModel card) async {
-    final saved = await addCard(card);
+    final saved = await addCard(card, origin: 'manual');
     if (saved) await _recordAhaIfOnTrack(card);
   }
 

@@ -18,13 +18,7 @@ class TransactionsRepositorySelector implements ITransactionsRepository {
   Future<List<CardModel>> retrieve() => _activeRepo.retrieve();
 
   @override
-  Future<void> addCard(CardModel cardModel) {
-    AnalyticsService().transactionAdded(
-      category: cardModel.category.name,
-      isRecurrent: cardModel.idFixoControl.isNotEmpty,
-    );
-    return _activeRepo.addCard(cardModel);
-  }
+  Future<void> addCard(CardModel cardModel) => _activeRepo.addCard(cardModel);
 
   @override
   Future<void> deleteCard(CardModel card) {

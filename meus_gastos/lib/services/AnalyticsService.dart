@@ -64,12 +64,21 @@ class AnalyticsService {
   }
 
   // MARK: - Transactions
-  Future<void> transactionAdded({required String category, required bool isRecurrent}) async {
+  /// Origins where the USER logged the expense — the only ones that count as activation.
+  /// `auto_recurring` (inserted by the app when the list builds) and `system` never do.
+  static const Set<String> userOrigins = {'manual', 'widget', 'suggestion_confirmed'};
+
+  Future<void> transactionAdded(
+      {required String category, required bool isRecurrent, required String origin}) async {
     await logEvent('transaction_add', {
       'category': category,
       'is_recurrent': isRecurrent.toString(),
+      'origin': origin,
     });
-    await coreAction('transaction_logged', {'is_recurrent': isRecurrent.toString()});
+    if (userOrigins.contains(origin)) {
+      await coreAction('transaction_logged',
+          {'is_recurrent': isRecurrent.toString(), 'origin': origin});
+    }
   }
 
   Future<void> transactionEdited() => logEvent('transaction_edit');

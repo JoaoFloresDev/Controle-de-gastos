@@ -110,6 +110,7 @@ class _WidgetSyncHostState extends State<WidgetSyncHost>
         );
 
         await transactionsVM.addCard(
+          origin: 'widget',
           CardModel(
             id: CardService().generateUniqueId(),
             amount: p.amount,

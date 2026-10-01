@@ -339,7 +339,7 @@ class _TransactionsScreanState extends State<TransactionsScrean> {
         if (fcard.isAutomaticAddition) {
           final shouldAdd = Intervalscontrol().IsapresentetionNecessary(
               fcard, transactionsViewModel.cardList, DateTime.now());
-          if (shouldAdd) transactionsViewModel.addCard(card);
+          if (shouldAdd) transactionsViewModel.addCard(card, origin: 'auto_recurring');
           continue;
         }
         if (card.amount == 0) continue;
