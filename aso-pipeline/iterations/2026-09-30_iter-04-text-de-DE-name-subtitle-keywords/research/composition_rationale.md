@@ -2,7 +2,7 @@
 
 Estágio 5. Entrada: `protection_map.md` (lei desta iteração), `term_fit_<locale>.csv`, `serp_winnability_<store>.csv`, `app_feature_inventory.md`, `asc_state.json`.
 Saída: `proposed/metadata/<locale>/{name,subtitle,keywords}.txt` × 29.
-**Decisão FINAL do João em 2026-10-01 (§2)**: `casal` + `compartilhados` **FICAM** no pt-BR. Ele reverteu, ainda em 01/10 e com o deploy em curso, a decisão que tinha tomado mais cedo no mesmo dia. `proposed/metadata/pt-BR/` = **variante A** (com casal), que foi a aplicada. A variante B (sem casal) está preservada em `proposed/metadata/pt-BR__sem-casal/` com README — composta e validada, **não aplicada**.
+**Decisão FINAL do João em 2026-10-01 (§2)**: `casal` + `compartilhados` **FICAM** no pt-BR. Ele reverteu, ainda em 01/10 e com o deploy em curso, a decisão que tinha tomado mais cedo no mesmo dia. `proposed/metadata/pt-BR/` = **variante A** (com casal), que foi a aplicada. A variante B (sem casal) está preservada em `proposed/variants/sem-casal/pt-BR/` com README — composta e validada, **não aplicada**.
 
 **Resultado da verificação de proteção** (script sobre os 29 conjuntos propostos, cruzando as tabelas "carga por token" da §3 do protection_map): **das 214 posições ≤#50, só caem as nomeadas abaixo.** Nenhum token protetor saiu por acidente.
 
@@ -100,7 +100,7 @@ KEYWORDS: `monatsbudget`(7) → `kontrolle`(5) → `kategorien`(4) → `kosten`(
 > **REVISÃO 2026-10-01 (estágio 7, durante o deploy).** De manhã o João mandou tirar o cluster de casal; o estágio 5
 > compôs a variante B e apagou a variante A do disco. Ainda em 01/10 ele **reverteu: `casal` fica.** O que está escrito
 > abaixo sobre o *custo* e o *mecanismo* continua valendo palavra por palavra — mudou só a decisão no fim. O texto
-> aplicado é a **variante A**; a **variante B** está arquivada em `proposed/metadata/pt-BR__sem-casal/`.
+> aplicado é a **variante A**; a **variante B** está arquivada em `proposed/variants/sem-casal/pt-BR/`.
 >
 > **Motivo da reversão:** manter as 40 posições ≤#50 enquanto elas ainda trazem tráfego.
 >
@@ -406,3 +406,195 @@ formato que o app realmente exporta — mas a regra de marca do lab não disting
 `excel`, o contexto está aqui.
 
 **Se der errado:** rejeição por 5.2.5 → remover `excel` dos 15 e medir a perda nas composições acima, que são o ativo real.
+
+---
+
+## 11. ja + zh-Hans (reconstrução 01/10)
+
+> **STATUS (01/10, mais tarde no mesmo dia): o que vale é a VARIANTE B, aplicada em `proposed/metadata/{ja,zh-Hans}/`.** Ela está detalhada em §11.B, no fim desta seção. O coordenador destravou os dois bloqueios: `research/apple_popularity_{ja,zh-Hans}_2026-10-01.json`, gerados pelo `volume.py`, e `meta.json > rebuild_overrides.{ja,zh-Hans}`, aprovados pelo João. O texto abaixo, até "Variante B", é o registro da variante A (só validável antes do destrave). Fica como trilha, não está em vigor.
+
+Pedido do João ("faz sim"): reconstruir os dois locales, #2 (JP, 1.100 impressões/30d) e #6 (CN, 598), em **modo contido**. Ponto de partida = o staged na 45.4.0 (§3). Categorias do app, lidas por GET na ASC em 01/10 (appInfo editável `cbd87354`): **FINANCE + UTILITIES** — em zh `财务` é o nome da categoria Finance.
+
+### O gate travou a reconstrução, e não dá pra contornar daqui
+
+O `validate_proposed.py` do template (endurecido em 01/10) **já reprovava o staged dos dois locales**, antes de qualquer mudança minha:
+- ja: `term-not-in-research` em `カテゴリ`, `固定費`, `ウィジェット`
+- zh-Hans: `term-not-in-research` em `月度预算`, `固定支出`, `支出图表`
+
+Motivo: as 6 vêm de `longtails_<store>.csv`, e esse arquivo **não tem a coluna `Volume Source`**. O validador só aceita como fonte medida o pull do Astro, candidates/pool, `apple_popularity_<locale>_*.json` (oficial ou abaixo do corte), serp_top10 e long tail com `Volume Source` ∈ {apple-official, apple-below-cutoff, apple-ads-search-terms}. Pop do Astro numa linha de long tail não conta (F22).
+Além disso, o teto de 3 tokens novos em relação ao campo LIVE (45.3.1) é BLOCKER (`too-many-new`) e **o validador não tem override**. A dispensa do teto que o brief deu não passa pelo gate.
+
+O brief pedia as duas coisas: encher o campo e sair sem BLOCKER. Elas se contradizem. Fiquei com **sair sem BLOCKER** (regra dura; o validador e os arquivos de pesquisa não foram tocados). O campo encolheu, e o motivo é o gate, não uma escolha de composição. A reconstrução completa ficou pronta na **variante B** (fim desta seção), à espera de 2 desbloqueios.
+
+### Volume oficial da Apple (Apple Ads Platform API, medido pelo coordenador em 01/10, referência ago/2026)
+O coordenador mediu, mas **nenhum arquivo `apple_popularity_ja_*` / `apple_popularity_zh-Hans_*` foi gravado em `research/`**. Os números estão só aqui. Por isso o validador não os enxerga.
+
+| locale | termo | volume oficial | uso nesta composição |
+|---|---|---|---|
+| ja | `家計簿` | 81 (rank 9 em Finance) | NAME (já estava) |
+| ja | `家計簿アプリ` | 69 | coberto por `家計簿` no NAME; `アプリ` é proibido como token |
+| ja | `かけいぼ` | 60 | **sobe de KEYWORDS para o NAME** — `volume_source: apple-official` |
+| ja | `おこづかい帳` | 58 | não entra: PARTIAL (sem saldo de mesada) e UNWINNABLE (muro de 629k avaliações) |
+| ja | `シンプル家計簿` | 54 (jul) | **entra no KEYWORDS como frase exata** — `volume_source: apple-official` |
+| ja | `支出管理` | abaixo do corte | **entra no KEYWORDS** — `volume_source: apple-below-cutoff` (+ Astro 57) |
+| ja | `お小遣い`, `節約`, `記録`, `お金`, `固定費`, `予算` | abaixo do corte | `記録`/`お小遣い`/`お金` ficam (vivos); `節約`/`予算` estão no SUBTITLE; `固定費` sai (gate) |
+| zh-Hans | `记账` | 75 | NAME (já estava) |
+| zh-Hans | `记账本` | 62 | não entra: UNWINNABLE (d=76). Acrescentar no NAME ou trocaria `记账` (proibido) ou faria o nome virar lista (regra 8) |
+| zh-Hans | `省钱` | 53, **gênero SHOPPING** | **SAI** (ver abaixo) |
+| zh-Hans | `简单记账`, `理财`, `账单`, `支出管理`, `家庭记账`, `日常记账`, `预算` | abaixo do corte | `理财`/`支出管理` ficam no SUBTITLE, `账单` fica no KEYWORDS; nenhum outro sobe pra NAME/SUBTITLE (regra 10) |
+
+### ja — 14/13/51 → **20/13/43**
+
+| campo | antes (staged 45.4.0) | depois |
+|---|---|---|
+| NAME | `家計簿 - シンプル支出管理` (14) | `家計簿(かけいぼ) - シンプル支出管理` (20) |
+| SUBTITLE | `節約・予算・お金の見える化` (13) | idem, intacto (13) |
+| KEYWORDS | `支出,カテゴリ,固定費,ウィジェット,家計,記録,出費,生活費,かけいぼ,お金,マネー,簡単,お小遣い` (51) | `支出管理,シンプル家計簿,生活費,記録,出費,支出,家計,簡単,お小遣い,お金,マネー` (43) |
+
+**NAME** — acréscimo, sem troca. `家計簿` e `シンプル支出管理` continuam lá, na mesma ordem, e `シンプル支出管理` segue contígua (#23). `(かけいぼ)` entra logo depois de `家計簿`, como leitura do kanji. É o padrão dos líderes da SERP (`人気の家計簿(かけいぼ)`, `Caho家計簿(かけいぼ)`), então o nome continua soando como nome de app (regra 8). `かけいぼ` sai do KEYWORDS (seria dup) e passa de peso 1× para 7×, com volume oficial 60. Os outros 10 chars ficam vazios: nenhum outro termo com volume oficial é FIT (`おこづかい帳` é PARTIAL, `シンプル家計簿` já sai do próprio nome).
+**SUBTITLE** — intacto. A regra 10 só deixa entrar termo com volume oficial, e os oficiais que sobram já estão no NAME. Os termos abaixo do corte (`支出管理`, `固定費`, `記録`) não podem subir para cá.
+
+| SAIU | motivo |
+|---|---|
+| `かけいぼ` | subiu para o NAME (upgrade de peso, não remoção). `かけいぼ 簡単` (#245) segue coberta: NAME + `簡単` |
+| `カテゴリ` | gate `term-not-in-research` (só em long tail sem `Volume Source`). FIT (§1.3). Volta na variante B |
+| `固定費` | idem (FIT §1.7, oficial abaixo do corte, mas sem `apple_popularity_ja` gravado). Variante B |
+| `ウィジェット` | idem (FIT §1.13). Variante B |
+
+| ENTROU | volume | feature | tese |
+|---|---|---|---|
+| `支出管理` | oficial abaixo do corte · Astro 57/d58 | §1.2 registro de despesa | é a frase-núcleo do app. Estamos **#23 em `シンプル支出管理` e OUT em `支出管理`**: o composto do NAME não está sendo creditado para a frase curta, e o token exato dá a ela entrada própria no índice |
+| `シンプル家計簿` | **oficial 54** · Astro 59/d53, hoje #220 | §1.2 / nome do produto | descreve literalmente o app. Os 2 termos já estão no NAME, mas só como partes de outras palavras. A frase exata a 1× é o sinal mais barato para sair do #220 |
+
+Só 2 apostas. A 3ª não existe: os únicos outros termos do corpus medido do store `jp` que não estão no campo são `おこづかい帳`/`簡単お小遣い帳`/`かんたん` (PARTIAL, nunca aposta solo) e `personal finance` (PARTIAL; o JP já lê o campo en-US).
+
+**MANTÉM** — `支出` (sustenta `シンプル支出管理` #23) · `生活費`+`記録` (`生活費 記録` CLIMB, #123, d=21) · `出費` (`出費 記録`/`出費 管理`) · `家計`, `簡単`, `お小遣い`, `お金`, `マネー` (vivos, FIT ou PARTIAL feeder, sem MISMATCH; com o orçamento sobrando, tirar não libera nada que entre). `お金` pode duplicar o `お金` de `お金の見える化` se a Apple segmentar o subtitle. Fica marcado como suspeita (§5 do protection_map), não como char grátis.
+
+**Ordem (regra 6):** primeiro as apostas (`支出管理`, `シンプル家計簿`), depois o CLIMB (`生活費`, `記録`), por último os protetores e feeders.
+
+### zh-Hans — 11/12/47 → **11/12/29**
+
+| campo | antes (staged 45.4.0) | depois |
+|---|---|---|
+| NAME | `记账 - 简单家庭账本` (11) | intacto (11) |
+| SUBTITLE | `支出管理｜预算追踪｜理财` (12) | intacto (12) |
+| KEYWORDS | `月度预算,固定支出,支出图表,家庭账本,日常开销,消费记录,个人理财,小账本,财务,账单,省钱` (47) | `日常开销,记录,家庭账本,小账本,消费记录,账单,个人理财` (29) |
+
+**NAME** — nada a acrescentar. O único termo com volume oficial que ainda não está aqui é `记账本` (62), que é UNWINNABLE (d=76). Pela regra 2 não vira aposta, e não cabe sem trocar `记账` ou sem o nome virar lista.
+**SUBTITLE** — `理财` fica. O `term_fit` dá **PARTIAL**, não MISMATCH; o MISMATCH é `理财app` (pool de gestão de patrimônio), que já saiu na §3. Pela regra 3 do brief, só se troca por MISMATCH confirmado. Não há termo oficial FIT para acrescentar.
+
+| SAIU | motivo |
+|---|---|
+| `财务` | **category-dup**: `财务` é o nome da categoria Finance em zh e já é indexado pela categoria (regra 9). Além disso é PARTIAL e está OUT |
+| `省钱` | volume oficial 53, **mas no gênero SHOPPING**: a busca quer cupom/desconto, não controle de gasto. PARTIAL, UNWINNABLE (muro de 1,15M), Astro rank 1000. A única composição que alimenta é `省钱记账` #164, abaixo do penhasco. Sai sem custo e melhora a coerência (regra 8) |
+| `月度预算`, `固定支出`, `支出图表` | gate `term-not-in-research` (long tail sem `Volume Source`). As 3 são FIT (§1.8/§1.7/§1.6). Voltam na variante B |
+
+| ENTROU | volume | feature | tese |
+|---|---|---|---|
+| `记录` | parte de termos medidos do store `cn`: `消费记录` (pool/Astro) e `日常开销记录` (Astro, **#44, d=11, top-3 com massa 54 = DOMINATE, alvo top 10**) | §1.2 registro manual | `日常开销记录` hoje se sustenta só em `日常开销`. Pôr `记录` como token próprio, logo depois de `日常开销`, completa a composição exata. É o push DOMINATE mais barato do locale: 2 chars |
+
+**MANTÉM** — `家庭账本` (sustenta `简单家庭账本` #2 e `家庭账本` #29) · `日常开销` (`日常开销记录` #44) · `小账本` (`小账本 记账` CLIMB #135) · `消费记录` (FIT) · `账单` (PARTIAL, feeder de `月账单`) · `个人理财` (PARTIAL; não é MISMATCH no `term_fit`). Os dois PARTIAL ficam pelo mesmo critério do ja: são vivos e tirar não libera nada que possa entrar.
+
+**Ordem (regra 6):** primeiro o DOMINATE (`日常开销`, `记录`, `家庭账本`), depois o CLIMB (`小账本`), por último os feeders.
+
+### Mapa de proteção — todas as posições ≤#50 seguem cobertas
+
+| locale | composição | posição | token que sustenta → campo (depois) |
+|---|---|---|---|
+| ja | `節約・予算・お金の見える化` | #5 | SUBTITLE intacto e contíguo |
+| ja | `シンプル支出管理` | #23 | NAME (contígua) + `支出` no KEYWORDS |
+| ja | `personal finance` | #45 | SEM TOKEN, antes e depois (vem do campo en-US que o JP lê) |
+| zh-Hans | `简单家庭账本` | #2 | NAME intacto + `家庭账本` no KEYWORDS |
+| zh-Hans | `家庭账本` | #29 | NAME + `家庭账本` no KEYWORDS |
+| zh-Hans | `日常开销记录` | #44 | `日常开销` + `记录` (novo) no KEYWORDS |
+
+### Variante B — reconstrução completa, BLOQUEADA pelo gate (não escrita em disco)
+
+O brief limitou a escrita a `proposed/metadata/{ja,zh-Hans}`, então B fica só aqui. NAME e SUBTITLE são os mesmos da A. Só muda o KEYWORDS:
+- **ja (99/100):** `支出管理,シンプル家計簿,カテゴリ,定期支出,支出合計,月予算,月の支出,固定費,ウィジェット,グラフ,カレンダー,オフライン,広告なし,生活費,記録,出費,支出,家計,簡単,お小遣い,お金,マネー`. Todos FIT, de `longtails_jp.csv` (d=5-54), com features §1.3/§1.5/§1.6/§1.7/§1.8/§1.12/§1.13 e N15. `エクセル` ficou fora: é a mesma marca de `excel`, e ja não está no `brand_exceptions.json`.
+- **zh-Hans (63/100):** `日常开销,记录,家庭账本,月度预算,固定支出,支出图表,预算管理,支出统计,分类,离线,导出,小账本,消费记录,账单,个人理财`. Todos FIT e LOTTERY, d=5-36, de `longtails_cn.csv`. `excel` ficou fora pela mesma razão (zh-Hans não está na exceção).
+
+Para B passar no gate faltam duas coisas, e nenhuma é da composição:
+1. **`term-not-in-research`**: o extractor precisa gravar `research/apple_popularity_ja_<data>.json` e `apple_popularity_zh-Hans_<data>.json` com a medição oficial que o coordenador já fez, consultando também estes long tails. "Abaixo do corte" conta como medido. Outro caminho é rastrear os long tails no Astro e repuxar `astro_<store>.json`/`current_pool_<store>.csv`.
+2. **`too-many-new`**: B tem 13 (ja) e 11 (zh-Hans) tokens novos contra o live 45.3.1. O validador não tem override para o teto de 3. A dispensa precisa virar mecanismo no validador (decisão do João, registrada pelo coordenador), não exceção silenciosa.
+
+### Validação
+`validate_proposed.py <iter> --app-json <scratchpad>/asc_app.json` (FINANCE/UTILITIES via GET na ASC, porque `current/asc_app.json` não existe; com isso o `category-dup` é checado de verdade): **ja e zh-Hans saem com 0 BLOCKER e 0 WARN**. O run inteiro continua com exit 1 por causa dos **27 BLOCKERs dos outros locales** (fora do meu escopo nesta passada): `term-not-in-research` em 26 locales (a mesma causa, long tails sem `Volume Source`) e `not-a-locale` em `proposed/variants/sem-casal/pt-BR/`, que deve ir para `proposed/variants/sem-casal/pt-BR/`.
+Observação sobre o validador (não editado): ele lê `astro_<store>.json` como texto cru, e o arquivo tem escapes `\uXXXX`. Assim, nenhum termo CJK do pull do Astro casa no corpus. Neste caso não muda nada, porque todo termo do Astro jp/cn também está no `current_pool_*.csv` em UTF-8. Mas é um falso `term-not-in-research` esperando para acontecer em CJK, cirílico, árabe etc.
+
+### 11.B — VARIANTE B APLICADA (vale esta)
+
+O NAME e o SUBTITLE são os da variante A. O NAME `家計簿(かけいぼ) - シンプル支出管理` continua sendo a melhor leitura: só acrescenta, a ordem está mantida e os oficiais FIT que sobravam não melhoram o nome. Só o KEYWORDS muda. Agora todo token novo tem linha no `apple_popularity_<locale>_2026-10-01.json`, oficial ou abaixo do corte (= teto, não zero).
+
+| locale | campo | staged 45.4.0 | variante A | **aplicado (B)** |
+|---|---|---|---|---|
+| ja | NAME | `家計簿 - シンプル支出管理` (14) | 20 | **`家計簿(かけいぼ) - シンプル支出管理` (20)** |
+| ja | SUBTITLE | `節約・予算・お金の見える化` (13) | 13 | **intacto (13)** |
+| ja | KEYWORDS | 51 | 43 | **`支出管理,シンプル家計簿,生活費,記録,カテゴリ,支出合計,定期支出,月予算,月の支出,固定費,ウィジェット,グラフ,カレンダー,オフライン,広告なし,出費,支出,家計,簡単,お小遣い,お金,マネー` (99)** |
+| zh-Hans | NAME | `记账 - 简单家庭账本` (11) | 11 | **intacto (11)** |
+| zh-Hans | SUBTITLE | `支出管理｜预算追踪｜理财` (12) | 12 | **intacto (12)** |
+| zh-Hans | KEYWORDS | 47 | 29 | **`日常开销,记录,家庭账本,导出,月度预算,离线,分类,固定支出,支出图表,预算管理,支出统计,小账本,小组件,日历,无广告,简单记账,家庭记账,日常记账,消费记录,账单,个人理财` (89)** |
+
+**ja: o que entra, com fonte e feature** (todos FIT no `term_fit_ja`; `volume_source` lido do `apple_popularity_ja`; d = dificuldade no Astro)
+
+| token | composição medida | volume_source | feature | tese |
+|---|---|---|---|---|
+| `支出管理` | `支出管理` (Astro 57/d58) | apple-below-cutoff | §1.2 | frase-núcleo. Estamos #23 no composto do NAME e OUT na frase curta |
+| `シンプル家計簿` | idem (Astro 59/d53, #220) | **apple-official 54** (jul) | §1.2 | descritor literal do app, em frase exata |
+| `カテゴリ` | `支出 カテゴリ` d7 · `予算 カテゴリ` d5 | below-cutoff | §1.3 | LOTTERY que alimenta 2 composições baratas |
+| `支出合計` | idem d9 | below-cutoff | §1.6 | LOTTERY barato, frase exata |
+| `定期支出` | idem d11 | below-cutoff | §1.7 | LOTTERY barato, frase exata |
+| `月予算` | idem d34 | below-cutoff | §1.8 | frase exata |
+| `月の支出` | idem d34 | below-cutoff | §1.6 | frase exata |
+| `固定費` | `固定費 管理` d38 · `固定費 アプリ` d43 | below-cutoff | §1.7 | alimenta 2 composições, com `管理` vindo do NAME |
+| `ウィジェット` | `家計簿 ウィジェット` d43 | below-cutoff | §1.13 | cabeça `家計簿` no NAME; tese cross-storefront do widget (§0: #1 em cs/el/hu) |
+| `グラフ` | `支出 グラフ` d54 | below-cutoff | §1.6 | feature completando cabeça que já está no campo |
+| `カレンダー` | `家計簿 カレンダー` d49 | below-cutoff | §1.5 | idem, cabeça no NAME |
+| `オフライン` | `家計簿 オフライン` d50 | below-cutoff | §1.12 | cabeça no NAME; tese cross-storefront do offline (§0: #2 em cs/sv) |
+| `広告なし` | `家計簿 広告なし` d52 | below-cutoff | N15 (o app não tem SDK de anúncio) | cabeça no NAME |
+
+Ficaram de fora: `エクセル` (mesma marca de `excel`, e ja não está no `brand_exceptions.json`) · `家計簿 無料` (d70; não coube nos 99, e "grátis" num app com paywall pede o mesmo cuidado da §4.2) · `おこづかい帳` (oficial 58, mas PARTIAL, nunca aposta solo) · `収支`/`貯金` (oficiais 60/62, mas MISMATCH N3/N9).
+
+**zh-Hans: o que entra** (todos FIT no `term_fit_zh-Hans`; `volume_source` do `apple_popularity_zh-Hans`, todos **apple-below-cutoff**)
+
+| token | composição medida | feature | tese |
+|---|---|---|---|
+| `记录` | `日常开销记录` #44 d11 (DOMINATE, alvo top 10) | §1.2 | completa a composição exata ao lado de `日常开销` |
+| `导出` | `记账 导出 excel` d5 | §1.9 export grátis | cabeça `记账` no NAME. `excel` fica fora (marca, zh-Hans fora da exceção) |
+| `月度预算` | d11 | §1.8 | LOTTERY barato, frase exata |
+| `离线` | `记账 离线` d13 | §1.12 | cabeça no NAME |
+| `分类` | `记账 分类` d15 (+ `分类预算` d44 via `预算` do SUBTITLE) | §1.3 | alimenta 2 composições |
+| `固定支出` | d17 | §1.7 | frase exata |
+| `支出图表` | d17 | §1.6 | frase exata |
+| `预算管理` | d23 | §1.8 | frase exata (as partes estão no SUBTITLE, mas só dentro de compostos) |
+| `支出统计` | d36 | §1.6 | frase exata |
+| `小组件` | `记账 小组件` d47 | §1.13 | cabeça no NAME; tese cross-storefront do widget |
+| `日历` | `记账 日历` d60 | §1.5 | cabeça no NAME |
+| `无广告` | `记账 无广告` d54 | N15 | cabeça no NAME |
+| `简单记账` | Astro 44/d49 | §1.2 | é o próprio nome do app ("简单家庭账本" + `记账`), em frase exata. Estamos OUT. Bilhete de cauda contra muro de 2,3M: alvo top 50, não top 10 |
+| `家庭记账` | Astro 28/d58 | §1.2 | idem |
+| `日常记账` | Astro 25/d59 | §1.2 | idem; vizinho semântico do `日常开销` que já rankeia #44 |
+
+**Pergunta do coordenador: dá pra passar de 63 sem filler?** Deu, até **89**. Os 26 chars a mais são `小组件`/`日历`/`无广告` (features reais completando `记账` do NAME) e as três frases-cabeça `简单记账`/`家庭记账`/`日常记账` (as maiores pops do Astro no pool FIT). Parei em 89 porque o que sobra no pool medido não vale o char:
+- `记账本` (oficial 62, d76, muro) e `记账app` (token `app`)
+- `省钱`/`省钱记账` (gênero SHOPPING)
+- `收支`/`收支记录`/`钱包`/`理财app` (MISMATCH)
+- `家庭账本 app` (token `app`)
+- `分类预算` (já composto por `分类` + `预算`)
+
+**Continuam fora:** `省钱` (oficial 53, gênero SHOPPING) e `财务` (nome da categoria Finance em zh).
+
+**Ordem (regra 6):**
+- ja: primeiro as apostas de frase-núcleo, depois o CLIMB (`生活費`, `記録`), depois os LOTTERY por dificuldade crescente, depois as features que completam cabeça já no campo, e por último os protetores/feeders (`出費`, `支出`, `家計`…).
+- zh-Hans: primeiro o DOMINATE (`日常开销`, `记录`, `家庭账本`), depois os LOTTERY por dificuldade, depois o CLIMB `小账本`, depois features e frases-cabeça, e por último os feeders.
+
+**Mapa de proteção:** igual à tabela da variante A. As 6 posições ≤#50 seguem cobertas: ja #5 / #23 / #45 (sem token, como antes); zh-Hans #2 / #29 / #44 (+`记录`). Do staged para a B saíram só 3 tokens, e nenhum sustenta posição ≤#50: `省钱` (PARTIAL, gênero Shopping) e `财务` (category-dup) no zh-Hans, mais `かけいぼ`, que subiu para o NAME (upgrade de peso, não perda).
+
+**Validação** — `validate_proposed.py <iter> --app-json <scratchpad>/asc_app.json` (FINANCE + UTILITIES):
+```
+[WARN rebuild-approved] ja: 13 tokens novos > 3, liberado por reconstrução aprovada (João, 2026-10-01): ...
+[WARN rebuild-approved] zh-Hans: 15 tokens novos > 3, liberado por reconstrução aprovada (João, 2026-10-01): ...
+```
+São os únicos achados dos 2 locales: 0 BLOCKER, e só o WARN esperado. O run total ainda dá exit 1 por **26 `term-not-in-research` dos outros locales**. O `not-a-locale` do pt-BR sumiu.
+
+**Achado no `volume.py` (não editado):** o gerador consultou também grafias de kana **sem dakuten/handakuten**, como linhas próprias: `かけいほ`, `シンフル家計簿`, `家計簿 ウィシェット`, `支出 クラフ`, `家計簿アフリ`… Essas palavras não existem em japonês. A marca de sonorização é letra, não acento (regra 5, LEARNINGS #108). Para a evidência daqui, não faz diferença: a grafia correta também foi consultada, e o `fold()` do validador casa as duas. Mas são consultas desperdiçadas, e um "abaixo do corte" numa grafia inexistente pode ser lido como medida de termo real.

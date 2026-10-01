@@ -2,7 +2,7 @@
 
 **Estado em 01/10/2026 (estágios 7-8 concluídos):**
 - **Deploy FEITO, mas o texto NÃO está no ar.** Versão iOS **45.4.0** criada (`61e6fb32-27fc-41d2-aa6f-4cdb75e19a99`, `PREPARE_FOR_SUBMISSION`); 29 locales × 4 campos = **116/116** read-back ok; deploy-verifier **232/232**, 0 divergências; **19 descriptions corrigidas**. Chega ao usuário só quando for submetida **e** aprovada — archive rodando agora, **submissão não autorizada**. D0 = `live_at`, nunca o dia do PATCH.
-- **`casal` FICA no pt-BR** (decisão final do João, 01/10 — reverteu a da manhã). As 40 posições MISMATCH ficam porque trazem tráfego hoje; a variante honesta está guardada em `proposed/metadata/pt-BR__sem-casal/` (§1).
+- **`casal` FICA no pt-BR** (decisão final do João, 01/10 — reverteu a da manhã). As 40 posições MISMATCH ficam porque trazem tráfego hoje; a variante honesta está guardada em `proposed/variants/sem-casal/pt-BR/` (§1).
 - **`excel` mantido em 15 locales** (9 já live + 6 novos: `cs`, `es-ES`, `fr-FR`, `hu`, `id`, `uk`) — pt-BR **não** carrega `excel`. Risco 5.2.5 aceito (§7).
 
 ## Antes de qualquer número: o que esta iteração NÃO vai conseguir provar
@@ -33,7 +33,7 @@ Regra do João (28/09): base `en-US`/`es-ES`/`pt-BR` + os 2 locales com mais ins
 
 ## 1. A maior decisão da iteração: `casal` FICA no pt-BR
 
-**Decisão final do João, 01/10/2026 (reverteu a da manhã): `casal` e `compartilhados` ficam.** Texto aplicado = **variante A**; a **variante B** (sem o cluster) está composta, validada (0 blockers) e arquivada em `proposed/metadata/pt-BR__sem-casal/` com README.
+**Decisão final do João, 01/10/2026 (reverteu a da manhã): `casal` e `compartilhados` ficam.** Texto aplicado = **variante A**; a **variante B** (sem o cluster) está composta, validada (0 blockers) e arquivada em `proposed/variants/sem-casal/pt-BR/` com README.
 
 | o que fica | quanto |
 |---|---|

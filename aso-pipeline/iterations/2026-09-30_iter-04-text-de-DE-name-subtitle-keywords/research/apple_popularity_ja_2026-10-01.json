@@ -1,0 +1,1705 @@
+{
+  "generator": "volume.py",
+  "locale": "ja",
+  "storefront": "JP",
+  "country": "JP",
+  "granularity": "monthly",
+  "app_id_scope": "6502218501",
+  "generated_at": "2026-10-01",
+  "keywords": [
+    {
+      "keyword": "支出",
+      "insights": {
+        "state": "abaixo_do_corte",
+        "meaning": "<500 searches or <10 impressions in the period, or outside top-500 of its genre"
+      },
+      "suggest": {
+        "state": "ok",
+        "popularity_0to100": 30,
+        "role": "discovery only — the endpoint ignores the country"
+      },
+      "volume_source": "apple-below-cutoff",
+      "spelling_of": "支出"
+    },
+    {
+      "keyword": "収支",
+      "insights": {
+        "state": "ok",
+        "period": "2026-08",
+        "genre": "FINANCE",
+        "other_genres": [],
+        "pop_1to100": 60,
+        "pop_in_genre": 65,
+        "rank_in_genre": 255,
+        "pop_1to5": 3,
+        "history_1to100": [
+          [
+            "2026-06",
+            59
+          ],
+          [
+            "2026-07",
+            59
+          ],
+          [
+            "2026-08",
+            60
+          ]
+        ]
+      },
+      "suggest": {
+        "state": "abaixo_do_corte",
+        "meaning": "query ok, term not among returned suggestions",
+        "role": "discovery only — the endpoint ignores the country"
+      },
+      "volume_source": "apple-official",
+      "spelling_of": "収支"
+    },
+    {
+      "keyword": "節約",
+      "insights": {
+        "state": "abaixo_do_corte",
+        "meaning": "<500 searches or <10 impressions in the period, or outside top-500 of its genre"
+      },
+      "suggest": {
+        "state": "abaixo_do_corte",
+        "meaning": "query ok, term not among returned suggestions",
+        "role": "discovery only — the endpoint ignores the country"
+      },
+      "volume_source": "apple-below-cutoff",
+      "spelling_of": "節約"
+    },
+    {
+      "keyword": "予算",
+      "insights": {
+        "state": "abaixo_do_corte",
+        "meaning": "<500 searches or <10 impressions in the period, or outside top-500 of its genre"
+      },
+      "suggest": {
+        "state": "abaixo_do_corte",
+        "meaning": "query ok, term not among returned suggestions",
+        "role": "discovery only — the endpoint ignores the country"
+      },
+      "volume_source": "apple-below-cutoff",
+      "spelling_of": "予算"
+    },
+    {
+      "keyword": "お金",
+      "insights": {
+        "state": "abaixo_do_corte",
+        "meaning": "<500 searches or <10 impressions in the period, or outside top-500 of its genre"
+      },
+      "suggest": {
+        "state": "abaixo_do_corte",
+        "meaning": "query ok, term not among returned suggestions",
+        "role": "discovery only — the endpoint ignores the country"
+      },
+      "volume_source": "apple-below-cutoff",
+      "spelling_of": "お金"
+    },
+    {
+      "keyword": "家計",
+      "insights": {
+        "state": "abaixo_do_corte",
+        "meaning": "<500 searches or <10 impressions in the period, or outside top-500 of its genre"
+      },
+      "suggest": {
+        "state": "abaixo_do_corte",
+        "meaning": "query ok, term not among returned suggestions",
+        "role": "discovery only — the endpoint ignores the country"
+      },
+      "volume_source": "apple-below-cutoff",
+      "spelling_of": "家計"
+    },
+    {
+      "keyword": "記録",
+      "insights": {
+        "state": "abaixo_do_corte",
+        "meaning": "<500 searches or <10 impressions in the period, or outside top-500 of its genre"
+      },
+      "suggest": {
+        "state": "abaixo_do_corte",
+        "meaning": "query ok, term not among returned suggestions",
+        "role": "discovery only — the endpoint ignores the country"
+      },
+      "volume_source": "apple-below-cutoff",
+      "spelling_of": "記録"
+    },
+    {
+      "keyword": "簡単",
+      "insights": {
+        "state": "abaixo_do_corte",
+        "meaning": "<500 searches or <10 impressions in the period, or outside top-500 of its genre"
+      },
+      "suggest": {
+        "state": "abaixo_do_corte",
+        "meaning": "query ok, term not among returned suggestions",
+        "role": "discovery only — the endpoint ignores the country"
+      },
+      "volume_source": "apple-below-cutoff",
+      "spelling_of": "簡単"
+    },
+    {
+      "keyword": "かけいぼ",
+      "insights": {
+        "state": "ok",
+        "period": "2026-08",
+        "genre": "FINANCE",
+        "other_genres": [],
+        "pop_1to100": 60,
+        "pop_in_genre": 66,
+        "rank_in_genre": 251,
+        "pop_1to5": 3,
+        "history_1to100": [
+          [
+            "2026-06",
+            61
+          ],
+          [
+            "2026-07",
+            59
+          ],
+          [
+            "2026-08",
+            60
+          ]
+        ]
+      },
+      "suggest": {
+        "state": "abaixo_do_corte",
+        "meaning": "query ok, term not among returned suggestions",
+        "role": "discovery only — the endpoint ignores the country"
+      },
+      "volume_source": "apple-official",
+      "spelling_of": "かけいほ"
+    },
+    {
+      "keyword": "かけいほ",
+      "insights": {
+        "state": "abaixo_do_corte",
+        "meaning": "<500 searches or <10 impressions in the period, or outside top-500 of its genre"
+      },
+      "suggest": {
+        "state": "abaixo_do_corte",
+        "meaning": "query ok, term not among returned suggestions",
+        "role": "discovery only — the endpoint ignores the country"
+      },
+      "volume_source": "apple-below-cutoff",
+      "spelling_of": "かけいほ"
+    },
+    {
+      "keyword": "マネー",
+      "insights": {
+        "state": "abaixo_do_corte",
+        "meaning": "<500 searches or <10 impressions in the period, or outside top-500 of its genre"
+      },
+      "suggest": {
+        "state": "abaixo_do_corte",
+        "meaning": "query ok, term not among returned suggestions",
+        "role": "discovery only — the endpoint ignores the country"
+      },
+      "volume_source": "apple-below-cutoff",
+      "spelling_of": "マネー"
+    },
+    {
+      "keyword": "出費",
+      "insights": {
+        "state": "abaixo_do_corte",
+        "meaning": "<500 searches or <10 impressions in the period, or outside top-500 of its genre"
+      },
+      "suggest": {
+        "state": "ok",
+        "popularity_0to100": 25,
+        "role": "discovery only — the endpoint ignores the country"
+      },
+      "volume_source": "apple-below-cutoff",
+      "spelling_of": "出費"
+    },
+    {
+      "keyword": "お小遣い",
+      "insights": {
+        "state": "abaixo_do_corte",
+        "meaning": "<500 searches or <10 impressions in the period, or outside top-500 of its genre"
+      },
+      "suggest": {
+        "state": "abaixo_do_corte",
+        "meaning": "query ok, term not among returned suggestions",
+        "role": "discovery only — the endpoint ignores the country"
+      },
+      "volume_source": "apple-below-cutoff",
+      "spelling_of": "お小遣い"
+    },
+    {
+      "keyword": "貯金",
+      "insights": {
+        "state": "ok",
+        "period": "2026-08",
+        "genre": "FINANCE",
+        "other_genres": [],
+        "pop_1to100": 62,
+        "pop_in_genre": 68,
+        "rank_in_genre": 170,
+        "pop_1to5": 4,
+        "history_1to100": [
+          [
+            "2026-06",
+            63
+          ],
+          [
+            "2026-07",
+            61
+          ],
+          [
+            "2026-08",
+            62
+          ]
+        ]
+      },
+      "suggest": {
+        "state": "abaixo_do_corte",
+        "meaning": "query ok, term not among returned suggestions",
+        "role": "discovery only — the endpoint ignores the country"
+      },
+      "volume_source": "apple-official",
+      "spelling_of": "貯金"
+    },
+    {
+      "keyword": "生活費",
+      "insights": {
+        "state": "abaixo_do_corte",
+        "meaning": "<500 searches or <10 impressions in the period, or outside top-500 of its genre"
+      },
+      "suggest": {
+        "state": "abaixo_do_corte",
+        "meaning": "query ok, term not among returned suggestions",
+        "role": "discovery only — the endpoint ignores the country"
+      },
+      "volume_source": "apple-below-cutoff",
+      "spelling_of": "生活費"
+    },
+    {
+      "keyword": "家計簿",
+      "insights": {
+        "state": "ok",
+        "period": "2026-08",
+        "genre": "FINANCE",
+        "other_genres": [],
+        "pop_1to100": 81,
+        "pop_in_genre": 88,
+        "rank_in_genre": 9,
+        "pop_1to5": 5,
+        "history_1to100": [
+          [
+            "2026-06",
+            82
+          ],
+          [
+            "2026-07",
+            80
+          ],
+          [
+            "2026-08",
+            81
+          ]
+        ]
+      },
+      "suggest": {
+        "state": "abaixo_do_corte",
+        "meaning": "query ok, term not among returned suggestions",
+        "role": "discovery only — the endpoint ignores the country"
+      },
+      "volume_source": "apple-official",
+      "spelling_of": "家計簿"
+    },
+    {
+      "keyword": "支出管理",
+      "insights": {
+        "state": "abaixo_do_corte",
+        "meaning": "<500 searches or <10 impressions in the period, or outside top-500 of its genre"
+      },
+      "suggest": {
+        "state": "abaixo_do_corte",
+        "meaning": "query ok, term not among returned suggestions",
+        "role": "discovery only — the endpoint ignores the country"
+      },
+      "volume_source": "apple-below-cutoff",
+      "spelling_of": "支出管理"
+    },
+    {
+      "keyword": "シンプル支出管理",
+      "insights": {
+        "state": "abaixo_do_corte",
+        "meaning": "<500 searches or <10 impressions in the period, or outside top-500 of its genre"
+      },
+      "suggest": {
+        "state": "abaixo_do_corte",
+        "meaning": "query ok, term not among returned suggestions",
+        "role": "discovery only — the endpoint ignores the country"
+      },
+      "volume_source": "apple-below-cutoff",
+      "spelling_of": "シンフル支出管理"
+    },
+    {
+      "keyword": "シンフル支出管理",
+      "insights": {
+        "state": "abaixo_do_corte",
+        "meaning": "<500 searches or <10 impressions in the period, or outside top-500 of its genre"
+      },
+      "suggest": {
+        "state": "abaixo_do_corte",
+        "meaning": "query ok, term not among returned suggestions",
+        "role": "discovery only — the endpoint ignores the country"
+      },
+      "volume_source": "apple-below-cutoff",
+      "spelling_of": "シンフル支出管理"
+    },
+    {
+      "keyword": "節約・予算・お金の見える化",
+      "insights": {
+        "state": "abaixo_do_corte",
+        "meaning": "<500 searches or <10 impressions in the period, or outside top-500 of its genre"
+      },
+      "suggest": {
+        "state": "abaixo_do_corte",
+        "meaning": "query ok, term not among returned suggestions",
+        "role": "discovery only — the endpoint ignores the country"
+      },
+      "volume_source": "apple-below-cutoff",
+      "spelling_of": "節約・予算・お金の見える化"
+    },
+    {
+      "keyword": "おこづかい帳",
+      "insights": {
+        "state": "ok",
+        "period": "2026-08",
+        "genre": "FINANCE",
+        "other_genres": [],
+        "pop_1to100": 58,
+        "pop_in_genre": 64,
+        "rank_in_genre": 311,
+        "pop_1to5": 3,
+        "history_1to100": [
+          [
+            "2026-06",
+            58
+          ],
+          [
+            "2026-07",
+            57
+          ],
+          [
+            "2026-08",
+            58
+          ]
+        ]
+      },
+      "suggest": {
+        "state": "abaixo_do_corte",
+        "meaning": "query ok, term not among returned suggestions",
+        "role": "discovery only — the endpoint ignores the country"
+      },
+      "volume_source": "apple-official",
+      "spelling_of": "おこつかい帳"
+    },
+    {
+      "keyword": "おこつかい帳",
+      "insights": {
+        "state": "abaixo_do_corte",
+        "meaning": "<500 searches or <10 impressions in the period, or outside top-500 of its genre"
+      },
+      "suggest": {
+        "state": "abaixo_do_corte",
+        "meaning": "query ok, term not among returned suggestions",
+        "role": "discovery only — the endpoint ignores the country"
+      },
+      "volume_source": "apple-below-cutoff",
+      "spelling_of": "おこつかい帳"
+    },
+    {
+      "keyword": "シンプル家計簿",
+      "insights": {
+        "state": "ok",
+        "period": "2026-07",
+        "genre": "FINANCE",
+        "other_genres": [],
+        "pop_1to100": 54,
+        "pop_in_genre": 59,
+        "rank_in_genre": 498,
+        "pop_1to5": 3,
+        "history_1to100": [
+          [
+            "2026-07",
+            54
+          ]
+        ]
+      },
+      "suggest": {
+        "state": "abaixo_do_corte",
+        "meaning": "query ok, term not among returned suggestions",
+        "role": "discovery only — the endpoint ignores the country"
+      },
+      "volume_source": "apple-official",
+      "spelling_of": "シンフル家計簿"
+    },
+    {
+      "keyword": "シンフル家計簿",
+      "insights": {
+        "state": "abaixo_do_corte",
+        "meaning": "<500 searches or <10 impressions in the period, or outside top-500 of its genre"
+      },
+      "suggest": {
+        "state": "abaixo_do_corte",
+        "meaning": "query ok, term not among returned suggestions",
+        "role": "discovery only — the endpoint ignores the country"
+      },
+      "volume_source": "apple-below-cutoff",
+      "spelling_of": "シンフル家計簿"
+    },
+    {
+      "keyword": "かんたん",
+      "insights": {
+        "state": "abaixo_do_corte",
+        "meaning": "<500 searches or <10 impressions in the period, or outside top-500 of its genre"
+      },
+      "suggest": {
+        "state": "abaixo_do_corte",
+        "meaning": "query ok, term not among returned suggestions",
+        "role": "discovery only — the endpoint ignores the country"
+      },
+      "volume_source": "apple-below-cutoff",
+      "spelling_of": "かんたん"
+    },
+    {
+      "keyword": "personal finance",
+      "insights": {
+        "state": "abaixo_do_corte",
+        "meaning": "<500 searches or <10 impressions in the period, or outside top-500 of its genre"
+      },
+      "suggest": {
+        "state": "abaixo_do_corte",
+        "meaning": "query ok, term not among returned suggestions",
+        "role": "discovery only — the endpoint ignores the country"
+      },
+      "volume_source": "apple-below-cutoff",
+      "spelling_of": "personal finance"
+    },
+    {
+      "keyword": "簡単お小遣い帳",
+      "insights": {
+        "state": "abaixo_do_corte",
+        "meaning": "<500 searches or <10 impressions in the period, or outside top-500 of its genre"
+      },
+      "suggest": {
+        "state": "abaixo_do_corte",
+        "meaning": "query ok, term not among returned suggestions",
+        "role": "discovery only — the endpoint ignores the country"
+      },
+      "volume_source": "apple-below-cutoff",
+      "spelling_of": "簡単お小遣い帳"
+    },
+    {
+      "keyword": "家計簿アプリ",
+      "insights": {
+        "state": "ok",
+        "period": "2026-08",
+        "genre": "FINANCE",
+        "other_genres": [],
+        "pop_1to100": 69,
+        "pop_in_genre": 76,
+        "rank_in_genre": 62,
+        "pop_1to5": 4,
+        "history_1to100": [
+          [
+            "2026-06",
+            70
+          ],
+          [
+            "2026-07",
+            68
+          ],
+          [
+            "2026-08",
+            69
+          ]
+        ]
+      },
+      "suggest": {
+        "state": "abaixo_do_corte",
+        "meaning": "query ok, term not among returned suggestions",
+        "role": "discovery only — the endpoint ignores the country"
+      },
+      "volume_source": "apple-official",
+      "spelling_of": "家計簿アフリ"
+    },
+    {
+      "keyword": "家計簿アフリ",
+      "insights": {
+        "state": "abaixo_do_corte",
+        "meaning": "<500 searches or <10 impressions in the period, or outside top-500 of its genre"
+      },
+      "suggest": {
+        "state": "abaixo_do_corte",
+        "meaning": "query ok, term not among returned suggestions",
+        "role": "discovery only — the endpoint ignores the country"
+      },
+      "volume_source": "apple-below-cutoff",
+      "spelling_of": "家計簿アフリ"
+    },
+    {
+      "keyword": "家計簿 無料",
+      "insights": {
+        "state": "abaixo_do_corte",
+        "meaning": "<500 searches or <10 impressions in the period, or outside top-500 of its genre"
+      },
+      "suggest": {
+        "state": "abaixo_do_corte",
+        "meaning": "query ok, term not among returned suggestions",
+        "role": "discovery only — the endpoint ignores the country"
+      },
+      "volume_source": "apple-below-cutoff",
+      "spelling_of": "家計簿 無料"
+    },
+    {
+      "keyword": "家計簿 シンプル",
+      "insights": {
+        "state": "abaixo_do_corte",
+        "meaning": "<500 searches or <10 impressions in the period, or outside top-500 of its genre"
+      },
+      "suggest": {
+        "state": "abaixo_do_corte",
+        "meaning": "query ok, term not among returned suggestions",
+        "role": "discovery only — the endpoint ignores the country"
+      },
+      "volume_source": "apple-below-cutoff",
+      "spelling_of": "家計簿 シンフル"
+    },
+    {
+      "keyword": "家計簿 シンフル",
+      "insights": {
+        "state": "abaixo_do_corte",
+        "meaning": "<500 searches or <10 impressions in the period, or outside top-500 of its genre"
+      },
+      "suggest": {
+        "state": "abaixo_do_corte",
+        "meaning": "query ok, term not among returned suggestions",
+        "role": "discovery only — the endpoint ignores the country"
+      },
+      "volume_source": "apple-below-cutoff",
+      "spelling_of": "家計簿 シンフル"
+    },
+    {
+      "keyword": "家計簿 簡単",
+      "insights": {
+        "state": "abaixo_do_corte",
+        "meaning": "<500 searches or <10 impressions in the period, or outside top-500 of its genre"
+      },
+      "suggest": {
+        "state": "abaixo_do_corte",
+        "meaning": "query ok, term not among returned suggestions",
+        "role": "discovery only — the endpoint ignores the country"
+      },
+      "volume_source": "apple-below-cutoff",
+      "spelling_of": "家計簿 簡単"
+    },
+    {
+      "keyword": "家計簿 オフライン",
+      "insights": {
+        "state": "abaixo_do_corte",
+        "meaning": "<500 searches or <10 impressions in the period, or outside top-500 of its genre"
+      },
+      "suggest": {
+        "state": "abaixo_do_corte",
+        "meaning": "query ok, term not among returned suggestions",
+        "role": "discovery only — the endpoint ignores the country"
+      },
+      "volume_source": "apple-below-cutoff",
+      "spelling_of": "家計簿 オフライン"
+    },
+    {
+      "keyword": "家計簿 広告なし",
+      "insights": {
+        "state": "abaixo_do_corte",
+        "meaning": "<500 searches or <10 impressions in the period, or outside top-500 of its genre"
+      },
+      "suggest": {
+        "state": "abaixo_do_corte",
+        "meaning": "query ok, term not among returned suggestions",
+        "role": "discovery only — the endpoint ignores the country"
+      },
+      "volume_source": "apple-below-cutoff",
+      "spelling_of": "家計簿 広告なし"
+    },
+    {
+      "keyword": "家計簿 ウィジェット",
+      "insights": {
+        "state": "abaixo_do_corte",
+        "meaning": "<500 searches or <10 impressions in the period, or outside top-500 of its genre"
+      },
+      "suggest": {
+        "state": "abaixo_do_corte",
+        "meaning": "query ok, term not among returned suggestions",
+        "role": "discovery only — the endpoint ignores the country"
+      },
+      "volume_source": "apple-below-cutoff",
+      "spelling_of": "家計簿 ウィシェット"
+    },
+    {
+      "keyword": "家計簿 ウィシェット",
+      "insights": {
+        "state": "abaixo_do_corte",
+        "meaning": "<500 searches or <10 impressions in the period, or outside top-500 of its genre"
+      },
+      "suggest": {
+        "state": "abaixo_do_corte",
+        "meaning": "query ok, term not among returned suggestions",
+        "role": "discovery only — the endpoint ignores the country"
+      },
+      "volume_source": "apple-below-cutoff",
+      "spelling_of": "家計簿 ウィシェット"
+    },
+    {
+      "keyword": "家計簿 カレンダー",
+      "insights": {
+        "state": "abaixo_do_corte",
+        "meaning": "<500 searches or <10 impressions in the period, or outside top-500 of its genre"
+      },
+      "suggest": {
+        "state": "abaixo_do_corte",
+        "meaning": "query ok, term not among returned suggestions",
+        "role": "discovery only — the endpoint ignores the country"
+      },
+      "volume_source": "apple-below-cutoff",
+      "spelling_of": "家計簿 カレンター"
+    },
+    {
+      "keyword": "家計簿 カレンター",
+      "insights": {
+        "state": "abaixo_do_corte",
+        "meaning": "<500 searches or <10 impressions in the period, or outside top-500 of its genre"
+      },
+      "suggest": {
+        "state": "abaixo_do_corte",
+        "meaning": "query ok, term not among returned suggestions",
+        "role": "discovery only — the endpoint ignores the country"
+      },
+      "volume_source": "apple-below-cutoff",
+      "spelling_of": "家計簿 カレンター"
+    },
+    {
+      "keyword": "家計簿 エクセル",
+      "insights": {
+        "state": "abaixo_do_corte",
+        "meaning": "<500 searches or <10 impressions in the period, or outside top-500 of its genre"
+      },
+      "suggest": {
+        "state": "abaixo_do_corte",
+        "meaning": "query ok, term not among returned suggestions",
+        "role": "discovery only — the endpoint ignores the country"
+      },
+      "volume_source": "apple-below-cutoff",
+      "spelling_of": "家計簿 エクセル"
+    },
+    {
+      "keyword": "支出管理アプリ",
+      "insights": {
+        "state": "abaixo_do_corte",
+        "meaning": "<500 searches or <10 impressions in the period, or outside top-500 of its genre"
+      },
+      "suggest": {
+        "state": "abaixo_do_corte",
+        "meaning": "query ok, term not among returned suggestions",
+        "role": "discovery only — the endpoint ignores the country"
+      },
+      "volume_source": "apple-below-cutoff",
+      "spelling_of": "支出管理アフリ"
+    },
+    {
+      "keyword": "支出管理アフリ",
+      "insights": {
+        "state": "abaixo_do_corte",
+        "meaning": "<500 searches or <10 impressions in the period, or outside top-500 of its genre"
+      },
+      "suggest": {
+        "state": "abaixo_do_corte",
+        "meaning": "query ok, term not among returned suggestions",
+        "role": "discovery only — the endpoint ignores the country"
+      },
+      "volume_source": "apple-below-cutoff",
+      "spelling_of": "支出管理アフリ"
+    },
+    {
+      "keyword": "支出記録",
+      "insights": {
+        "state": "abaixo_do_corte",
+        "meaning": "<500 searches or <10 impressions in the period, or outside top-500 of its genre"
+      },
+      "suggest": {
+        "state": "abaixo_do_corte",
+        "meaning": "query ok, term not among returned suggestions",
+        "role": "discovery only — the endpoint ignores the country"
+      },
+      "volume_source": "apple-below-cutoff",
+      "spelling_of": "支出記録"
+    },
+    {
+      "keyword": "支出 カテゴリ",
+      "insights": {
+        "state": "abaixo_do_corte",
+        "meaning": "<500 searches or <10 impressions in the period, or outside top-500 of its genre"
+      },
+      "suggest": {
+        "state": "abaixo_do_corte",
+        "meaning": "query ok, term not among returned suggestions",
+        "role": "discovery only — the endpoint ignores the country"
+      },
+      "volume_source": "apple-below-cutoff",
+      "spelling_of": "支出 カテコリ"
+    },
+    {
+      "keyword": "支出 カテコリ",
+      "insights": {
+        "state": "abaixo_do_corte",
+        "meaning": "<500 searches or <10 impressions in the period, or outside top-500 of its genre"
+      },
+      "suggest": {
+        "state": "abaixo_do_corte",
+        "meaning": "query ok, term not among returned suggestions",
+        "role": "discovery only — the endpoint ignores the country"
+      },
+      "volume_source": "apple-below-cutoff",
+      "spelling_of": "支出 カテコリ"
+    },
+    {
+      "keyword": "月の支出",
+      "insights": {
+        "state": "abaixo_do_corte",
+        "meaning": "<500 searches or <10 impressions in the period, or outside top-500 of its genre"
+      },
+      "suggest": {
+        "state": "abaixo_do_corte",
+        "meaning": "query ok, term not among returned suggestions",
+        "role": "discovery only — the endpoint ignores the country"
+      },
+      "volume_source": "apple-below-cutoff",
+      "spelling_of": "月の支出"
+    },
+    {
+      "keyword": "支出 グラフ",
+      "insights": {
+        "state": "abaixo_do_corte",
+        "meaning": "<500 searches or <10 impressions in the period, or outside top-500 of its genre"
+      },
+      "suggest": {
+        "state": "abaixo_do_corte",
+        "meaning": "query ok, term not among returned suggestions",
+        "role": "discovery only — the endpoint ignores the country"
+      },
+      "volume_source": "apple-below-cutoff",
+      "spelling_of": "支出 クラフ"
+    },
+    {
+      "keyword": "支出 クラフ",
+      "insights": {
+        "state": "abaixo_do_corte",
+        "meaning": "<500 searches or <10 impressions in the period, or outside top-500 of its genre"
+      },
+      "suggest": {
+        "state": "abaixo_do_corte",
+        "meaning": "query ok, term not among returned suggestions",
+        "role": "discovery only — the endpoint ignores the country"
+      },
+      "volume_source": "apple-below-cutoff",
+      "spelling_of": "支出 クラフ"
+    },
+    {
+      "keyword": "支出合計",
+      "insights": {
+        "state": "abaixo_do_corte",
+        "meaning": "<500 searches or <10 impressions in the period, or outside top-500 of its genre"
+      },
+      "suggest": {
+        "state": "abaixo_do_corte",
+        "meaning": "query ok, term not among returned suggestions",
+        "role": "discovery only — the endpoint ignores the country"
+      },
+      "volume_source": "apple-below-cutoff",
+      "spelling_of": "支出合計"
+    },
+    {
+      "keyword": "固定費 管理",
+      "insights": {
+        "state": "abaixo_do_corte",
+        "meaning": "<500 searches or <10 impressions in the period, or outside top-500 of its genre"
+      },
+      "suggest": {
+        "state": "abaixo_do_corte",
+        "meaning": "query ok, term not among returned suggestions",
+        "role": "discovery only — the endpoint ignores the country"
+      },
+      "volume_source": "apple-below-cutoff",
+      "spelling_of": "固定費 管理"
+    },
+    {
+      "keyword": "固定費 アプリ",
+      "insights": {
+        "state": "abaixo_do_corte",
+        "meaning": "<500 searches or <10 impressions in the period, or outside top-500 of its genre"
+      },
+      "suggest": {
+        "state": "abaixo_do_corte",
+        "meaning": "query ok, term not among returned suggestions",
+        "role": "discovery only — the endpoint ignores the country"
+      },
+      "volume_source": "apple-below-cutoff",
+      "spelling_of": "固定費 アフリ"
+    },
+    {
+      "keyword": "固定費 アフリ",
+      "insights": {
+        "state": "abaixo_do_corte",
+        "meaning": "<500 searches or <10 impressions in the period, or outside top-500 of its genre"
+      },
+      "suggest": {
+        "state": "abaixo_do_corte",
+        "meaning": "query ok, term not among returned suggestions",
+        "role": "discovery only — the endpoint ignores the country"
+      },
+      "volume_source": "apple-below-cutoff",
+      "spelling_of": "固定費 アフリ"
+    },
+    {
+      "keyword": "定期支出",
+      "insights": {
+        "state": "abaixo_do_corte",
+        "meaning": "<500 searches or <10 impressions in the period, or outside top-500 of its genre"
+      },
+      "suggest": {
+        "state": "abaixo_do_corte",
+        "meaning": "query ok, term not among returned suggestions",
+        "role": "discovery only — the endpoint ignores the country"
+      },
+      "volume_source": "apple-below-cutoff",
+      "spelling_of": "定期支出"
+    },
+    {
+      "keyword": "予算 管理",
+      "insights": {
+        "state": "abaixo_do_corte",
+        "meaning": "<500 searches or <10 impressions in the period, or outside top-500 of its genre"
+      },
+      "suggest": {
+        "state": "abaixo_do_corte",
+        "meaning": "query ok, term not among returned suggestions",
+        "role": "discovery only — the endpoint ignores the country"
+      },
+      "volume_source": "apple-below-cutoff",
+      "spelling_of": "予算 管理"
+    },
+    {
+      "keyword": "予算 カテゴリ",
+      "insights": {
+        "state": "abaixo_do_corte",
+        "meaning": "<500 searches or <10 impressions in the period, or outside top-500 of its genre"
+      },
+      "suggest": {
+        "state": "abaixo_do_corte",
+        "meaning": "query ok, term not among returned suggestions",
+        "role": "discovery only — the endpoint ignores the country"
+      },
+      "volume_source": "apple-below-cutoff",
+      "spelling_of": "予算 カテコリ"
+    },
+    {
+      "keyword": "予算 カテコリ",
+      "insights": {
+        "state": "abaixo_do_corte",
+        "meaning": "<500 searches or <10 impressions in the period, or outside top-500 of its genre"
+      },
+      "suggest": {
+        "state": "abaixo_do_corte",
+        "meaning": "query ok, term not among returned suggestions",
+        "role": "discovery only — the endpoint ignores the country"
+      },
+      "volume_source": "apple-below-cutoff",
+      "spelling_of": "予算 カテコリ"
+    },
+    {
+      "keyword": "月予算",
+      "insights": {
+        "state": "abaixo_do_corte",
+        "meaning": "<500 searches or <10 impressions in the period, or outside top-500 of its genre"
+      },
+      "suggest": {
+        "state": "abaixo_do_corte",
+        "meaning": "query ok, term not among returned suggestions",
+        "role": "discovery only — the endpoint ignores the country"
+      },
+      "volume_source": "apple-below-cutoff",
+      "spelling_of": "月予算"
+    },
+    {
+      "keyword": "節約 家計簿",
+      "insights": {
+        "state": "abaixo_do_corte",
+        "meaning": "<500 searches or <10 impressions in the period, or outside top-500 of its genre"
+      },
+      "suggest": {
+        "state": "abaixo_do_corte",
+        "meaning": "query ok, term not among returned suggestions",
+        "role": "discovery only — the endpoint ignores the country"
+      },
+      "volume_source": "apple-below-cutoff",
+      "spelling_of": "節約 家計簿"
+    },
+    {
+      "keyword": "節約アプリ",
+      "insights": {
+        "state": "abaixo_do_corte",
+        "meaning": "<500 searches or <10 impressions in the period, or outside top-500 of its genre"
+      },
+      "suggest": {
+        "state": "abaixo_do_corte",
+        "meaning": "query ok, term not among returned suggestions",
+        "role": "discovery only — the endpoint ignores the country"
+      },
+      "volume_source": "apple-below-cutoff",
+      "spelling_of": "節約アフリ"
+    },
+    {
+      "keyword": "節約アフリ",
+      "insights": {
+        "state": "abaixo_do_corte",
+        "meaning": "<500 searches or <10 impressions in the period, or outside top-500 of its genre"
+      },
+      "suggest": {
+        "state": "abaixo_do_corte",
+        "meaning": "query ok, term not among returned suggestions",
+        "role": "discovery only — the endpoint ignores the country"
+      },
+      "volume_source": "apple-below-cutoff",
+      "spelling_of": "節約アフリ"
+    },
+    {
+      "keyword": "生活費 管理",
+      "insights": {
+        "state": "abaixo_do_corte",
+        "meaning": "<500 searches or <10 impressions in the period, or outside top-500 of its genre"
+      },
+      "suggest": {
+        "state": "abaixo_do_corte",
+        "meaning": "query ok, term not among returned suggestions",
+        "role": "discovery only — the endpoint ignores the country"
+      },
+      "volume_source": "apple-below-cutoff",
+      "spelling_of": "生活費 管理"
+    },
+    {
+      "keyword": "生活費 記録",
+      "insights": {
+        "state": "abaixo_do_corte",
+        "meaning": "<500 searches or <10 impressions in the period, or outside top-500 of its genre"
+      },
+      "suggest": {
+        "state": "abaixo_do_corte",
+        "meaning": "query ok, term not among returned suggestions",
+        "role": "discovery only — the endpoint ignores the country"
+      },
+      "volume_source": "apple-below-cutoff",
+      "spelling_of": "生活費 記録"
+    },
+    {
+      "keyword": "出費 記録",
+      "insights": {
+        "state": "abaixo_do_corte",
+        "meaning": "<500 searches or <10 impressions in the period, or outside top-500 of its genre"
+      },
+      "suggest": {
+        "state": "abaixo_do_corte",
+        "meaning": "query ok, term not among returned suggestions",
+        "role": "discovery only — the endpoint ignores the country"
+      },
+      "volume_source": "apple-below-cutoff",
+      "spelling_of": "出費 記録"
+    },
+    {
+      "keyword": "出費 管理",
+      "insights": {
+        "state": "abaixo_do_corte",
+        "meaning": "<500 searches or <10 impressions in the period, or outside top-500 of its genre"
+      },
+      "suggest": {
+        "state": "abaixo_do_corte",
+        "meaning": "query ok, term not among returned suggestions",
+        "role": "discovery only — the endpoint ignores the country"
+      },
+      "volume_source": "apple-below-cutoff",
+      "spelling_of": "出費 管理"
+    },
+    {
+      "keyword": "お金 管理 アプリ",
+      "insights": {
+        "state": "abaixo_do_corte",
+        "meaning": "<500 searches or <10 impressions in the period, or outside top-500 of its genre"
+      },
+      "suggest": {
+        "state": "abaixo_do_corte",
+        "meaning": "query ok, term not among returned suggestions",
+        "role": "discovery only — the endpoint ignores the country"
+      },
+      "volume_source": "apple-below-cutoff",
+      "spelling_of": "お金 管理 アフリ"
+    },
+    {
+      "keyword": "お金 管理 アフリ",
+      "insights": {
+        "state": "abaixo_do_corte",
+        "meaning": "<500 searches or <10 impressions in the period, or outside top-500 of its genre"
+      },
+      "suggest": {
+        "state": "abaixo_do_corte",
+        "meaning": "query ok, term not among returned suggestions",
+        "role": "discovery only — the endpoint ignores the country"
+      },
+      "volume_source": "apple-below-cutoff",
+      "spelling_of": "お金 管理 アフリ"
+    },
+    {
+      "keyword": "家計 管理",
+      "insights": {
+        "state": "abaixo_do_corte",
+        "meaning": "<500 searches or <10 impressions in the period, or outside top-500 of its genre"
+      },
+      "suggest": {
+        "state": "abaixo_do_corte",
+        "meaning": "query ok, term not among returned suggestions",
+        "role": "discovery only — the endpoint ignores the country"
+      },
+      "volume_source": "apple-below-cutoff",
+      "spelling_of": "家計 管理"
+    },
+    {
+      "keyword": "かけいぼ 簡単",
+      "insights": {
+        "state": "abaixo_do_corte",
+        "meaning": "<500 searches or <10 impressions in the period, or outside top-500 of its genre"
+      },
+      "suggest": {
+        "state": "abaixo_do_corte",
+        "meaning": "query ok, term not among returned suggestions",
+        "role": "discovery only — the endpoint ignores the country"
+      },
+      "volume_source": "apple-below-cutoff",
+      "spelling_of": "かけいほ 簡単"
+    },
+    {
+      "keyword": "かけいほ 簡単",
+      "insights": {
+        "state": "abaixo_do_corte",
+        "meaning": "<500 searches or <10 impressions in the period, or outside top-500 of its genre"
+      },
+      "suggest": {
+        "state": "abaixo_do_corte",
+        "meaning": "query ok, term not among returned suggestions",
+        "role": "discovery only — the endpoint ignores the country"
+      },
+      "volume_source": "apple-below-cutoff",
+      "spelling_of": "かけいほ 簡単"
+    },
+    {
+      "keyword": "お小遣い 管理",
+      "insights": {
+        "state": "abaixo_do_corte",
+        "meaning": "<500 searches or <10 impressions in the period, or outside top-500 of its genre"
+      },
+      "suggest": {
+        "state": "abaixo_do_corte",
+        "meaning": "query ok, term not among returned suggestions",
+        "role": "discovery only — the endpoint ignores the country"
+      },
+      "volume_source": "apple-below-cutoff",
+      "spelling_of": "お小遣い 管理"
+    },
+    {
+      "keyword": "貯金 アプリ",
+      "insights": {
+        "state": "abaixo_do_corte",
+        "meaning": "<500 searches or <10 impressions in the period, or outside top-500 of its genre"
+      },
+      "suggest": {
+        "state": "abaixo_do_corte",
+        "meaning": "query ok, term not among returned suggestions",
+        "role": "discovery only — the endpoint ignores the country"
+      },
+      "volume_source": "apple-below-cutoff",
+      "spelling_of": "貯金 アフリ"
+    },
+    {
+      "keyword": "貯金 アフリ",
+      "insights": {
+        "state": "abaixo_do_corte",
+        "meaning": "<500 searches or <10 impressions in the period, or outside top-500 of its genre"
+      },
+      "suggest": {
+        "state": "abaixo_do_corte",
+        "meaning": "query ok, term not among returned suggestions",
+        "role": "discovery only — the endpoint ignores the country"
+      },
+      "volume_source": "apple-below-cutoff",
+      "spelling_of": "貯金 アフリ"
+    },
+    {
+      "keyword": "収支 管理",
+      "insights": {
+        "state": "abaixo_do_corte",
+        "meaning": "<500 searches or <10 impressions in the period, or outside top-500 of its genre"
+      },
+      "suggest": {
+        "state": "abaixo_do_corte",
+        "meaning": "query ok, term not among returned suggestions",
+        "role": "discovery only — the endpoint ignores the country"
+      },
+      "volume_source": "apple-below-cutoff",
+      "spelling_of": "収支 管理"
+    }
+  ],
+  "terms": {
+    "支出": {
+      "volume_source": "apple-below-cutoff",
+      "best_spelling": "支出",
+      "pop_1to100": null,
+      "spellings": [
+        "支出"
+      ]
+    },
+    "収支": {
+      "volume_source": "apple-official",
+      "best_spelling": "収支",
+      "pop_1to100": 60,
+      "spellings": [
+        "収支"
+      ]
+    },
+    "節約": {
+      "volume_source": "apple-below-cutoff",
+      "best_spelling": "節約",
+      "pop_1to100": null,
+      "spellings": [
+        "節約"
+      ]
+    },
+    "予算": {
+      "volume_source": "apple-below-cutoff",
+      "best_spelling": "予算",
+      "pop_1to100": null,
+      "spellings": [
+        "予算"
+      ]
+    },
+    "お金": {
+      "volume_source": "apple-below-cutoff",
+      "best_spelling": "お金",
+      "pop_1to100": null,
+      "spellings": [
+        "お金"
+      ]
+    },
+    "家計": {
+      "volume_source": "apple-below-cutoff",
+      "best_spelling": "家計",
+      "pop_1to100": null,
+      "spellings": [
+        "家計"
+      ]
+    },
+    "記録": {
+      "volume_source": "apple-below-cutoff",
+      "best_spelling": "記録",
+      "pop_1to100": null,
+      "spellings": [
+        "記録"
+      ]
+    },
+    "簡単": {
+      "volume_source": "apple-below-cutoff",
+      "best_spelling": "簡単",
+      "pop_1to100": null,
+      "spellings": [
+        "簡単"
+      ]
+    },
+    "かけいほ": {
+      "volume_source": "apple-official",
+      "best_spelling": "かけいぼ",
+      "pop_1to100": 60,
+      "spellings": [
+        "かけいほ",
+        "かけいぼ"
+      ]
+    },
+    "マネー": {
+      "volume_source": "apple-below-cutoff",
+      "best_spelling": "マネー",
+      "pop_1to100": null,
+      "spellings": [
+        "マネー"
+      ]
+    },
+    "出費": {
+      "volume_source": "apple-below-cutoff",
+      "best_spelling": "出費",
+      "pop_1to100": null,
+      "spellings": [
+        "出費"
+      ]
+    },
+    "お小遣い": {
+      "volume_source": "apple-below-cutoff",
+      "best_spelling": "お小遣い",
+      "pop_1to100": null,
+      "spellings": [
+        "お小遣い"
+      ]
+    },
+    "貯金": {
+      "volume_source": "apple-official",
+      "best_spelling": "貯金",
+      "pop_1to100": 62,
+      "spellings": [
+        "貯金"
+      ]
+    },
+    "生活費": {
+      "volume_source": "apple-below-cutoff",
+      "best_spelling": "生活費",
+      "pop_1to100": null,
+      "spellings": [
+        "生活費"
+      ]
+    },
+    "家計簿": {
+      "volume_source": "apple-official",
+      "best_spelling": "家計簿",
+      "pop_1to100": 81,
+      "spellings": [
+        "家計簿"
+      ]
+    },
+    "支出管理": {
+      "volume_source": "apple-below-cutoff",
+      "best_spelling": "支出管理",
+      "pop_1to100": null,
+      "spellings": [
+        "支出管理"
+      ]
+    },
+    "シンフル支出管理": {
+      "volume_source": "apple-below-cutoff",
+      "best_spelling": "シンプル支出管理",
+      "pop_1to100": null,
+      "spellings": [
+        "シンフル支出管理",
+        "シンプル支出管理"
+      ]
+    },
+    "節約・予算・お金の見える化": {
+      "volume_source": "apple-below-cutoff",
+      "best_spelling": "節約・予算・お金の見える化",
+      "pop_1to100": null,
+      "spellings": [
+        "節約・予算・お金の見える化"
+      ]
+    },
+    "おこつかい帳": {
+      "volume_source": "apple-official",
+      "best_spelling": "おこづかい帳",
+      "pop_1to100": 58,
+      "spellings": [
+        "おこつかい帳",
+        "おこづかい帳"
+      ]
+    },
+    "シンフル家計簿": {
+      "volume_source": "apple-official",
+      "best_spelling": "シンプル家計簿",
+      "pop_1to100": 54,
+      "spellings": [
+        "シンフル家計簿",
+        "シンプル家計簿"
+      ]
+    },
+    "かんたん": {
+      "volume_source": "apple-below-cutoff",
+      "best_spelling": "かんたん",
+      "pop_1to100": null,
+      "spellings": [
+        "かんたん"
+      ]
+    },
+    "personal finance": {
+      "volume_source": "apple-below-cutoff",
+      "best_spelling": "personal finance",
+      "pop_1to100": null,
+      "spellings": [
+        "personal finance"
+      ]
+    },
+    "簡単お小遣い帳": {
+      "volume_source": "apple-below-cutoff",
+      "best_spelling": "簡単お小遣い帳",
+      "pop_1to100": null,
+      "spellings": [
+        "簡単お小遣い帳"
+      ]
+    },
+    "家計簿アフリ": {
+      "volume_source": "apple-official",
+      "best_spelling": "家計簿アプリ",
+      "pop_1to100": 69,
+      "spellings": [
+        "家計簿アフリ",
+        "家計簿アプリ"
+      ]
+    },
+    "家計簿 無料": {
+      "volume_source": "apple-below-cutoff",
+      "best_spelling": "家計簿 無料",
+      "pop_1to100": null,
+      "spellings": [
+        "家計簿 無料"
+      ]
+    },
+    "家計簿 シンフル": {
+      "volume_source": "apple-below-cutoff",
+      "best_spelling": "家計簿 シンプル",
+      "pop_1to100": null,
+      "spellings": [
+        "家計簿 シンフル",
+        "家計簿 シンプル"
+      ]
+    },
+    "家計簿 簡単": {
+      "volume_source": "apple-below-cutoff",
+      "best_spelling": "家計簿 簡単",
+      "pop_1to100": null,
+      "spellings": [
+        "家計簿 簡単"
+      ]
+    },
+    "家計簿 オフライン": {
+      "volume_source": "apple-below-cutoff",
+      "best_spelling": "家計簿 オフライン",
+      "pop_1to100": null,
+      "spellings": [
+        "家計簿 オフライン"
+      ]
+    },
+    "家計簿 広告なし": {
+      "volume_source": "apple-below-cutoff",
+      "best_spelling": "家計簿 広告なし",
+      "pop_1to100": null,
+      "spellings": [
+        "家計簿 広告なし"
+      ]
+    },
+    "家計簿 ウィシェット": {
+      "volume_source": "apple-below-cutoff",
+      "best_spelling": "家計簿 ウィジェット",
+      "pop_1to100": null,
+      "spellings": [
+        "家計簿 ウィシェット",
+        "家計簿 ウィジェット"
+      ]
+    },
+    "家計簿 カレンター": {
+      "volume_source": "apple-below-cutoff",
+      "best_spelling": "家計簿 カレンダー",
+      "pop_1to100": null,
+      "spellings": [
+        "家計簿 カレンター",
+        "家計簿 カレンダー"
+      ]
+    },
+    "家計簿 エクセル": {
+      "volume_source": "apple-below-cutoff",
+      "best_spelling": "家計簿 エクセル",
+      "pop_1to100": null,
+      "spellings": [
+        "家計簿 エクセル"
+      ]
+    },
+    "支出管理アフリ": {
+      "volume_source": "apple-below-cutoff",
+      "best_spelling": "支出管理アプリ",
+      "pop_1to100": null,
+      "spellings": [
+        "支出管理アフリ",
+        "支出管理アプリ"
+      ]
+    },
+    "支出記録": {
+      "volume_source": "apple-below-cutoff",
+      "best_spelling": "支出記録",
+      "pop_1to100": null,
+      "spellings": [
+        "支出記録"
+      ]
+    },
+    "支出 カテコリ": {
+      "volume_source": "apple-below-cutoff",
+      "best_spelling": "支出 カテゴリ",
+      "pop_1to100": null,
+      "spellings": [
+        "支出 カテコリ",
+        "支出 カテゴリ"
+      ]
+    },
+    "月の支出": {
+      "volume_source": "apple-below-cutoff",
+      "best_spelling": "月の支出",
+      "pop_1to100": null,
+      "spellings": [
+        "月の支出"
+      ]
+    },
+    "支出 クラフ": {
+      "volume_source": "apple-below-cutoff",
+      "best_spelling": "支出 グラフ",
+      "pop_1to100": null,
+      "spellings": [
+        "支出 クラフ",
+        "支出 グラフ"
+      ]
+    },
+    "支出合計": {
+      "volume_source": "apple-below-cutoff",
+      "best_spelling": "支出合計",
+      "pop_1to100": null,
+      "spellings": [
+        "支出合計"
+      ]
+    },
+    "固定費 管理": {
+      "volume_source": "apple-below-cutoff",
+      "best_spelling": "固定費 管理",
+      "pop_1to100": null,
+      "spellings": [
+        "固定費 管理"
+      ]
+    },
+    "固定費 アフリ": {
+      "volume_source": "apple-below-cutoff",
+      "best_spelling": "固定費 アプリ",
+      "pop_1to100": null,
+      "spellings": [
+        "固定費 アフリ",
+        "固定費 アプリ"
+      ]
+    },
+    "定期支出": {
+      "volume_source": "apple-below-cutoff",
+      "best_spelling": "定期支出",
+      "pop_1to100": null,
+      "spellings": [
+        "定期支出"
+      ]
+    },
+    "予算 管理": {
+      "volume_source": "apple-below-cutoff",
+      "best_spelling": "予算 管理",
+      "pop_1to100": null,
+      "spellings": [
+        "予算 管理"
+      ]
+    },
+    "予算 カテコリ": {
+      "volume_source": "apple-below-cutoff",
+      "best_spelling": "予算 カテゴリ",
+      "pop_1to100": null,
+      "spellings": [
+        "予算 カテコリ",
+        "予算 カテゴリ"
+      ]
+    },
+    "月予算": {
+      "volume_source": "apple-below-cutoff",
+      "best_spelling": "月予算",
+      "pop_1to100": null,
+      "spellings": [
+        "月予算"
+      ]
+    },
+    "節約 家計簿": {
+      "volume_source": "apple-below-cutoff",
+      "best_spelling": "節約 家計簿",
+      "pop_1to100": null,
+      "spellings": [
+        "節約 家計簿"
+      ]
+    },
+    "節約アフリ": {
+      "volume_source": "apple-below-cutoff",
+      "best_spelling": "節約アプリ",
+      "pop_1to100": null,
+      "spellings": [
+        "節約アフリ",
+        "節約アプリ"
+      ]
+    },
+    "生活費 管理": {
+      "volume_source": "apple-below-cutoff",
+      "best_spelling": "生活費 管理",
+      "pop_1to100": null,
+      "spellings": [
+        "生活費 管理"
+      ]
+    },
+    "生活費 記録": {
+      "volume_source": "apple-below-cutoff",
+      "best_spelling": "生活費 記録",
+      "pop_1to100": null,
+      "spellings": [
+        "生活費 記録"
+      ]
+    },
+    "出費 記録": {
+      "volume_source": "apple-below-cutoff",
+      "best_spelling": "出費 記録",
+      "pop_1to100": null,
+      "spellings": [
+        "出費 記録"
+      ]
+    },
+    "出費 管理": {
+      "volume_source": "apple-below-cutoff",
+      "best_spelling": "出費 管理",
+      "pop_1to100": null,
+      "spellings": [
+        "出費 管理"
+      ]
+    },
+    "お金 管理 アフリ": {
+      "volume_source": "apple-below-cutoff",
+      "best_spelling": "お金 管理 アプリ",
+      "pop_1to100": null,
+      "spellings": [
+        "お金 管理 アフリ",
+        "お金 管理 アプリ"
+      ]
+    },
+    "家計 管理": {
+      "volume_source": "apple-below-cutoff",
+      "best_spelling": "家計 管理",
+      "pop_1to100": null,
+      "spellings": [
+        "家計 管理"
+      ]
+    },
+    "かけいほ 簡単": {
+      "volume_source": "apple-below-cutoff",
+      "best_spelling": "かけいぼ 簡単",
+      "pop_1to100": null,
+      "spellings": [
+        "かけいほ 簡単",
+        "かけいぼ 簡単"
+      ]
+    },
+    "お小遣い 管理": {
+      "volume_source": "apple-below-cutoff",
+      "best_spelling": "お小遣い 管理",
+      "pop_1to100": null,
+      "spellings": [
+        "お小遣い 管理"
+      ]
+    },
+    "貯金 アフリ": {
+      "volume_source": "apple-below-cutoff",
+      "best_spelling": "貯金 アプリ",
+      "pop_1to100": null,
+      "spellings": [
+        "貯金 アフリ",
+        "貯金 アプリ"
+      ]
+    },
+    "収支 管理": {
+      "volume_source": "apple-below-cutoff",
+      "best_spelling": "収支 管理",
+      "pop_1to100": null,
+      "spellings": [
+        "収支 管理"
+      ]
+    }
+  },
+  "counts": {
+    "apple-official": 7,
+    "apple-below-cutoff": 49,
+    "not-verified": 0
+  },
+  "sources": [
+    {
+      "insights": {
+        "ok": true,
+        "endpoint": "POST https://api.ads.apple.com/v1/insights/apps/search-term-popularity/query",
+        "status": 200,
+        "time_range": {
+          "start": "2026-06-01",
+          "end": "2026-09-30",
+          "granularity": "MONTHLY"
+        },
+        "latest_period": "2026-08"
+      },
+      "suggest": {
+        "ok": true,
+        "endpoint": "POST https://api.ads.apple.com/v1/suggestions/keywords/query",
+        "status": 200,
+        "suggestions": [
+          {
+            "text": "家計簿簡単お小遣い帳人気の家計簿",
+            "popularity": 31
+          },
+          {
+            "text": "支出",
+            "popularity": 30
+          },
+          {
+            "text": "出費管理",
+            "popularity": 27
+          },
+          {
+            "text": "おこづかい",
+            "popularity": 26
+          },
+          {
+            "text": "出費",
+            "popularity": 25
+          },
+          {
+            "text": "こづかい帳",
+            "popularity": 25
+          },
+          {
+            "text": "こづかい帳無料",
+            "popularity": 21
+          },
+          {
+            "text": "おこづかい帳無料",
+            "popularity": 20
+          },
+          {
+            "text": "支出管理アプリ 無料",
+            "popularity": 18
+          },
+          {
+            "text": "小遣い帳",
+            "popularity": 13
+          }
+        ]
+      }
+    }
+  ],
+  "meaning": {
+    "apple-official": "Apple lists the term for this storefront (searchPopularity1to100)",
+    "apple-below-cutoff": "query ok, term not listed: < ~500 searches or outside top 500 of its genre — ceiling, not zero",
+    "not-verified": "HTTP/network error — unknown, never 'below cutoff'",
+    "suggest": "relative popularity of the suggestions endpoint; ignores the country; discovery only, never volume"
+  }
+}

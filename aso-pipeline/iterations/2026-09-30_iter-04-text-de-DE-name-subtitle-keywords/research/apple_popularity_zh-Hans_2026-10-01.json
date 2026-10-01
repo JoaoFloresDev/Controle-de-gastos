@@ -1,0 +1,988 @@
+{
+  "generator": "volume.py",
+  "locale": "zh-Hans",
+  "storefront": "CN",
+  "country": "CN",
+  "granularity": "monthly",
+  "app_id_scope": "6502218501",
+  "generated_at": "2026-10-01",
+  "keywords": [
+    {
+      "keyword": "个人理财",
+      "insights": {
+        "state": "abaixo_do_corte",
+        "meaning": "<500 searches or <10 impressions in the period, or outside top-500 of its genre"
+      },
+      "suggest": {
+        "state": "ok",
+        "popularity_0to100": 5,
+        "role": "discovery only — the endpoint ignores the country"
+      },
+      "volume_source": "apple-below-cutoff",
+      "spelling_of": "个人理财"
+    },
+    {
+      "keyword": "消费记录",
+      "insights": {
+        "state": "abaixo_do_corte",
+        "meaning": "<500 searches or <10 impressions in the period, or outside top-500 of its genre"
+      },
+      "suggest": {
+        "state": "abaixo_do_corte",
+        "meaning": "query ok, term not among returned suggestions",
+        "role": "discovery only — the endpoint ignores the country"
+      },
+      "volume_source": "apple-below-cutoff",
+      "spelling_of": "消费记录"
+    },
+    {
+      "keyword": "家庭账本",
+      "insights": {
+        "state": "abaixo_do_corte",
+        "meaning": "<500 searches or <10 impressions in the period, or outside top-500 of its genre"
+      },
+      "suggest": {
+        "state": "abaixo_do_corte",
+        "meaning": "query ok, term not among returned suggestions",
+        "role": "discovery only — the endpoint ignores the country"
+      },
+      "volume_source": "apple-below-cutoff",
+      "spelling_of": "家庭账本"
+    },
+    {
+      "keyword": "收支",
+      "insights": {
+        "state": "abaixo_do_corte",
+        "meaning": "<500 searches or <10 impressions in the period, or outside top-500 of its genre"
+      },
+      "suggest": {
+        "state": "abaixo_do_corte",
+        "meaning": "query ok, term not among returned suggestions",
+        "role": "discovery only — the endpoint ignores the country"
+      },
+      "volume_source": "apple-below-cutoff",
+      "spelling_of": "收支"
+    },
+    {
+      "keyword": "财务",
+      "insights": {
+        "state": "abaixo_do_corte",
+        "meaning": "<500 searches or <10 impressions in the period, or outside top-500 of its genre"
+      },
+      "suggest": {
+        "state": "abaixo_do_corte",
+        "meaning": "query ok, term not among returned suggestions",
+        "role": "discovery only — the endpoint ignores the country"
+      },
+      "volume_source": "apple-below-cutoff",
+      "spelling_of": "财务"
+    },
+    {
+      "keyword": "钱包",
+      "insights": {
+        "state": "ok",
+        "period": "2026-08",
+        "genre": "PRODUCTIVITY_UTILITIES",
+        "other_genres": [],
+        "pop_1to100": 72,
+        "pop_in_genre": 73,
+        "rank_in_genre": 149,
+        "pop_1to5": 4,
+        "history_1to100": [
+          [
+            "2026-06",
+            72
+          ],
+          [
+            "2026-07",
+            72
+          ],
+          [
+            "2026-08",
+            72
+          ]
+        ]
+      },
+      "suggest": {
+        "state": "abaixo_do_corte",
+        "meaning": "query ok, term not among returned suggestions",
+        "role": "discovery only — the endpoint ignores the country"
+      },
+      "volume_source": "apple-official",
+      "spelling_of": "钱包"
+    },
+    {
+      "keyword": "账单",
+      "insights": {
+        "state": "abaixo_do_corte",
+        "meaning": "<500 searches or <10 impressions in the period, or outside top-500 of its genre"
+      },
+      "suggest": {
+        "state": "abaixo_do_corte",
+        "meaning": "query ok, term not among returned suggestions",
+        "role": "discovery only — the endpoint ignores the country"
+      },
+      "volume_source": "apple-below-cutoff",
+      "spelling_of": "账单"
+    },
+    {
+      "keyword": "理财app",
+      "insights": {
+        "state": "abaixo_do_corte",
+        "meaning": "<500 searches or <10 impressions in the period, or outside top-500 of its genre"
+      },
+      "suggest": {
+        "state": "abaixo_do_corte",
+        "meaning": "query ok, term not among returned suggestions",
+        "role": "discovery only — the endpoint ignores the country"
+      },
+      "volume_source": "apple-below-cutoff",
+      "spelling_of": "理财app"
+    },
+    {
+      "keyword": "日常开销",
+      "insights": {
+        "state": "abaixo_do_corte",
+        "meaning": "<500 searches or <10 impressions in the period, or outside top-500 of its genre"
+      },
+      "suggest": {
+        "state": "abaixo_do_corte",
+        "meaning": "query ok, term not among returned suggestions",
+        "role": "discovery only — the endpoint ignores the country"
+      },
+      "volume_source": "apple-below-cutoff",
+      "spelling_of": "日常开销"
+    },
+    {
+      "keyword": "小账本",
+      "insights": {
+        "state": "abaixo_do_corte",
+        "meaning": "<500 searches or <10 impressions in the period, or outside top-500 of its genre"
+      },
+      "suggest": {
+        "state": "abaixo_do_corte",
+        "meaning": "query ok, term not among returned suggestions",
+        "role": "discovery only — the endpoint ignores the country"
+      },
+      "volume_source": "apple-below-cutoff",
+      "spelling_of": "小账本"
+    },
+    {
+      "keyword": "月账单",
+      "insights": {
+        "state": "abaixo_do_corte",
+        "meaning": "<500 searches or <10 impressions in the period, or outside top-500 of its genre"
+      },
+      "suggest": {
+        "state": "abaixo_do_corte",
+        "meaning": "query ok, term not among returned suggestions",
+        "role": "discovery only — the endpoint ignores the country"
+      },
+      "volume_source": "apple-below-cutoff",
+      "spelling_of": "月账单"
+    },
+    {
+      "keyword": "省钱",
+      "insights": {
+        "state": "ok",
+        "period": "2026-08",
+        "genre": "SHOPPING",
+        "other_genres": [],
+        "pop_1to100": 53,
+        "pop_in_genre": 56,
+        "rank_in_genre": 340,
+        "pop_1to5": 3,
+        "history_1to100": [
+          [
+            "2026-06",
+            53
+          ],
+          [
+            "2026-07",
+            53
+          ],
+          [
+            "2026-08",
+            53
+          ]
+        ]
+      },
+      "suggest": {
+        "state": "abaixo_do_corte",
+        "meaning": "query ok, term not among returned suggestions",
+        "role": "discovery only — the endpoint ignores the country"
+      },
+      "volume_source": "apple-official",
+      "spelling_of": "省钱"
+    },
+    {
+      "keyword": "记账",
+      "insights": {
+        "state": "ok",
+        "period": "2026-08",
+        "genre": "FINANCE",
+        "other_genres": [],
+        "pop_1to100": 75,
+        "pop_in_genre": 80,
+        "rank_in_genre": 34,
+        "pop_1to5": 4,
+        "history_1to100": [
+          [
+            "2026-06",
+            74
+          ],
+          [
+            "2026-07",
+            74
+          ],
+          [
+            "2026-08",
+            75
+          ]
+        ]
+      },
+      "suggest": {
+        "state": "abaixo_do_corte",
+        "meaning": "query ok, term not among returned suggestions",
+        "role": "discovery only — the endpoint ignores the country"
+      },
+      "volume_source": "apple-official",
+      "spelling_of": "记账"
+    },
+    {
+      "keyword": "理财",
+      "insights": {
+        "state": "abaixo_do_corte",
+        "meaning": "<500 searches or <10 impressions in the period, or outside top-500 of its genre"
+      },
+      "suggest": {
+        "state": "abaixo_do_corte",
+        "meaning": "query ok, term not among returned suggestions",
+        "role": "discovery only — the endpoint ignores the country"
+      },
+      "volume_source": "apple-below-cutoff",
+      "spelling_of": "理财"
+    },
+    {
+      "keyword": "支出管理",
+      "insights": {
+        "state": "abaixo_do_corte",
+        "meaning": "<500 searches or <10 impressions in the period, or outside top-500 of its genre"
+      },
+      "suggest": {
+        "state": "abaixo_do_corte",
+        "meaning": "query ok, term not among returned suggestions",
+        "role": "discovery only — the endpoint ignores the country"
+      },
+      "volume_source": "apple-below-cutoff",
+      "spelling_of": "支出管理"
+    },
+    {
+      "keyword": "简单家庭账本",
+      "insights": {
+        "state": "abaixo_do_corte",
+        "meaning": "<500 searches or <10 impressions in the period, or outside top-500 of its genre"
+      },
+      "suggest": {
+        "state": "abaixo_do_corte",
+        "meaning": "query ok, term not among returned suggestions",
+        "role": "discovery only — the endpoint ignores the country"
+      },
+      "volume_source": "apple-below-cutoff",
+      "spelling_of": "简单家庭账本"
+    },
+    {
+      "keyword": "预算追踪",
+      "insights": {
+        "state": "abaixo_do_corte",
+        "meaning": "<500 searches or <10 impressions in the period, or outside top-500 of its genre"
+      },
+      "suggest": {
+        "state": "abaixo_do_corte",
+        "meaning": "query ok, term not among returned suggestions",
+        "role": "discovery only — the endpoint ignores the country"
+      },
+      "volume_source": "apple-below-cutoff",
+      "spelling_of": "预算追踪"
+    },
+    {
+      "keyword": "记账app",
+      "insights": {
+        "state": "abaixo_do_corte",
+        "meaning": "<500 searches or <10 impressions in the period, or outside top-500 of its genre"
+      },
+      "suggest": {
+        "state": "abaixo_do_corte",
+        "meaning": "query ok, term not among returned suggestions",
+        "role": "discovery only — the endpoint ignores the country"
+      },
+      "volume_source": "apple-below-cutoff",
+      "spelling_of": "记账app"
+    },
+    {
+      "keyword": "简单记账",
+      "insights": {
+        "state": "abaixo_do_corte",
+        "meaning": "<500 searches or <10 impressions in the period, or outside top-500 of its genre"
+      },
+      "suggest": {
+        "state": "abaixo_do_corte",
+        "meaning": "query ok, term not among returned suggestions",
+        "role": "discovery only — the endpoint ignores the country"
+      },
+      "volume_source": "apple-below-cutoff",
+      "spelling_of": "简单记账"
+    },
+    {
+      "keyword": "记账本",
+      "insights": {
+        "state": "ok",
+        "period": "2026-08",
+        "genre": "FINANCE",
+        "other_genres": [],
+        "pop_1to100": 62,
+        "pop_in_genre": 66,
+        "rank_in_genre": 222,
+        "pop_1to5": 4,
+        "history_1to100": [
+          [
+            "2026-06",
+            62
+          ],
+          [
+            "2026-07",
+            62
+          ],
+          [
+            "2026-08",
+            62
+          ]
+        ]
+      },
+      "suggest": {
+        "state": "abaixo_do_corte",
+        "meaning": "query ok, term not among returned suggestions",
+        "role": "discovery only — the endpoint ignores the country"
+      },
+      "volume_source": "apple-official",
+      "spelling_of": "记账本"
+    },
+    {
+      "keyword": "家庭记账",
+      "insights": {
+        "state": "abaixo_do_corte",
+        "meaning": "<500 searches or <10 impressions in the period, or outside top-500 of its genre"
+      },
+      "suggest": {
+        "state": "abaixo_do_corte",
+        "meaning": "query ok, term not among returned suggestions",
+        "role": "discovery only — the endpoint ignores the country"
+      },
+      "volume_source": "apple-below-cutoff",
+      "spelling_of": "家庭记账"
+    },
+    {
+      "keyword": "日常记账",
+      "insights": {
+        "state": "abaixo_do_corte",
+        "meaning": "<500 searches or <10 impressions in the period, or outside top-500 of its genre"
+      },
+      "suggest": {
+        "state": "abaixo_do_corte",
+        "meaning": "query ok, term not among returned suggestions",
+        "role": "discovery only — the endpoint ignores the country"
+      },
+      "volume_source": "apple-below-cutoff",
+      "spelling_of": "日常记账"
+    },
+    {
+      "keyword": "记账 分类",
+      "insights": {
+        "state": "abaixo_do_corte",
+        "meaning": "<500 searches or <10 impressions in the period, or outside top-500 of its genre"
+      },
+      "suggest": {
+        "state": "abaixo_do_corte",
+        "meaning": "query ok, term not among returned suggestions",
+        "role": "discovery only — the endpoint ignores the country"
+      },
+      "volume_source": "apple-below-cutoff",
+      "spelling_of": "记账 分类"
+    },
+    {
+      "keyword": "记账 离线",
+      "insights": {
+        "state": "abaixo_do_corte",
+        "meaning": "<500 searches or <10 impressions in the period, or outside top-500 of its genre"
+      },
+      "suggest": {
+        "state": "abaixo_do_corte",
+        "meaning": "query ok, term not among returned suggestions",
+        "role": "discovery only — the endpoint ignores the country"
+      },
+      "volume_source": "apple-below-cutoff",
+      "spelling_of": "记账 离线"
+    },
+    {
+      "keyword": "记账 无广告",
+      "insights": {
+        "state": "abaixo_do_corte",
+        "meaning": "<500 searches or <10 impressions in the period, or outside top-500 of its genre"
+      },
+      "suggest": {
+        "state": "abaixo_do_corte",
+        "meaning": "query ok, term not among returned suggestions",
+        "role": "discovery only — the endpoint ignores the country"
+      },
+      "volume_source": "apple-below-cutoff",
+      "spelling_of": "记账 无广告"
+    },
+    {
+      "keyword": "记账 导出 excel",
+      "insights": {
+        "state": "abaixo_do_corte",
+        "meaning": "<500 searches or <10 impressions in the period, or outside top-500 of its genre"
+      },
+      "suggest": {
+        "state": "abaixo_do_corte",
+        "meaning": "query ok, term not among returned suggestions",
+        "role": "discovery only — the endpoint ignores the country"
+      },
+      "volume_source": "apple-below-cutoff",
+      "spelling_of": "记账 导出 excel"
+    },
+    {
+      "keyword": "记账 小组件",
+      "insights": {
+        "state": "abaixo_do_corte",
+        "meaning": "<500 searches or <10 impressions in the period, or outside top-500 of its genre"
+      },
+      "suggest": {
+        "state": "abaixo_do_corte",
+        "meaning": "query ok, term not among returned suggestions",
+        "role": "discovery only — the endpoint ignores the country"
+      },
+      "volume_source": "apple-below-cutoff",
+      "spelling_of": "记账 小组件"
+    },
+    {
+      "keyword": "记账 日历",
+      "insights": {
+        "state": "abaixo_do_corte",
+        "meaning": "<500 searches or <10 impressions in the period, or outside top-500 of its genre"
+      },
+      "suggest": {
+        "state": "abaixo_do_corte",
+        "meaning": "query ok, term not among returned suggestions",
+        "role": "discovery only — the endpoint ignores the country"
+      },
+      "volume_source": "apple-below-cutoff",
+      "spelling_of": "记账 日历"
+    },
+    {
+      "keyword": "日常开销记录",
+      "insights": {
+        "state": "abaixo_do_corte",
+        "meaning": "<500 searches or <10 impressions in the period, or outside top-500 of its genre"
+      },
+      "suggest": {
+        "state": "abaixo_do_corte",
+        "meaning": "query ok, term not among returned suggestions",
+        "role": "discovery only — the endpoint ignores the country"
+      },
+      "volume_source": "apple-below-cutoff",
+      "spelling_of": "日常开销记录"
+    },
+    {
+      "keyword": "预算管理",
+      "insights": {
+        "state": "abaixo_do_corte",
+        "meaning": "<500 searches or <10 impressions in the period, or outside top-500 of its genre"
+      },
+      "suggest": {
+        "state": "abaixo_do_corte",
+        "meaning": "query ok, term not among returned suggestions",
+        "role": "discovery only — the endpoint ignores the country"
+      },
+      "volume_source": "apple-below-cutoff",
+      "spelling_of": "预算管理"
+    },
+    {
+      "keyword": "月度预算",
+      "insights": {
+        "state": "abaixo_do_corte",
+        "meaning": "<500 searches or <10 impressions in the period, or outside top-500 of its genre"
+      },
+      "suggest": {
+        "state": "abaixo_do_corte",
+        "meaning": "query ok, term not among returned suggestions",
+        "role": "discovery only — the endpoint ignores the country"
+      },
+      "volume_source": "apple-below-cutoff",
+      "spelling_of": "月度预算"
+    },
+    {
+      "keyword": "分类预算",
+      "insights": {
+        "state": "abaixo_do_corte",
+        "meaning": "<500 searches or <10 impressions in the period, or outside top-500 of its genre"
+      },
+      "suggest": {
+        "state": "abaixo_do_corte",
+        "meaning": "query ok, term not among returned suggestions",
+        "role": "discovery only — the endpoint ignores the country"
+      },
+      "volume_source": "apple-below-cutoff",
+      "spelling_of": "分类预算"
+    },
+    {
+      "keyword": "支出统计",
+      "insights": {
+        "state": "abaixo_do_corte",
+        "meaning": "<500 searches or <10 impressions in the period, or outside top-500 of its genre"
+      },
+      "suggest": {
+        "state": "abaixo_do_corte",
+        "meaning": "query ok, term not among returned suggestions",
+        "role": "discovery only — the endpoint ignores the country"
+      },
+      "volume_source": "apple-below-cutoff",
+      "spelling_of": "支出统计"
+    },
+    {
+      "keyword": "支出图表",
+      "insights": {
+        "state": "abaixo_do_corte",
+        "meaning": "<500 searches or <10 impressions in the period, or outside top-500 of its genre"
+      },
+      "suggest": {
+        "state": "abaixo_do_corte",
+        "meaning": "query ok, term not among returned suggestions",
+        "role": "discovery only — the endpoint ignores the country"
+      },
+      "volume_source": "apple-below-cutoff",
+      "spelling_of": "支出图表"
+    },
+    {
+      "keyword": "固定支出",
+      "insights": {
+        "state": "abaixo_do_corte",
+        "meaning": "<500 searches or <10 impressions in the period, or outside top-500 of its genre"
+      },
+      "suggest": {
+        "state": "abaixo_do_corte",
+        "meaning": "query ok, term not among returned suggestions",
+        "role": "discovery only — the endpoint ignores the country"
+      },
+      "volume_source": "apple-below-cutoff",
+      "spelling_of": "固定支出"
+    },
+    {
+      "keyword": "省钱记账",
+      "insights": {
+        "state": "abaixo_do_corte",
+        "meaning": "<500 searches or <10 impressions in the period, or outside top-500 of its genre"
+      },
+      "suggest": {
+        "state": "abaixo_do_corte",
+        "meaning": "query ok, term not among returned suggestions",
+        "role": "discovery only — the endpoint ignores the country"
+      },
+      "volume_source": "apple-below-cutoff",
+      "spelling_of": "省钱记账"
+    },
+    {
+      "keyword": "小账本 记账",
+      "insights": {
+        "state": "abaixo_do_corte",
+        "meaning": "<500 searches or <10 impressions in the period, or outside top-500 of its genre"
+      },
+      "suggest": {
+        "state": "abaixo_do_corte",
+        "meaning": "query ok, term not among returned suggestions",
+        "role": "discovery only — the endpoint ignores the country"
+      },
+      "volume_source": "apple-below-cutoff",
+      "spelling_of": "小账本 记账"
+    },
+    {
+      "keyword": "家庭账本 app",
+      "insights": {
+        "state": "abaixo_do_corte",
+        "meaning": "<500 searches or <10 impressions in the period, or outside top-500 of its genre"
+      },
+      "suggest": {
+        "state": "abaixo_do_corte",
+        "meaning": "query ok, term not among returned suggestions",
+        "role": "discovery only — the endpoint ignores the country"
+      },
+      "volume_source": "apple-below-cutoff",
+      "spelling_of": "家庭账本 app"
+    },
+    {
+      "keyword": "收支记录",
+      "insights": {
+        "state": "abaixo_do_corte",
+        "meaning": "<500 searches or <10 impressions in the period, or outside top-500 of its genre"
+      },
+      "suggest": {
+        "state": "abaixo_do_corte",
+        "meaning": "query ok, term not among returned suggestions",
+        "role": "discovery only — the endpoint ignores the country"
+      },
+      "volume_source": "apple-below-cutoff",
+      "spelling_of": "收支记录"
+    }
+  ],
+  "terms": {
+    "个人理财": {
+      "volume_source": "apple-below-cutoff",
+      "best_spelling": "个人理财",
+      "pop_1to100": null,
+      "spellings": [
+        "个人理财"
+      ]
+    },
+    "消费记录": {
+      "volume_source": "apple-below-cutoff",
+      "best_spelling": "消费记录",
+      "pop_1to100": null,
+      "spellings": [
+        "消费记录"
+      ]
+    },
+    "家庭账本": {
+      "volume_source": "apple-below-cutoff",
+      "best_spelling": "家庭账本",
+      "pop_1to100": null,
+      "spellings": [
+        "家庭账本"
+      ]
+    },
+    "收支": {
+      "volume_source": "apple-below-cutoff",
+      "best_spelling": "收支",
+      "pop_1to100": null,
+      "spellings": [
+        "收支"
+      ]
+    },
+    "财务": {
+      "volume_source": "apple-below-cutoff",
+      "best_spelling": "财务",
+      "pop_1to100": null,
+      "spellings": [
+        "财务"
+      ]
+    },
+    "钱包": {
+      "volume_source": "apple-official",
+      "best_spelling": "钱包",
+      "pop_1to100": 72,
+      "spellings": [
+        "钱包"
+      ]
+    },
+    "账单": {
+      "volume_source": "apple-below-cutoff",
+      "best_spelling": "账单",
+      "pop_1to100": null,
+      "spellings": [
+        "账单"
+      ]
+    },
+    "理财app": {
+      "volume_source": "apple-below-cutoff",
+      "best_spelling": "理财app",
+      "pop_1to100": null,
+      "spellings": [
+        "理财app"
+      ]
+    },
+    "日常开销": {
+      "volume_source": "apple-below-cutoff",
+      "best_spelling": "日常开销",
+      "pop_1to100": null,
+      "spellings": [
+        "日常开销"
+      ]
+    },
+    "小账本": {
+      "volume_source": "apple-below-cutoff",
+      "best_spelling": "小账本",
+      "pop_1to100": null,
+      "spellings": [
+        "小账本"
+      ]
+    },
+    "月账单": {
+      "volume_source": "apple-below-cutoff",
+      "best_spelling": "月账单",
+      "pop_1to100": null,
+      "spellings": [
+        "月账单"
+      ]
+    },
+    "省钱": {
+      "volume_source": "apple-official",
+      "best_spelling": "省钱",
+      "pop_1to100": 53,
+      "spellings": [
+        "省钱"
+      ]
+    },
+    "记账": {
+      "volume_source": "apple-official",
+      "best_spelling": "记账",
+      "pop_1to100": 75,
+      "spellings": [
+        "记账"
+      ]
+    },
+    "理财": {
+      "volume_source": "apple-below-cutoff",
+      "best_spelling": "理财",
+      "pop_1to100": null,
+      "spellings": [
+        "理财"
+      ]
+    },
+    "支出管理": {
+      "volume_source": "apple-below-cutoff",
+      "best_spelling": "支出管理",
+      "pop_1to100": null,
+      "spellings": [
+        "支出管理"
+      ]
+    },
+    "简单家庭账本": {
+      "volume_source": "apple-below-cutoff",
+      "best_spelling": "简单家庭账本",
+      "pop_1to100": null,
+      "spellings": [
+        "简单家庭账本"
+      ]
+    },
+    "预算追踪": {
+      "volume_source": "apple-below-cutoff",
+      "best_spelling": "预算追踪",
+      "pop_1to100": null,
+      "spellings": [
+        "预算追踪"
+      ]
+    },
+    "记账app": {
+      "volume_source": "apple-below-cutoff",
+      "best_spelling": "记账app",
+      "pop_1to100": null,
+      "spellings": [
+        "记账app"
+      ]
+    },
+    "简单记账": {
+      "volume_source": "apple-below-cutoff",
+      "best_spelling": "简单记账",
+      "pop_1to100": null,
+      "spellings": [
+        "简单记账"
+      ]
+    },
+    "记账本": {
+      "volume_source": "apple-official",
+      "best_spelling": "记账本",
+      "pop_1to100": 62,
+      "spellings": [
+        "记账本"
+      ]
+    },
+    "家庭记账": {
+      "volume_source": "apple-below-cutoff",
+      "best_spelling": "家庭记账",
+      "pop_1to100": null,
+      "spellings": [
+        "家庭记账"
+      ]
+    },
+    "日常记账": {
+      "volume_source": "apple-below-cutoff",
+      "best_spelling": "日常记账",
+      "pop_1to100": null,
+      "spellings": [
+        "日常记账"
+      ]
+    },
+    "记账 分类": {
+      "volume_source": "apple-below-cutoff",
+      "best_spelling": "记账 分类",
+      "pop_1to100": null,
+      "spellings": [
+        "记账 分类"
+      ]
+    },
+    "记账 离线": {
+      "volume_source": "apple-below-cutoff",
+      "best_spelling": "记账 离线",
+      "pop_1to100": null,
+      "spellings": [
+        "记账 离线"
+      ]
+    },
+    "记账 无广告": {
+      "volume_source": "apple-below-cutoff",
+      "best_spelling": "记账 无广告",
+      "pop_1to100": null,
+      "spellings": [
+        "记账 无广告"
+      ]
+    },
+    "记账 导出 excel": {
+      "volume_source": "apple-below-cutoff",
+      "best_spelling": "记账 导出 excel",
+      "pop_1to100": null,
+      "spellings": [
+        "记账 导出 excel"
+      ]
+    },
+    "记账 小组件": {
+      "volume_source": "apple-below-cutoff",
+      "best_spelling": "记账 小组件",
+      "pop_1to100": null,
+      "spellings": [
+        "记账 小组件"
+      ]
+    },
+    "记账 日历": {
+      "volume_source": "apple-below-cutoff",
+      "best_spelling": "记账 日历",
+      "pop_1to100": null,
+      "spellings": [
+        "记账 日历"
+      ]
+    },
+    "日常开销记录": {
+      "volume_source": "apple-below-cutoff",
+      "best_spelling": "日常开销记录",
+      "pop_1to100": null,
+      "spellings": [
+        "日常开销记录"
+      ]
+    },
+    "预算管理": {
+      "volume_source": "apple-below-cutoff",
+      "best_spelling": "预算管理",
+      "pop_1to100": null,
+      "spellings": [
+        "预算管理"
+      ]
+    },
+    "月度预算": {
+      "volume_source": "apple-below-cutoff",
+      "best_spelling": "月度预算",
+      "pop_1to100": null,
+      "spellings": [
+        "月度预算"
+      ]
+    },
+    "分类预算": {
+      "volume_source": "apple-below-cutoff",
+      "best_spelling": "分类预算",
+      "pop_1to100": null,
+      "spellings": [
+        "分类预算"
+      ]
+    },
+    "支出统计": {
+      "volume_source": "apple-below-cutoff",
+      "best_spelling": "支出统计",
+      "pop_1to100": null,
+      "spellings": [
+        "支出统计"
+      ]
+    },
+    "支出图表": {
+      "volume_source": "apple-below-cutoff",
+      "best_spelling": "支出图表",
+      "pop_1to100": null,
+      "spellings": [
+        "支出图表"
+      ]
+    },
+    "固定支出": {
+      "volume_source": "apple-below-cutoff",
+      "best_spelling": "固定支出",
+      "pop_1to100": null,
+      "spellings": [
+        "固定支出"
+      ]
+    },
+    "省钱记账": {
+      "volume_source": "apple-below-cutoff",
+      "best_spelling": "省钱记账",
+      "pop_1to100": null,
+      "spellings": [
+        "省钱记账"
+      ]
+    },
+    "小账本 记账": {
+      "volume_source": "apple-below-cutoff",
+      "best_spelling": "小账本 记账",
+      "pop_1to100": null,
+      "spellings": [
+        "小账本 记账"
+      ]
+    },
+    "家庭账本 app": {
+      "volume_source": "apple-below-cutoff",
+      "best_spelling": "家庭账本 app",
+      "pop_1to100": null,
+      "spellings": [
+        "家庭账本 app"
+      ]
+    },
+    "收支记录": {
+      "volume_source": "apple-below-cutoff",
+      "best_spelling": "收支记录",
+      "pop_1to100": null,
+      "spellings": [
+        "收支记录"
+      ]
+    }
+  },
+  "counts": {
+    "apple-official": 4,
+    "apple-below-cutoff": 35,
+    "not-verified": 0
+  },
+  "sources": [
+    {
+      "insights": {
+        "ok": true,
+        "endpoint": "POST https://api.ads.apple.com/v1/insights/apps/search-term-popularity/query",
+        "status": 200,
+        "time_range": {
+          "start": "2026-06-01",
+          "end": "2026-09-30",
+          "granularity": "MONTHLY"
+        },
+        "latest_period": "2026-08"
+      },
+      "suggest": {
+        "ok": true,
+        "endpoint": "POST https://api.ads.apple.com/v1/suggestions/keywords/query",
+        "status": 200,
+        "suggestions": [
+          {
+            "text": "个人理财",
+            "popularity": 5
+          }
+        ]
+      }
+    }
+  ],
+  "meaning": {
+    "apple-official": "Apple lists the term for this storefront (searchPopularity1to100)",
+    "apple-below-cutoff": "query ok, term not listed: < ~500 searches or outside top 500 of its genre — ceiling, not zero",
+    "not-verified": "HTTP/network error — unknown, never 'below cutoff'",
+    "suggest": "relative popularity of the suggestions endpoint; ignores the country; discovery only, never volume"
+  }
+}

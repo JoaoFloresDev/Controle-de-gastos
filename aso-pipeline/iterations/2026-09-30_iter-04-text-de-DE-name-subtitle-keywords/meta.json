@@ -126,7 +126,7 @@
   },
   "verdict": null,
   "promoted_to_current": false,
-  "notes": "Estagio 6 (relatorio) concluido em 2026-10-01. Relatorio em research/keyword_candidates.md, formato sem cabecalho didatico (direcao Joao 18/08) e com explicacoes que falam POSICAO, nunca mecanica (direcao Joao 18/08). ESCOPO: 29 locales por pedido do Joao em 30/09 (\"todos os idiomas da loja\"); o estagio 1 corrigiu o brief de 13 para 29 e o locale primario de pt-BR para en-US. [SUPERADO — ver decisions_by_joao.casal_pt_BR] De manha em 01/10 a decisao era tirar casal + compartilhados do pt-BR; o Joao reverteu no mesmo dia: casal FICA (variante A aplicada), e a variante B foi re-aplicada ao disco em proposed/metadata/pt-BR__sem-casal/ com README. CORRECAO AO BRIEF: serp_winnability_de.csv tem 11 DOMINATE, nao 10. Todos estao no relatorio §2. O relatorio ABRE com os limites (gates reprovados, ausencia de fonte de volume, cabeca perdida com ausgaben #207) antes de qualquer numero, por decisao de honestidade — nao suavizar em nenhuma revisao futura. VALIDACAO: validate_proposed.py -> exit 0, 0 blockers, 96 warnings em 4 familias conhecidas e justificadas (campos abaixo do teto por disciplina de aposta, falso positivo de len(token)<4 em CJK/tailandes, stopword \"e\" no subtitle pt-BR). KNOWN_DEBT datado 2026-10-01: tokens VIVOS com acento permanecem com acento (neutro pro indice, iOS normaliza; normalizar so uma parte deixa o campo incoerente); todo token NOVO entrou sem acento (LEARNINGS #63b). Varrer num passe dedicado. DEPLOY: exige POST /v1/appStoreVersions + build + App Review (nao e PATCH de texto) — ver deploy_blockers e LEARNINGS #65b. As correcoes de description da secao description_fixes_required viajam no MESMO deploy; os itens 1 e 2 sao blockers, nao backlog.\n\nESTAGIO 7 (deploy) em 2026-10-01: versao iOS 45.4.0 criada (61e6fb32) e os 29 locales aplicados por PATCH direto. Os dois gates REPROVARAM e foram executados sob override explicito do Joao, ambos registrados: piso de trafego (DE=25/100, exit 2) e quarentena (PPO 9570de85 APPROVED, exit 3). status=staged, NAO live: nao existe metrics/d00_baseline.json e nao pode existir, porque o texto ainda nao esta no ar. ESTAGIO 6 REVISADO em 01/10 (depois do deploy): (1) casal FICA no pt-BR — decisao final do Joao reverteu a da manha; o relatorio §1 e §3 descrevem a variante A aplicada e apontam a variante B em pt-BR__sem-casal/ com os 2 gatilhos de reabertura; posicoes perdidas na iteracao caem de 46 para 6 (todas MISMATCH, de-DE/id/hi). (2) excel mantido em 15 locales (9 live + 6 novos: cs, es-ES, fr-FR, hu, id, uk); pt-BR nao carrega excel; risco 5.2.5 aceito. (3) deploy FEITO e nao no ar: 45.4.0 (61e6fb32) PREPARE_FOR_SUBMISSION, 116/116 read-back, 232/232 verifier, 19 descriptions corrigidas; bloqueios restantes = whatsNew vazio (29) + promotionalText nao herdado (16, 14 com '100% gratis') + build/submit nao autorizados. (4) origem do 'managemen': sync_current_from_asc.py lia a listagem macOS (sem filter[platform]) — corrigido pelo deployer; nao era staleness. D7/14/21/28 continuam contados de live_at, ainda nulo.",
+  "notes": "Estagio 6 (relatorio) concluido em 2026-10-01. Relatorio em research/keyword_candidates.md, formato sem cabecalho didatico (direcao Joao 18/08) e com explicacoes que falam POSICAO, nunca mecanica (direcao Joao 18/08). ESCOPO: 29 locales por pedido do Joao em 30/09 (\"todos os idiomas da loja\"); o estagio 1 corrigiu o brief de 13 para 29 e o locale primario de pt-BR para en-US. [SUPERADO — ver decisions_by_joao.casal_pt_BR] De manha em 01/10 a decisao era tirar casal + compartilhados do pt-BR; o Joao reverteu no mesmo dia: casal FICA (variante A aplicada), e a variante B foi re-aplicada ao disco em proposed/variants/sem-casal/pt-BR/ com README. CORRECAO AO BRIEF: serp_winnability_de.csv tem 11 DOMINATE, nao 10. Todos estao no relatorio §2. O relatorio ABRE com os limites (gates reprovados, ausencia de fonte de volume, cabeca perdida com ausgaben #207) antes de qualquer numero, por decisao de honestidade — nao suavizar em nenhuma revisao futura. VALIDACAO: validate_proposed.py -> exit 0, 0 blockers, 96 warnings em 4 familias conhecidas e justificadas (campos abaixo do teto por disciplina de aposta, falso positivo de len(token)<4 em CJK/tailandes, stopword \"e\" no subtitle pt-BR). KNOWN_DEBT datado 2026-10-01: tokens VIVOS com acento permanecem com acento (neutro pro indice, iOS normaliza; normalizar so uma parte deixa o campo incoerente); todo token NOVO entrou sem acento (LEARNINGS #63b). Varrer num passe dedicado. DEPLOY: exige POST /v1/appStoreVersions + build + App Review (nao e PATCH de texto) — ver deploy_blockers e LEARNINGS #65b. As correcoes de description da secao description_fixes_required viajam no MESMO deploy; os itens 1 e 2 sao blockers, nao backlog.\n\nESTAGIO 7 (deploy) em 2026-10-01: versao iOS 45.4.0 criada (61e6fb32) e os 29 locales aplicados por PATCH direto. Os dois gates REPROVARAM e foram executados sob override explicito do Joao, ambos registrados: piso de trafego (DE=25/100, exit 2) e quarentena (PPO 9570de85 APPROVED, exit 3). status=staged, NAO live: nao existe metrics/d00_baseline.json e nao pode existir, porque o texto ainda nao esta no ar. ESTAGIO 6 REVISADO em 01/10 (depois do deploy): (1) casal FICA no pt-BR — decisao final do Joao reverteu a da manha; o relatorio §1 e §3 descrevem a variante A aplicada e apontam a variante B em pt-BR__sem-casal/ com os 2 gatilhos de reabertura; posicoes perdidas na iteracao caem de 46 para 6 (todas MISMATCH, de-DE/id/hi). (2) excel mantido em 15 locales (9 live + 6 novos: cs, es-ES, fr-FR, hu, id, uk); pt-BR nao carrega excel; risco 5.2.5 aceito. (3) deploy FEITO e nao no ar: 45.4.0 (61e6fb32) PREPARE_FOR_SUBMISSION, 116/116 read-back, 232/232 verifier, 19 descriptions corrigidas; bloqueios restantes = whatsNew vazio (29) + promotionalText nao herdado (16, 14 com '100% gratis') + build/submit nao autorizados. (4) origem do 'managemen': sync_current_from_asc.py lia a listagem macOS (sem filter[platform]) — corrigido pelo deployer; nao era staleness. D7/14/21/28 continuam contados de live_at, ainda nulo.",
   "scope_note": "João 2026-09-30: 'todos os idiomas da loja'. Stage 1 found 29 live localizations (the brief said 13) — scope corrected to all 29. Primary target de-DE.",
   "approach": "aggressive-multilocale",
   "gates_overridden": {
@@ -170,7 +170,7 @@
   "known_defects_in_live_text": [
     "de-DE name 'Ausgaben - Haushaltsbuch' = 24/30 chars; 6 chars ociosos no campo de maior peso. CORRIGIDO nesta iteracao (separador -> espaco libera 8, name vai a 29/30).",
     "en-US keywords tinha 'financial' repetido DUAS VEZES no mesmo campo (100/100 chars sustentando UMA posicao <=#50). CORRECAO AO BRIEF: o token 'managemen' truncado NAO existe no iOS — era o keyword field da listagem macOS: sync_current_from_asc.py lia o primeiro READY_FOR_SALE sem filter[platform] e num app universal a Apple devolve macOS primeiro (LEARNINGS #85b). current/metadata/ nunca esteve defasado, estava na plataforma errada. Corrigido pelo deployer em 01/10 (bug_found_in_pipeline).",
-    "pt-BR subtitle 'Financas do casal e pessoais' promete feature de casal/split ausente do source (N1/N2). MANTIDO por decisao FINAL do Joao em 01/10 (reverteu a remocao da manha) — trade-off aceito por escrito em decisions_by_joao.casal_pt_BR; variante honesta em proposed/metadata/pt-BR__sem-casal/.",
+    "pt-BR subtitle 'Financas do casal e pessoais' promete feature de casal/split ausente do source (N1/N2). MANTIDO por decisao FINAL do Joao em 01/10 (reverteu a remocao da manha) — trade-off aceito por escrito em decisions_by_joao.casal_pt_BR; variante honesta em proposed/variants/sem-casal/pt-BR/.",
     "ko subtitle tinha 자산 (asset tracking), que o app nao tem (N9/N18) e que nao protegia posicao nenhuma. REMOVIDO.",
     "en-GB nao tem localizacao e cai no locale PRIMARIO, que e en-US (mesma lingua) — impacto baixo, ao contrario do que o brief de abertura assumiu."
   ],
@@ -208,7 +208,7 @@
     "casal_pt_BR": {
       "decision": "MANTER casal + compartilhados no pt-BR (variante A). DECISAO FINAL, substitui a de mais cedo no mesmo dia.",
       "date": "2026-10-01",
-      "history": "Em 01/10 de manha o Joao mandou REMOVER o cluster; o estagio 5 compos a variante B e apagou a variante A do disco. Ainda em 01/10, com o deploy em curso, ele reverteu: casal fica. A variante B foi re-aplicada ao disco em proposed/metadata/pt-BR__sem-casal/ com README; proposed/metadata/pt-BR/ e a variante A, canonica.",
+      "history": "Em 01/10 de manha o Joao mandou REMOVER o cluster; o estagio 5 compos a variante B e apagou a variante A do disco. Ainda em 01/10, com o deploy em curso, ele reverteu: casal fica. A variante B foi re-aplicada ao disco em proposed/variants/sem-casal/pt-BR/ com README; proposed/metadata/pt-BR/ e a variante A, canonica.",
       "applied": {
         "name": "Meus Gastos: Contas e Despesas",
         "subtitle": "Financas do casal e pessoais",
@@ -221,7 +221,7 @@
       "reaffirmed": {
         "date": "2026-10-01",
         "decision": "KEEP — deixa como está, não mexe",
-        "context": "Reafirmado depois de ver o volume oficial da Apple (termos de casal em finanças abaixo do corte; 'casal' sozinho = 52 em Lifestyle) e o gate do app novo de casais (NO-GO). Variante sem casal segue guardada em proposed/metadata/pt-BR__sem-casal/, sem gatilho automático de reabertura."
+        "context": "Reafirmado depois de ver o volume oficial da Apple (termos de casal em finanças abaixo do corte; 'casal' sozinho = 52 em Lifestyle) e o gate do app novo de casais (NO-GO). Variante sem casal segue guardada em proposed/variants/sem-casal/pt-BR/, sem gatilho automático de reabertura."
       }
     },
     "excel_keyword": {
@@ -450,7 +450,7 @@
     "rollback_triggers": [
       "Qualquer uma das 26 posicoes alemas protegidas desaparecer <=#50 em D7 ou D14 (= token protetor saiu por acidente; corrigir por PATCH imediato).",
       "Instalacoes 1* DE caem >=30% contra o baseline, sustentado por 7 dias seguidos.",
-      "Media de avaliacao BR cair E reviews citarem expectativa de conta compartilhada (gatilho 1 de decisions_by_joao.casal_pt_BR) -> aplicar a variante B INTEIRA (proposed/metadata/pt-BR__sem-casal/) por PATCH.",
+      "Media de avaliacao BR cair E reviews citarem expectativa de conta compartilhada (gatilho 1 de decisions_by_joao.casal_pt_BR) -> aplicar a variante B INTEIRA (proposed/variants/sem-casal/pt-BR/) por PATCH.",
       "Apple sinalizar 2.3.1 (promotionalText com '100% gratis' em 14 locales, ou casal no subtitle pt-BR) ou 5.2.5 (excel em 15 locales) -> corrigir o campo apontado no mesmo PATCH; kostenlos sai da lista alema se a queixa for de gratuidade.",
       "Qualquer posicao FIT (nao MISMATCH) perdida em qualquer locale.",
       "Variante B nunca parcial: tirar casal e manter compartilhados e a pior das tres opcoes."
@@ -705,7 +705,7 @@
         "planilha (3)"
       ],
       "fit": "todas MISMATCH",
-      "reason": "decisao FINAL do Joao 01/10: ficam enquanto trazem trafego; trade-off (nota BR, 2.3.1) aceito por escrito; variante B arquivada em proposed/metadata/pt-BR__sem-casal/"
+      "reason": "decisao FINAL do Joao 01/10: ficam enquanto trazem trafego; trade-off (nota BR, 2.3.1) aceito por escrito; variante B arquivada em proposed/variants/sem-casal/pt-BR/"
     }
   },
   "incomplete_locales": {
@@ -902,5 +902,36 @@
     "root_cause": "O script pegava o primeiro READY_FOR_SALE de GET /v1/apps/{id}/appStoreVersions SEM filter[platform]. O app e UNIVERSAL e a Apple devolve as linhas macOS primeiro, entao ele espelhava a listagem do macOS (13 locales, keyword field proprio) dentro de current/metadata/. O \"managemen\" era o campo do macOS o tempo todo — current/ nunca esteve defasado, estava na plataforma errada.",
     "fix": "filter[platform]={PLATFORM} (default IOS, override por env) + checagem do platform na selecao + limit 50->200 nas localizations.",
     "after_fix": "sync pegou a 45.3.1 iOS e reescreveu os 29 locales (86 arquivos mudaram)."
-  }
+  },
+  "rebuild_overrides": {
+    "ja": {
+      "approved_by": "João",
+      "date": "2026-10-01",
+      "reason": "Reconstrução pedida pelo João em 01/10 ('faz sim'): locale #2 (JP, 1.100 impr/30d) em impressões com o campo pela metade. Modo contido: nada que rankeia sai, nome só ganha palavras, todo token novo com medida (oficial Apple ou Astro)."
+    },
+    "zh-Hans": {
+      "approved_by": "João",
+      "date": "2026-10-01",
+      "reason": "Reconstrução pedida pelo João em 01/10 ('faz sim'): locale #6 (CN, 598 impr/30d) em impressões com o campo pela metade. Modo contido: nada que rankeia sai, nome só ganha palavras, todo token novo com medida (oficial Apple ou Astro)."
+    }
+  },
+  "deploy_followups": [
+    {
+      "date": "2026-10-01",
+      "what": "Reconstrução ja + zh-Hans aplicada na 45.4.0 (61e6fb32) por PATCH com read-back OK",
+      "ja": {
+        "name": "家計簿 - シンプル支出管理 → 家計簿(かけいぼ) - シンプル支出管理 (20)",
+        "subtitle": "intacto (13)",
+        "keywords": "51 → 99 chars"
+      },
+      "zh-Hans": {
+        "name": "intacto (11)",
+        "subtitle": "intacto (12)",
+        "keywords": "47 → 89 chars; saem 省钱 (Shopping) e 财务 (nome da categoria)"
+      },
+      "volume_source": "research/apple_popularity_{ja,zh-Hans}_2026-10-01.json (Apple Ads Platform API)",
+      "protection": "6 posições ≤#50 (ja #5/#23/#45, zh-Hans #2/#29/#44) cobertas",
+      "evidence": "research/rebuild_ja_zh_deploy_2026-10-01.json"
+    }
+  ]
 }
