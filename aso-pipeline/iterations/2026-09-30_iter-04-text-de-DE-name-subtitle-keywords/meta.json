@@ -255,6 +255,11 @@
       "risco_conhecido_e_aceito": "\"Excel\" e marca registrada da Microsoft. Esta iteracao aumenta a exposicao de 9 para 15 locales na MESMA submissao que faz a faxina de risco 2.3.1 (\"100% gratis\"). Joao optou por manter em 01/10, ciente disso.",
       "incoerencia_registrada": "O fit-checker removeu 머니매니저 (ko) POR SER marca de concorrente (\"risco alem do ASO\") e manteve excel no mesmo passe. As duas coisas nao sao equivalentes — 머니매니저 e nome de app rival, excel e formato que o app realmente exporta — mas a regra de marca do lab nao distingue isso hoje. Se a review reclamar de excel, o contexto esta aqui.",
       "se_der_errado": "Rejeicao de metadata por 5.2.5 -> remover excel dos 15 e medir a perda nas composicoes listadas acima, que sao o ativo real."
+    },
+    "scope_after_review": {
+      "date": "2026-10-01",
+      "decision": "Manter o que está staged na 45.4.0; não fazer mais nada agressivo",
+      "context": "João revogou o 'pode ser agressivo' de 30/09. Staged vs live: nome 1 locale (de-DE), subtitle 2 (de-DE, ko), keywords 29 locales (-122/+91, ≤3 apostas cada), descriptions só com remoção de falso/lixo. Recomendações que ficam SÓ no relatório, sem execução: reconstruir ja/zh-Hans/id/ko (muita impressão, campo pela metade) e prints localizados nos 25 locales que mostram os prints em inglês."
     }
   },
   "fields_changed": [
