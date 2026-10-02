@@ -1,0 +1,442 @@
+{
+  "country": "BR",
+  "granularity": "monthly",
+  "app_id_scope": "6758740138",
+  "keywords": [
+    {
+      "keyword": "compartilhados",
+      "insights": {
+        "state": "abaixo_do_corte",
+        "meaning": "<500 searches or <10 impressions in the period, or outside top-500 of its genre"
+      },
+      "suggest": {
+        "state": "ok",
+        "popularity_0to100": 5
+      }
+    },
+    {
+      "keyword": "contas",
+      "insights": {
+        "state": "ok",
+        "period": "2026-08",
+        "genre": "FINANCE",
+        "other_genres": [],
+        "pop_1to100": 52,
+        "pop_in_genre": 57,
+        "rank_in_genre": 447,
+        "pop_1to5": 3,
+        "history_1to100": [
+          [
+            "2026-06",
+            53
+          ],
+          [
+            "2026-07",
+            53
+          ],
+          [
+            "2026-08",
+            52
+          ]
+        ]
+      },
+      "suggest": {
+        "state": "abaixo_do_corte",
+        "meaning": "query ok, term not among returned suggestions"
+      }
+    },
+    {
+      "keyword": "economias",
+      "insights": {
+        "state": "abaixo_do_corte",
+        "meaning": "<500 searches or <10 impressions in the period, or outside top-500 of its genre"
+      },
+      "suggest": {
+        "state": "abaixo_do_corte",
+        "meaning": "query ok, term not among returned suggestions"
+      }
+    },
+    {
+      "keyword": "planilha",
+      "insights": {
+        "state": "ok",
+        "period": "2026-08",
+        "genre": "BUSINESS",
+        "other_genres": [],
+        "pop_1to100": 59,
+        "pop_in_genre": 75,
+        "rank_in_genre": 66,
+        "pop_1to5": 3,
+        "history_1to100": [
+          [
+            "2026-06",
+            58
+          ],
+          [
+            "2026-07",
+            59
+          ],
+          [
+            "2026-08",
+            59
+          ]
+        ]
+      },
+      "suggest": {
+        "state": "abaixo_do_corte",
+        "meaning": "query ok, term not among returned suggestions"
+      }
+    },
+    {
+      "keyword": "orcamento",
+      "insights": {
+        "state": "abaixo_do_corte",
+        "meaning": "<500 searches or <10 impressions in the period, or outside top-500 of its genre"
+      },
+      "suggest": {
+        "state": "abaixo_do_corte",
+        "meaning": "query ok, term not among returned suggestions"
+      }
+    },
+    {
+      "keyword": "diario",
+      "insights": {
+        "state": "ok",
+        "period": "2026-08",
+        "genre": "PRODUCTIVITY_UTILITIES",
+        "other_genres": [],
+        "pop_1to100": 59,
+        "pop_in_genre": 66,
+        "rank_in_genre": 252,
+        "pop_1to5": 3,
+        "history_1to100": [
+          [
+            "2026-06",
+            59
+          ],
+          [
+            "2026-07",
+            60
+          ],
+          [
+            "2026-08",
+            59
+          ]
+        ]
+      },
+      "suggest": {
+        "state": "abaixo_do_corte",
+        "meaning": "query ok, term not among returned suggestions"
+      }
+    },
+    {
+      "keyword": "mensais",
+      "insights": {
+        "state": "abaixo_do_corte",
+        "meaning": "<500 searches or <10 impressions in the period, or outside top-500 of its genre"
+      },
+      "suggest": {
+        "state": "abaixo_do_corte",
+        "meaning": "query ok, term not among returned suggestions"
+      }
+    },
+    {
+      "keyword": "categorias",
+      "insights": {
+        "state": "abaixo_do_corte",
+        "meaning": "<500 searches or <10 impressions in the period, or outside top-500 of its genre"
+      },
+      "suggest": {
+        "state": "abaixo_do_corte",
+        "meaning": "query ok, term not among returned suggestions"
+      }
+    },
+    {
+      "keyword": "fixas",
+      "insights": {
+        "state": "abaixo_do_corte",
+        "meaning": "<500 searches or <10 impressions in the period, or outside top-500 of its genre"
+      },
+      "suggest": {
+        "state": "abaixo_do_corte",
+        "meaning": "query ok, term not among returned suggestions"
+      }
+    },
+    {
+      "keyword": "resumo",
+      "insights": {
+        "state": "abaixo_do_corte",
+        "meaning": "<500 searches or <10 impressions in the period, or outside top-500 of its genre"
+      },
+      "suggest": {
+        "state": "abaixo_do_corte",
+        "meaning": "query ok, term not among returned suggestions"
+      }
+    },
+    {
+      "keyword": "extrato",
+      "insights": {
+        "state": "abaixo_do_corte",
+        "meaning": "<500 searches or <10 impressions in the period, or outside top-500 of its genre"
+      },
+      "suggest": {
+        "state": "abaixo_do_corte",
+        "meaning": "query ok, term not among returned suggestions"
+      }
+    },
+    {
+      "keyword": "offline",
+      "insights": {
+        "state": "ok",
+        "period": "2026-08",
+        "genre": "ENTERTAINMENT",
+        "other_genres": [],
+        "pop_1to100": 64,
+        "pop_in_genre": 68,
+        "rank_in_genre": 93,
+        "pop_1to5": 4,
+        "history_1to100": [
+          [
+            "2026-06",
+            64
+          ],
+          [
+            "2026-07",
+            65
+          ],
+          [
+            "2026-08",
+            64
+          ]
+        ]
+      },
+      "suggest": {
+        "state": "abaixo_do_corte",
+        "meaning": "query ok, term not among returned suggestions"
+      }
+    },
+    {
+      "keyword": "gastos",
+      "insights": {
+        "state": "abaixo_do_corte",
+        "meaning": "<500 searches or <10 impressions in the period, or outside top-500 of its genre"
+      },
+      "suggest": {
+        "state": "abaixo_do_corte",
+        "meaning": "query ok, term not among returned suggestions"
+      }
+    },
+    {
+      "keyword": "despesas",
+      "insights": {
+        "state": "abaixo_do_corte",
+        "meaning": "<500 searches or <10 impressions in the period, or outside top-500 of its genre"
+      },
+      "suggest": {
+        "state": "abaixo_do_corte",
+        "meaning": "query ok, term not among returned suggestions"
+      }
+    },
+    {
+      "keyword": "meus gastos",
+      "insights": {
+        "state": "abaixo_do_corte",
+        "meaning": "<500 searches or <10 impressions in the period, or outside top-500 of its genre"
+      },
+      "suggest": {
+        "state": "abaixo_do_corte",
+        "meaning": "query ok, term not among returned suggestions"
+      }
+    },
+    {
+      "keyword": "finanças",
+      "insights": {
+        "state": "abaixo_do_corte",
+        "meaning": "<500 searches or <10 impressions in the period, or outside top-500 of its genre"
+      },
+      "suggest": {
+        "state": "abaixo_do_corte",
+        "meaning": "query ok, term not among returned suggestions"
+      }
+    },
+    {
+      "keyword": "finanças pessoais",
+      "insights": {
+        "state": "ok",
+        "period": "2026-08",
+        "genre": "FINANCE",
+        "other_genres": [],
+        "pop_1to100": 57,
+        "pop_in_genre": 63,
+        "rank_in_genre": 232,
+        "pop_1to5": 3,
+        "history_1to100": [
+          [
+            "2026-06",
+            56
+          ],
+          [
+            "2026-07",
+            57
+          ],
+          [
+            "2026-08",
+            57
+          ]
+        ]
+      },
+      "suggest": {
+        "state": "abaixo_do_corte",
+        "meaning": "query ok, term not among returned suggestions"
+      }
+    },
+    {
+      "keyword": "financas pessoais",
+      "insights": {
+        "state": "abaixo_do_corte",
+        "meaning": "<500 searches or <10 impressions in the period, or outside top-500 of its genre"
+      },
+      "suggest": {
+        "state": "abaixo_do_corte",
+        "meaning": "query ok, term not among returned suggestions"
+      }
+    },
+    {
+      "keyword": "casal",
+      "insights": {
+        "state": "ok",
+        "period": "2026-08",
+        "genre": "LIFESTYLE",
+        "other_genres": [],
+        "pop_1to100": 52,
+        "pop_in_genre": 59,
+        "rank_in_genre": 92,
+        "pop_1to5": 3,
+        "history_1to100": [
+          [
+            "2026-06",
+            52
+          ],
+          [
+            "2026-07",
+            53
+          ],
+          [
+            "2026-08",
+            52
+          ]
+        ]
+      },
+      "suggest": {
+        "state": "abaixo_do_corte",
+        "meaning": "query ok, term not among returned suggestions"
+      }
+    },
+    {
+      "keyword": "pessoais",
+      "insights": {
+        "state": "abaixo_do_corte",
+        "meaning": "<500 searches or <10 impressions in the period, or outside top-500 of its genre"
+      },
+      "suggest": {
+        "state": "abaixo_do_corte",
+        "meaning": "query ok, term not among returned suggestions"
+      }
+    },
+    {
+      "keyword": "controle de gastos",
+      "insights": {
+        "state": "ok",
+        "period": "2026-08",
+        "genre": "FINANCE",
+        "other_genres": [],
+        "pop_1to100": 52,
+        "pop_in_genre": 57,
+        "rank_in_genre": 435,
+        "pop_1to5": 3,
+        "history_1to100": [
+          [
+            "2026-07",
+            52
+          ],
+          [
+            "2026-08",
+            52
+          ]
+        ]
+      },
+      "suggest": {
+        "state": "abaixo_do_corte",
+        "meaning": "query ok, term not among returned suggestions"
+      }
+    },
+    {
+      "keyword": "gastos do casal",
+      "insights": {
+        "state": "abaixo_do_corte",
+        "meaning": "<500 searches or <10 impressions in the period, or outside top-500 of its genre"
+      },
+      "suggest": {
+        "state": "abaixo_do_corte",
+        "meaning": "query ok, term not among returned suggestions"
+      }
+    },
+    {
+      "keyword": "orçamento",
+      "insights": {
+        "state": "abaixo_do_corte",
+        "meaning": "<500 searches or <10 impressions in the period, or outside top-500 of its genre"
+      },
+      "suggest": {
+        "state": "abaixo_do_corte",
+        "meaning": "query ok, term not among returned suggestions"
+      }
+    },
+    {
+      "keyword": "gastos compartilhados",
+      "insights": {
+        "state": "abaixo_do_corte",
+        "meaning": "<500 searches or <10 impressions in the period, or outside top-500 of its genre"
+      },
+      "suggest": {
+        "state": "abaixo_do_corte",
+        "meaning": "query ok, term not among returned suggestions"
+      }
+    },
+    {
+      "keyword": "controle financeiro",
+      "insights": {
+        "state": "abaixo_do_corte",
+        "meaning": "<500 searches or <10 impressions in the period, or outside top-500 of its genre"
+      },
+      "suggest": {
+        "state": "abaixo_do_corte",
+        "meaning": "query ok, term not among returned suggestions"
+      }
+    }
+  ],
+  "sources": {
+    "insights": {
+      "ok": true,
+      "endpoint": "POST https://api.ads.apple.com/v1/insights/apps/search-term-popularity/query",
+      "status": 200,
+      "time_range": {
+        "start": "2026-06-01",
+        "end": "2026-09-30",
+        "granularity": "MONTHLY"
+      },
+      "latest_period": "2026-08"
+    },
+    "suggest": {
+      "ok": true,
+      "endpoint": "POST https://api.ads.apple.com/v1/suggestions/keywords/query",
+      "status": 200,
+      "suggestions": [
+        {
+          "text": "compartilhados",
+          "popularity": 5
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,426 @@
+{
+  "country": "DE",
+  "granularity": "monthly",
+  "app_id_scope": "6758740138",
+  "keywords": [
+    {
+      "keyword": "kosten",
+      "insights": {
+        "state": "abaixo_do_corte",
+        "meaning": "<500 searches or <10 impressions in the period, or outside top-500 of its genre"
+      },
+      "suggest": {
+        "state": "ok",
+        "popularity_0to100": 5
+      }
+    },
+    {
+      "keyword": "konto",
+      "insights": {
+        "state": "abaixo_do_corte",
+        "meaning": "<500 searches or <10 impressions in the period, or outside top-500 of its genre"
+      },
+      "suggest": {
+        "state": "abaixo_do_corte",
+        "meaning": "query ok, term not among returned suggestions"
+      }
+    },
+    {
+      "keyword": "planer",
+      "insights": {
+        "state": "abaixo_do_corte",
+        "meaning": "<500 searches or <10 impressions in the period, or outside top-500 of its genre"
+      },
+      "suggest": {
+        "state": "abaixo_do_corte",
+        "meaning": "query ok, term not among returned suggestions"
+      }
+    },
+    {
+      "keyword": "monatsbudget",
+      "insights": {
+        "state": "abaixo_do_corte",
+        "meaning": "<500 searches or <10 impressions in the period, or outside top-500 of its genre"
+      },
+      "suggest": {
+        "state": "abaixo_do_corte",
+        "meaning": "query ok, term not among returned suggestions"
+      }
+    },
+    {
+      "keyword": "bilanz",
+      "insights": {
+        "state": "abaixo_do_corte",
+        "meaning": "<500 searches or <10 impressions in the period, or outside top-500 of its genre"
+      },
+      "suggest": {
+        "state": "abaixo_do_corte",
+        "meaning": "query ok, term not among returned suggestions"
+      }
+    },
+    {
+      "keyword": "haushalt",
+      "insights": {
+        "state": "abaixo_do_corte",
+        "meaning": "<500 searches or <10 impressions in the period, or outside top-500 of its genre"
+      },
+      "suggest": {
+        "state": "abaixo_do_corte",
+        "meaning": "query ok, term not among returned suggestions"
+      }
+    },
+    {
+      "keyword": "einkauf",
+      "insights": {
+        "state": "abaixo_do_corte",
+        "meaning": "<500 searches or <10 impressions in the period, or outside top-500 of its genre"
+      },
+      "suggest": {
+        "state": "abaixo_do_corte",
+        "meaning": "query ok, term not among returned suggestions"
+      }
+    },
+    {
+      "keyword": "fixkosten",
+      "insights": {
+        "state": "abaixo_do_corte",
+        "meaning": "<500 searches or <10 impressions in the period, or outside top-500 of its genre"
+      },
+      "suggest": {
+        "state": "abaixo_do_corte",
+        "meaning": "query ok, term not among returned suggestions"
+      }
+    },
+    {
+      "keyword": "kontrolle",
+      "insights": {
+        "state": "abaixo_do_corte",
+        "meaning": "<500 searches or <10 impressions in the period, or outside top-500 of its genre"
+      },
+      "suggest": {
+        "state": "abaixo_do_corte",
+        "meaning": "query ok, term not among returned suggestions"
+      }
+    },
+    {
+      "keyword": "kategorien",
+      "insights": {
+        "state": "abaixo_do_corte",
+        "meaning": "<500 searches or <10 impressions in the period, or outside top-500 of its genre"
+      },
+      "suggest": {
+        "state": "abaixo_do_corte",
+        "meaning": "query ok, term not among returned suggestions"
+      }
+    },
+    {
+      "keyword": "statistik",
+      "insights": {
+        "state": "abaixo_do_corte",
+        "meaning": "<500 searches or <10 impressions in the period, or outside top-500 of its genre"
+      },
+      "suggest": {
+        "state": "abaixo_do_corte",
+        "meaning": "query ok, term not among returned suggestions"
+      }
+    },
+    {
+      "keyword": "widget",
+      "insights": {
+        "state": "ok",
+        "period": "2026-08",
+        "genre": "PRODUCTIVITY_UTILITIES",
+        "other_genres": [],
+        "pop_1to100": 61,
+        "pop_in_genre": 68,
+        "rank_in_genre": 254,
+        "pop_1to5": 4,
+        "history_1to100": [
+          [
+            "2026-06",
+            58
+          ],
+          [
+            "2026-07",
+            59
+          ],
+          [
+            "2026-08",
+            61
+          ]
+        ]
+      },
+      "suggest": {
+        "state": "abaixo_do_corte",
+        "meaning": "query ok, term not among returned suggestions"
+      }
+    },
+    {
+      "keyword": "offline",
+      "insights": {
+        "state": "ok",
+        "period": "2026-08",
+        "genre": "GAMES",
+        "other_genres": [],
+        "pop_1to100": 64,
+        "pop_in_genre": 73,
+        "rank_in_genre": 105,
+        "pop_1to5": 4,
+        "history_1to100": [
+          [
+            "2026-06",
+            61
+          ],
+          [
+            "2026-07",
+            64
+          ],
+          [
+            "2026-08",
+            64
+          ]
+        ]
+      },
+      "suggest": {
+        "state": "abaixo_do_corte",
+        "meaning": "query ok, term not among returned suggestions"
+      }
+    },
+    {
+      "keyword": "kostenlos",
+      "insights": {
+        "state": "abaixo_do_corte",
+        "meaning": "<500 searches or <10 impressions in the period, or outside top-500 of its genre"
+      },
+      "suggest": {
+        "state": "abaixo_do_corte",
+        "meaning": "query ok, term not among returned suggestions"
+      }
+    },
+    {
+      "keyword": "ausgaben",
+      "insights": {
+        "state": "abaixo_do_corte",
+        "meaning": "<500 searches or <10 impressions in the period, or outside top-500 of its genre"
+      },
+      "suggest": {
+        "state": "abaixo_do_corte",
+        "meaning": "query ok, term not among returned suggestions"
+      }
+    },
+    {
+      "keyword": "haushaltsbuch",
+      "insights": {
+        "state": "ok",
+        "period": "2026-08",
+        "genre": "FINANCE",
+        "other_genres": [],
+        "pop_1to100": 56,
+        "pop_in_genre": 67,
+        "rank_in_genre": 134,
+        "pop_1to5": 3,
+        "history_1to100": [
+          [
+            "2026-06",
+            54
+          ],
+          [
+            "2026-07",
+            56
+          ],
+          [
+            "2026-08",
+            56
+          ]
+        ]
+      },
+      "suggest": {
+        "state": "abaixo_do_corte",
+        "meaning": "query ok, term not among returned suggestions"
+      }
+    },
+    {
+      "keyword": "budget",
+      "insights": {
+        "state": "ok",
+        "period": "2026-08",
+        "genre": "FINANCE",
+        "other_genres": [],
+        "pop_1to100": 51,
+        "pop_in_genre": 61,
+        "rank_in_genre": 302,
+        "pop_1to5": 3,
+        "history_1to100": [
+          [
+            "2026-06",
+            49
+          ],
+          [
+            "2026-07",
+            50
+          ],
+          [
+            "2026-08",
+            51
+          ]
+        ]
+      },
+      "suggest": {
+        "state": "abaixo_do_corte",
+        "meaning": "query ok, term not among returned suggestions"
+      }
+    },
+    {
+      "keyword": "finanzen",
+      "insights": {
+        "state": "ok",
+        "period": "2026-08",
+        "genre": "FINANCE",
+        "other_genres": [],
+        "pop_1to100": 56,
+        "pop_in_genre": 67,
+        "rank_in_genre": 152,
+        "pop_1to5": 3,
+        "history_1to100": [
+          [
+            "2026-06",
+            54
+          ],
+          [
+            "2026-07",
+            55
+          ],
+          [
+            "2026-08",
+            56
+          ]
+        ]
+      },
+      "suggest": {
+        "state": "abaixo_do_corte",
+        "meaning": "query ok, term not among returned suggestions"
+      }
+    },
+    {
+      "keyword": "verwalten",
+      "insights": {
+        "state": "abaixo_do_corte",
+        "meaning": "<500 searches or <10 impressions in the period, or outside top-500 of its genre"
+      },
+      "suggest": {
+        "state": "abaixo_do_corte",
+        "meaning": "query ok, term not among returned suggestions"
+      }
+    },
+    {
+      "keyword": "haushaltsbuch kostenlos",
+      "insights": {
+        "state": "ok",
+        "period": "2026-08",
+        "genre": "FINANCE",
+        "other_genres": [],
+        "pop_1to100": 59,
+        "pop_in_genre": 70,
+        "rank_in_genre": 88,
+        "pop_1to5": 3,
+        "history_1to100": [
+          [
+            "2026-06",
+            57
+          ],
+          [
+            "2026-07",
+            59
+          ],
+          [
+            "2026-08",
+            59
+          ]
+        ]
+      },
+      "suggest": {
+        "state": "abaixo_do_corte",
+        "meaning": "query ok, term not among returned suggestions"
+      }
+    },
+    {
+      "keyword": "ausgaben app",
+      "insights": {
+        "state": "abaixo_do_corte",
+        "meaning": "<500 searches or <10 impressions in the period, or outside top-500 of its genre"
+      },
+      "suggest": {
+        "state": "abaixo_do_corte",
+        "meaning": "query ok, term not among returned suggestions"
+      }
+    },
+    {
+      "keyword": "budget app",
+      "insights": {
+        "state": "abaixo_do_corte",
+        "meaning": "<500 searches or <10 impressions in the period, or outside top-500 of its genre"
+      },
+      "suggest": {
+        "state": "abaixo_do_corte",
+        "meaning": "query ok, term not among returned suggestions"
+      }
+    },
+    {
+      "keyword": "monatliche bilanz",
+      "insights": {
+        "state": "abaixo_do_corte",
+        "meaning": "<500 searches or <10 impressions in the period, or outside top-500 of its genre"
+      },
+      "suggest": {
+        "state": "abaixo_do_corte",
+        "meaning": "query ok, term not among returned suggestions"
+      }
+    },
+    {
+      "keyword": "ausgabenkontrolle",
+      "insights": {
+        "state": "abaixo_do_corte",
+        "meaning": "<500 searches or <10 impressions in the period, or outside top-500 of its genre"
+      },
+      "suggest": {
+        "state": "abaixo_do_corte",
+        "meaning": "query ok, term not among returned suggestions"
+      }
+    },
+    {
+      "keyword": "ausgaben kategorien",
+      "insights": {
+        "state": "abaixo_do_corte",
+        "meaning": "<500 searches or <10 impressions in the period, or outside top-500 of its genre"
+      },
+      "suggest": {
+        "state": "abaixo_do_corte",
+        "meaning": "query ok, term not among returned suggestions"
+      }
+    }
+  ],
+  "sources": {
+    "insights": {
+      "ok": true,
+      "endpoint": "POST https://api.ads.apple.com/v1/insights/apps/search-term-popularity/query",
+      "status": 200,
+      "time_range": {
+        "start": "2026-06-01",
+        "end": "2026-09-30",
+        "granularity": "MONTHLY"
+      },
+      "latest_period": "2026-08"
+    },
+    "suggest": {
+      "ok": true,
+      "endpoint": "POST https://api.ads.apple.com/v1/suggestions/keywords/query",
+      "status": 200,
+      "suggestions": [
+        {
+          "text": "kosten",
+          "popularity": 5
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,719 @@
+{
+  "country": "US",
+  "granularity": "monthly",
+  "app_id_scope": "6758740138",
+  "keywords": [
+    {
+      "keyword": "finance",
+      "insights": {
+        "state": "ok",
+        "period": "2026-08",
+        "genre": "FINANCE",
+        "other_genres": [],
+        "pop_1to100": 58,
+        "pop_in_genre": 69,
+        "rank_in_genre": 303,
+        "pop_1to5": 3,
+        "history_1to100": [
+          [
+            "2026-06",
+            58
+          ],
+          [
+            "2026-07",
+            58
+          ],
+          [
+            "2026-08",
+            58
+          ]
+        ]
+      },
+      "suggest": {
+        "state": "ok",
+        "popularity_0to100": 9
+      }
+    },
+    {
+      "keyword": "financial",
+      "insights": {
+        "state": "abaixo_do_corte",
+        "meaning": "<500 searches or <10 impressions in the period, or outside top-500 of its genre"
+      },
+      "suggest": {
+        "state": "ok",
+        "popularity_0to100": 28
+      }
+    },
+    {
+      "keyword": "manage",
+      "insights": {
+        "state": "abaixo_do_corte",
+        "meaning": "<500 searches or <10 impressions in the period, or outside top-500 of its genre"
+      },
+      "suggest": {
+        "state": "abaixo_do_corte",
+        "meaning": "query ok, term not among returned suggestions"
+      }
+    },
+    {
+      "keyword": "money",
+      "insights": {
+        "state": "ok",
+        "period": "2026-08",
+        "genre": "FINANCE",
+        "other_genres": [],
+        "pop_1to100": 64,
+        "pop_in_genre": 75,
+        "rank_in_genre": 125,
+        "pop_1to5": 4,
+        "history_1to100": [
+          [
+            "2026-06",
+            64
+          ],
+          [
+            "2026-07",
+            64
+          ],
+          [
+            "2026-08",
+            64
+          ]
+        ]
+      },
+      "suggest": {
+        "state": "abaixo_do_corte",
+        "meaning": "query ok, term not among returned suggestions"
+      }
+    },
+    {
+      "keyword": "budgeting",
+      "insights": {
+        "state": "abaixo_do_corte",
+        "meaning": "<500 searches or <10 impressions in the period, or outside top-500 of its genre"
+      },
+      "suggest": {
+        "state": "abaixo_do_corte",
+        "meaning": "query ok, term not among returned suggestions"
+      }
+    },
+    {
+      "keyword": "savings",
+      "insights": {
+        "state": "abaixo_do_corte",
+        "meaning": "<500 searches or <10 impressions in the period, or outside top-500 of its genre"
+      },
+      "suggest": {
+        "state": "ok",
+        "popularity_0to100": 25
+      }
+    },
+    {
+      "keyword": "control",
+      "insights": {
+        "state": "ok",
+        "period": "2026-08",
+        "genre": "ENTERTAINMENT",
+        "other_genres": [],
+        "pop_1to100": 58,
+        "pop_in_genre": 60,
+        "rank_in_genre": 486,
+        "pop_1to5": 3,
+        "history_1to100": [
+          [
+            "2026-08",
+            58
+          ]
+        ]
+      },
+      "suggest": {
+        "state": "abaixo_do_corte",
+        "meaning": "query ok, term not among returned suggestions"
+      }
+    },
+    {
+      "keyword": "planning",
+      "insights": {
+        "state": "abaixo_do_corte",
+        "meaning": "<500 searches or <10 impressions in the period, or outside top-500 of its genre"
+      },
+      "suggest": {
+        "state": "abaixo_do_corte",
+        "meaning": "query ok, term not among returned suggestions"
+      }
+    },
+    {
+      "keyword": "personal",
+      "insights": {
+        "state": "abaixo_do_corte",
+        "meaning": "<500 searches or <10 impressions in the period, or outside top-500 of its genre"
+      },
+      "suggest": {
+        "state": "abaixo_do_corte",
+        "meaning": "query ok, term not among returned suggestions"
+      }
+    },
+    {
+      "keyword": "costs",
+      "insights": {
+        "state": "abaixo_do_corte",
+        "meaning": "<500 searches or <10 impressions in the period, or outside top-500 of its genre"
+      },
+      "suggest": {
+        "state": "abaixo_do_corte",
+        "meaning": "query ok, term not among returned suggestions"
+      }
+    },
+    {
+      "keyword": "save",
+      "insights": {
+        "state": "abaixo_do_corte",
+        "meaning": "<500 searches or <10 impressions in the period, or outside top-500 of its genre"
+      },
+      "suggest": {
+        "state": "abaixo_do_corte",
+        "meaning": "query ok, term not among returned suggestions"
+      }
+    },
+    {
+      "keyword": "easy",
+      "insights": {
+        "state": "abaixo_do_corte",
+        "meaning": "<500 searches or <10 impressions in the period, or outside top-500 of its genre"
+      },
+      "suggest": {
+        "state": "abaixo_do_corte",
+        "meaning": "query ok, term not among returned suggestions"
+      }
+    },
+    {
+      "keyword": "category",
+      "insights": {
+        "state": "abaixo_do_corte",
+        "meaning": "<500 searches or <10 impressions in the period, or outside top-500 of its genre"
+      },
+      "suggest": {
+        "state": "abaixo_do_corte",
+        "meaning": "query ok, term not among returned suggestions"
+      }
+    },
+    {
+      "keyword": "offline",
+      "insights": {
+        "state": "ok",
+        "period": "2026-08",
+        "genre": "GAMES",
+        "other_genres": [],
+        "pop_1to100": 62,
+        "pop_in_genre": 72,
+        "rank_in_genre": 314,
+        "pop_1to5": 4,
+        "history_1to100": [
+          [
+            "2026-06",
+            62
+          ],
+          [
+            "2026-07",
+            63
+          ],
+          [
+            "2026-08",
+            62
+          ]
+        ]
+      },
+      "suggest": {
+        "state": "abaixo_do_corte",
+        "meaning": "query ok, term not among returned suggestions"
+      }
+    },
+    {
+      "keyword": "spending",
+      "insights": {
+        "state": "abaixo_do_corte",
+        "meaning": "<500 searches or <10 impressions in the period, or outside top-500 of its genre"
+      },
+      "suggest": {
+        "state": "abaixo_do_corte",
+        "meaning": "query ok, term not among returned suggestions"
+      }
+    },
+    {
+      "keyword": "expenses",
+      "insights": {
+        "state": "abaixo_do_corte",
+        "meaning": "<500 searches or <10 impressions in the period, or outside top-500 of its genre"
+      },
+      "suggest": {
+        "state": "abaixo_do_corte",
+        "meaning": "query ok, term not among returned suggestions"
+      }
+    },
+    {
+      "keyword": "my expenses",
+      "insights": {
+        "state": "abaixo_do_corte",
+        "meaning": "<500 searches or <10 impressions in the period, or outside top-500 of its genre"
+      },
+      "suggest": {
+        "state": "abaixo_do_corte",
+        "meaning": "query ok, term not among returned suggestions"
+      }
+    },
+    {
+      "keyword": "personal finance",
+      "insights": {
+        "state": "abaixo_do_corte",
+        "meaning": "<500 searches or <10 impressions in the period, or outside top-500 of its genre"
+      },
+      "suggest": {
+        "state": "abaixo_do_corte",
+        "meaning": "query ok, term not among returned suggestions"
+      }
+    },
+    {
+      "keyword": "expense tracker",
+      "insights": {
+        "state": "abaixo_do_corte",
+        "meaning": "<500 searches or <10 impressions in the period, or outside top-500 of its genre"
+      },
+      "suggest": {
+        "state": "abaixo_do_corte",
+        "meaning": "query ok, term not among returned suggestions"
+      }
+    },
+    {
+      "keyword": "budget",
+      "insights": {
+        "state": "ok",
+        "period": "2026-08",
+        "genre": "FINANCE",
+        "other_genres": [],
+        "pop_1to100": 60,
+        "pop_in_genre": 70,
+        "rank_in_genre": 252,
+        "pop_1to5": 3,
+        "history_1to100": [
+          [
+            "2026-06",
+            60
+          ],
+          [
+            "2026-07",
+            60
+          ],
+          [
+            "2026-08",
+            60
+          ]
+        ]
+      },
+      "suggest": {
+        "state": "abaixo_do_corte",
+        "meaning": "query ok, term not among returned suggestions"
+      }
+    }
+  ],
+  "sources": {
+    "insights": {
+      "ok": true,
+      "endpoint": "POST https://api.ads.apple.com/v1/insights/apps/search-term-popularity/query",
+      "status": 200,
+      "time_range": {
+        "start": "2026-06-01",
+        "end": "2026-09-30",
+        "granularity": "MONTHLY"
+      },
+      "latest_period": "2026-08"
+    },
+    "suggest": {
+      "ok": true,
+      "endpoint": "POST https://api.ads.apple.com/v1/suggestions/keywords/query",
+      "status": 200,
+      "suggestions": [
+        {
+          "text": "creation finance",
+          "popularity": 62
+        },
+        {
+          "text": "moneybox",
+          "popularity": 60
+        },
+        {
+          "text": "neo financial",
+          "popularity": 58
+        },
+        {
+          "text": "creation",
+          "popularity": 52
+        },
+        {
+          "text": "finanz",
+          "popularity": 49
+        },
+        {
+          "text": "finanzen",
+          "popularity": 45
+        },
+        {
+          "text": "aktien",
+          "popularity": 44
+        },
+        {
+          "text": "money saving expert",
+          "popularity": 43
+        },
+        {
+          "text": "investing com",
+          "popularity": 41
+        },
+        {
+          "text": "bolsa",
+          "popularity": 41
+        },
+        {
+          "text": "investing",
+          "popularity": 39
+        },
+        {
+          "text": "인베스팅닷컴",
+          "popularity": 38
+        },
+        {
+          "text": "yahoo finance",
+          "popularity": 37
+        },
+        {
+          "text": "stock",
+          "popularity": 37
+        },
+        {
+          "text": "investir",
+          "popularity": 37
+        },
+        {
+          "text": "stocks",
+          "popularity": 34
+        },
+        {
+          "text": "shawbrook",
+          "popularity": 34
+        },
+        {
+          "text": "trading",
+          "popularity": 30
+        },
+        {
+          "text": "finanz app",
+          "popularity": 29
+        },
+        {
+          "text": "financial",
+          "popularity": 28
+        },
+        {
+          "text": "invest",
+          "popularity": 27
+        },
+        {
+          "text": "hatch invest",
+          "popularity": 25
+        },
+        {
+          "text": "savings",
+          "popularity": 25
+        },
+        {
+          "text": "bourse",
+          "popularity": 25
+        },
+        {
+          "text": "netcredit com",
+          "popularity": 25
+        },
+        {
+          "text": "robinhood credit card",
+          "popularity": 24
+        },
+        {
+          "text": "인베스팅",
+          "popularity": 23
+        },
+        {
+          "text": "投資管理",
+          "popularity": 22
+        },
+        {
+          "text": "finance tracker",
+          "popularity": 22
+        },
+        {
+          "text": "株収支",
+          "popularity": 22
+        },
+        {
+          "text": "finanzapp",
+          "popularity": 21
+        },
+        {
+          "text": "isa account",
+          "popularity": 21
+        },
+        {
+          "text": "robinhood",
+          "popularity": 21
+        },
+        {
+          "text": "credit",
+          "popularity": 20
+        },
+        {
+          "text": "stock market",
+          "popularity": 20
+        },
+        {
+          "text": "sparplan",
+          "popularity": 18
+        },
+        {
+          "text": "plaid app",
+          "popularity": 18
+        },
+        {
+          "text": "finanz apps",
+          "popularity": 18
+        },
+        {
+          "text": "robinhood gold card",
+          "popularity": 17
+        },
+        {
+          "text": "savings app",
+          "popularity": 16
+        },
+        {
+          "text": "invertir en bolsa",
+          "popularity": 15
+        },
+        {
+          "text": "finazen",
+          "popularity": 14
+        },
+        {
+          "text": "트레이딩",
+          "popularity": 14
+        },
+        {
+          "text": "tred république",
+          "popularity": 14
+        },
+        {
+          "text": "1 in finance",
+          "popularity": 14
+        },
+        {
+          "text": "binance compra bitcoin crypto",
+          "popularity": 13
+        },
+        {
+          "text": "bolsa acciones",
+          "popularity": 13
+        },
+        {
+          "text": "google finance",
+          "popularity": 11
+        },
+        {
+          "text": "資産管理ポートフォリオ",
+          "popularity": 11
+        },
+        {
+          "text": "binance buy bitcoin crypto",
+          "popularity": 11
+        },
+        {
+          "text": "株益",
+          "popularity": 11
+        },
+        {
+          "text": "finanze",
+          "popularity": 9
+        },
+        {
+          "text": "株日記株管理アプリ",
+          "popularity": 9
+        },
+        {
+          "text": "yahoo finanzas",
+          "popularity": 9
+        },
+        {
+          "text": "bian",
+          "popularity": 9
+        },
+        {
+          "text": "investopedia",
+          "popularity": 9
+        },
+        {
+          "text": "borsa",
+          "popularity": 9
+        },
+        {
+          "text": "learn trading",
+          "popularity": 9
+        },
+        {
+          "text": "finance",
+          "popularity": 9
+        },
+        {
+          "text": "trading212",
+          "popularity": 9
+        },
+        {
+          "text": "гаманець",
+          "popularity": 8
+        },
+        {
+          "text": "币安",
+          "popularity": 8
+        },
+        {
+          "text": "traiding",
+          "popularity": 8
+        },
+        {
+          "text": "binomo",
+          "popularity": 8
+        },
+        {
+          "text": "investmate",
+          "popularity": 7
+        },
+        {
+          "text": "finanzen app",
+          "popularity": 7
+        },
+        {
+          "text": "binance pay",
+          "popularity": 7
+        },
+        {
+          "text": "saving money apps",
+          "popularity": 7
+        },
+        {
+          "text": "cnbc stock market business",
+          "popularity": 7
+        },
+        {
+          "text": "finance app",
+          "popularity": 6
+        },
+        {
+          "text": "야후파이낸스",
+          "popularity": 6
+        },
+        {
+          "text": "yahoo finanza",
+          "popularity": 6
+        },
+        {
+          "text": "야후 파이낸스",
+          "popularity": 6
+        },
+        {
+          "text": "株ポートフォリオ",
+          "popularity": 6
+        },
+        {
+          "text": "budget flow",
+          "popularity": 5
+        },
+        {
+          "text": "blomberg",
+          "popularity": 5
+        },
+        {
+          "text": "round up",
+          "popularity": 5
+        },
+        {
+          "text": "bainas",
+          "popularity": 5
+        },
+        {
+          "text": "finance yahoo",
+          "popularity": 5
+        },
+        {
+          "text": "s p 500",
+          "popularity": 5
+        },
+        {
+          "text": "binace",
+          "popularity": 5
+        },
+        {
+          "text": "prorealtime bolsa y finanzas",
+          "popularity": 5
+        },
+        {
+          "text": "nzx",
+          "popularity": 5
+        },
+        {
+          "text": "apprendre le trading",
+          "popularity": 5
+        },
+        {
+          "text": "相場",
+          "popularity": 5
+        },
+        {
+          "text": "finances",
+          "popularity": 5
+        },
+        {
+          "text": "yahoo finance us",
+          "popularity": 5
+        },
+        {
+          "text": "주식 차트",
+          "popularity": 5
+        },
+        {
+          "text": "finanza app",
+          "popularity": 5
+        },
+        {
+          "text": "binance wallet",
+          "popularity": 5
+        },
+        {
+          "text": "vinace",
+          "popularity": 5
+        },
+        {
+          "text": "investir bourse et finance",
+          "popularity": 5
+        },
+        {
+          "text": "bourse direct",
+          "popularity": 5
+        },
+        {
+          "text": "banking robinhood",
+          "popularity": 5
+        },
+        {
+          "text": "trader république",
+          "popularity": 5
+        }
+      ]
+    }
+  }
+}
