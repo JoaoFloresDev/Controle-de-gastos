@@ -183,7 +183,6 @@
     "exportFeature": "ส่งออกข้อมูล",
     "adFreeFeature": "ไร้โฆษณา",
     "backupFeature": "สำรองข้อมูล",
-    "popularBadge": "ยอดนิยม",
     "settings": "การตั้งค่า",
     "unlockPro": "ปลดล็อก PRO",
     "proDescription": "ใช้งานฟีเจอร์ไม่จำกัด ไร้โฆษณา และซิงค์คลาวด์",
@@ -240,10 +239,7 @@
     "startDate": "วันที่เริ่มต้น",
     "endDate": "วันที่สิ้นสุด",
     "unlockPremium": "ปลดล็อก Premium",
-    "bestValue": "คุ้มค่าที่สุด",
     "perMonthShort": "/เดือน",
     "planYearly": "รายปี",
-    "planMonthly": "รายเดือน",
-    "freeTrial3Days": "ทดลองใช้ฟรี 3 วัน",
-    "startFreeTrial": "เริ่มทดลองใช้ฟรี"
+    "planMonthly": "รายเดือน"
 }

@@ -183,7 +183,6 @@
     "exportFeature": "Exportar",
     "adFreeFeature": "Sense anuncis",
     "backupFeature": "Còpia de seguretat",
-    "popularBadge": "POPULAR",
     "settings": "Ajustos",
     "unlockPro": "Desbloqueja PRO",
     "proDescription": "Funcions il·limitades, sense anuncis i sincronització al núvol",
@@ -240,10 +239,7 @@
     "startDate": "Data d'inici",
     "endDate": "Data de fi",
     "unlockPremium": "Desbloqueja Premium",
-    "bestValue": "MILLOR OPCIÓ",
     "perMonthShort": "/mes",
     "planYearly": "Anual",
-    "planMonthly": "Mensual",
-    "freeTrial3Days": "3 dies gratis",
-    "startFreeTrial": "Comença la prova gratuïta"
+    "planMonthly": "Mensual"
 }

@@ -183,7 +183,6 @@
     "exportFeature": "Eksport",
     "adFreeFeature": "Reklamefri",
     "backupFeature": "Backup",
-    "popularBadge": "POPULÆR",
     "settings": "Indstillinger",
     "unlockPro": "Lås op for PRO",
     "proDescription": "Ubegrænsede funktioner, ingen reklamer og skysynkronisering",
@@ -240,10 +239,7 @@
     "startDate": "Startdato",
     "endDate": "Slutdato",
     "unlockPremium": "Lås op for Premium",
-    "bestValue": "MEST FOR PENGENE",
     "perMonthShort": "/md.",
     "planYearly": "Årlig",
-    "planMonthly": "Månedlig",
-    "freeTrial3Days": "3 dage gratis",
-    "startFreeTrial": "Start gratis prøveperiode"
+    "planMonthly": "Månedlig"
 }

@@ -590,9 +590,6 @@ class AppLocalizationsHu extends AppLocalizations {
   String get backupFeature => 'Biztonsági mentés';
 
   @override
-  String get popularBadge => 'NÉPSZERŰ';
-
-  @override
   String get settings => 'Beállítások';
 
   @override
@@ -766,9 +763,6 @@ class AppLocalizationsHu extends AppLocalizations {
   String get unlockPremium => 'Premium feloldása';
 
   @override
-  String get bestValue => 'LEGJOBB ÉRTÉK';
-
-  @override
   String get perMonthShort => '/hó';
 
   @override
@@ -776,10 +770,4 @@ class AppLocalizationsHu extends AppLocalizations {
 
   @override
   String get planMonthly => 'Havi';
-
-  @override
-  String get freeTrial3Days => '3 nap ingyen';
-
-  @override
-  String get startFreeTrial => 'Ingyenes próba indítása';
 }

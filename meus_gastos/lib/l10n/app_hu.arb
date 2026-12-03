@@ -183,7 +183,6 @@
     "exportFeature": "Exportálás",
     "adFreeFeature": "Hirdetésmentes",
     "backupFeature": "Biztonsági mentés",
-    "popularBadge": "NÉPSZERŰ",
     "settings": "Beállítások",
     "unlockPro": "PRO feloldása",
     "proDescription": "Korlátlan funkciók, hirdetésmentesség és felhőszinkronizálás",
@@ -240,10 +239,7 @@
     "startDate": "Kezdő dátum",
     "endDate": "Záró dátum",
     "unlockPremium": "Premium feloldása",
-    "bestValue": "LEGJOBB ÉRTÉK",
     "perMonthShort": "/hó",
     "planYearly": "Éves",
-    "planMonthly": "Havi",
-    "freeTrial3Days": "3 nap ingyen",
-    "startFreeTrial": "Ingyenes próba indítása"
+    "planMonthly": "Havi"
 }

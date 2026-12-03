@@ -586,9 +586,6 @@ class AppLocalizationsSk extends AppLocalizations {
   String get backupFeature => 'Zálohovanie';
 
   @override
-  String get popularBadge => 'POPULÁRNE';
-
-  @override
   String get settings => 'Nastavenia';
 
   @override
@@ -761,9 +758,6 @@ class AppLocalizationsSk extends AppLocalizations {
   String get unlockPremium => 'Odomknúť Premium';
 
   @override
-  String get bestValue => 'NAJVÝHODNEJŠIE';
-
-  @override
   String get perMonthShort => '/mesiac';
 
   @override
@@ -771,10 +765,4 @@ class AppLocalizationsSk extends AppLocalizations {
 
   @override
   String get planMonthly => 'Mesačne';
-
-  @override
-  String get freeTrial3Days => '3 dni zadarmo';
-
-  @override
-  String get startFreeTrial => 'Začať bezplatnú skúšobnú verziu';
 }

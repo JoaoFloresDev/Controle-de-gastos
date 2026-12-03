@@ -62,8 +62,8 @@ class FakeStore extends InAppPurchasePlatform {
 
 // MARK: - Helpers
 
-Widget _host(Widget child) => MaterialApp(
-      locale: const Locale('en'),
+Widget _host(Widget child, {Locale locale = const Locale('en')}) => MaterialApp(
+      locale: locale,
       localizationsDelegates: const [
         AppLocalizations.delegate,
         GlobalMaterialLocalizations.delegate,
@@ -141,4 +141,30 @@ void main() {
     expect(tester.takeException(), isNull);
     expect(tester.widget<ElevatedButton>(cta).onPressed, isNotNull);
   });
+
+  // Lab paywall standard (João 03/12/2026): no free-trial copy and no
+  // "best value" tag on any plan; the close button is small but tappable.
+  for (final locale in const [Locale('en'), Locale('pt')]) {
+    testWidgets('paywall in ${locale.languageCode} has no trial copy or badge',
+        (tester) async {
+      await tester.pumpWidget(_host(_paywall(), locale: locale));
+      await tester.pumpAndSettle();
+
+      final banned = RegExp(
+        r'trial|days free|best value|popular|gr[aá]tis|teste|melhor valor',
+        caseSensitive: false,
+      );
+      final texts = tester
+          .widgetList<Text>(find.byType(Text))
+          .map((t) => t.data ?? '')
+          .toList();
+      expect(texts.where(banned.hasMatch), isEmpty);
+      expect(find.text(locale.languageCode == 'pt' ? 'Assinar' : 'Subscribe'),
+          findsOneWidget);
+
+      final close = tester.getSize(find.byKey(const Key('paywall_close')));
+      expect(close.width, greaterThanOrEqualTo(44));
+      expect(close.height, greaterThanOrEqualTo(44));
+    });
+  }
 }

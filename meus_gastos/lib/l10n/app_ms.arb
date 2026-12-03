@@ -183,7 +183,6 @@
     "exportFeature": "Eksport",
     "adFreeFeature": "Bebas Iklan",
     "backupFeature": "Sandaran",
-    "popularBadge": "POPULAR",
     "settings": "Tetapan",
     "unlockPro": "Buka kunci PRO",
     "proDescription": "Ciri tanpa had, bebas iklan dan penyelarasan awan",
@@ -240,10 +239,7 @@
     "startDate": "Tarikh mula",
     "endDate": "Tarikh tamat",
     "unlockPremium": "Buka kunci Premium",
-    "bestValue": "NILAI TERBAIK",
     "perMonthShort": "/bulan",
     "planYearly": "Tahunan",
-    "planMonthly": "Bulanan",
-    "freeTrial3Days": "Percubaan 3 hari percuma",
-    "startFreeTrial": "Mulakan percubaan percuma"
+    "planMonthly": "Bulanan"
 }

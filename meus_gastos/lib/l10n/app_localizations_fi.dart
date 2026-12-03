@@ -580,9 +580,6 @@ class AppLocalizationsFi extends AppLocalizations {
   String get backupFeature => 'Varmuuskopiointi';
 
   @override
-  String get popularBadge => 'SUOSITTU';
-
-  @override
   String get settings => 'Asetukset';
 
   @override
@@ -757,9 +754,6 @@ class AppLocalizationsFi extends AppLocalizations {
   String get unlockPremium => 'Avaa Premium';
 
   @override
-  String get bestValue => 'PARAS VASTINE';
-
-  @override
   String get perMonthShort => '/kk';
 
   @override
@@ -767,10 +761,4 @@ class AppLocalizationsFi extends AppLocalizations {
 
   @override
   String get planMonthly => 'Kuukausittain';
-
-  @override
-  String get freeTrial3Days => '3 päivää ilmaiseksi';
-
-  @override
-  String get startFreeTrial => 'Aloita ilmainen kokeilu';
 }

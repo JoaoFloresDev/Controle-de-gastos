@@ -183,7 +183,6 @@
     "exportFeature": "Експорт",
     "adFreeFeature": "Без реклами",
     "backupFeature": "Резервне копіювання",
-    "popularBadge": "ПОПУЛЯРНИЙ",
     "settings": "Налаштування",
     "unlockPro": "Розблокувати PRO",
     "proDescription": "Безлімітні функції, без реклами та хмарна синхронізація",
@@ -240,10 +239,7 @@
     "startDate": "Початкова дата",
     "endDate": "Кінцева дата",
     "unlockPremium": "Розблокувати Premium",
-    "bestValue": "НАЙВИГІДНІШЕ",
     "perMonthShort": "/міс.",
     "planYearly": "Річний",
-    "planMonthly": "Місячний",
-    "freeTrial3Days": "3 дні безкоштовно",
-    "startFreeTrial": "Спробувати безкоштовно"
+    "planMonthly": "Місячний"
 }

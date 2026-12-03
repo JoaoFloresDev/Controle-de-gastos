@@ -593,9 +593,6 @@ class AppLocalizationsMs extends AppLocalizations {
   String get backupFeature => 'Sandaran';
 
   @override
-  String get popularBadge => 'POPULAR';
-
-  @override
   String get settings => 'Tetapan';
 
   @override
@@ -769,9 +766,6 @@ class AppLocalizationsMs extends AppLocalizations {
   String get unlockPremium => 'Buka kunci Premium';
 
   @override
-  String get bestValue => 'NILAI TERBAIK';
-
-  @override
   String get perMonthShort => '/bulan';
 
   @override
@@ -779,10 +773,4 @@ class AppLocalizationsMs extends AppLocalizations {
 
   @override
   String get planMonthly => 'Bulanan';
-
-  @override
-  String get freeTrial3Days => 'Percubaan 3 hari percuma';
-
-  @override
-  String get startFreeTrial => 'Mulakan percubaan percuma';
 }

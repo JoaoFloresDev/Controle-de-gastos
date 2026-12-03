@@ -183,7 +183,6 @@
     "exportFeature": "एक्सपोर्ट",
     "adFreeFeature": "विज्ञापन-मुक्त",
     "backupFeature": "बैकअप",
-    "popularBadge": "लोकप्रिय",
     "settings": "सेटिंग्स",
     "unlockPro": "PRO अनलॉक करें",
     "proDescription": "असीमित फ़ीचर्स, कोई विज्ञापन नहीं और क्लाउड सिंक",
@@ -240,10 +239,7 @@
     "startDate": "प्रारंभिक तिथि",
     "endDate": "अंतिम तिथि",
     "unlockPremium": "Premium अनलॉक करें",
-    "bestValue": "सर्वोत्तम मूल्य",
     "perMonthShort": "/महीना",
     "planYearly": "वार्षिक",
-    "planMonthly": "मासिक",
-    "freeTrial3Days": "3 दिन मुफ़्त",
-    "startFreeTrial": "मुफ़्त ट्रायल शुरू करें"
+    "planMonthly": "मासिक"
 }

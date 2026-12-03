@@ -185,7 +185,6 @@
     "exportFeature": "Exportar",
     "adFreeFeature": "Sin Anuncios",
     "backupFeature": "Backup",
-    "popularBadge": "POPULAR",
     "settings": "Settings",
     "unlockPro": "Desbloquea PRO",
     "proDescription": "Funciones ilimitadas, sin anuncios y sincronización en la nube",
@@ -242,10 +241,7 @@
     "startDate": "Fecha inicial",
     "endDate": "Fecha final",
     "unlockPremium": "Desbloquea Premium",
-    "bestValue": "MEJOR VALOR",
     "perMonthShort": "/mes",
     "planYearly": "Anual",
-    "planMonthly": "Mensual",
-    "freeTrial3Days": "3 días gratis",
-    "startFreeTrial": "Iniciar prueba gratis"
+    "planMonthly": "Mensual"
 }

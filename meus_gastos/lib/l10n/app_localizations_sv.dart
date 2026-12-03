@@ -584,9 +584,6 @@ class AppLocalizationsSv extends AppLocalizations {
   String get backupFeature => 'Säkerhetskopia';
 
   @override
-  String get popularBadge => 'POPULÄR';
-
-  @override
   String get settings => 'Inställningar';
 
   @override
@@ -760,9 +757,6 @@ class AppLocalizationsSv extends AppLocalizations {
   String get unlockPremium => 'Lås upp Premium';
 
   @override
-  String get bestValue => 'BÄSTA PRIS';
-
-  @override
   String get perMonthShort => '/mån';
 
   @override
@@ -770,10 +764,4 @@ class AppLocalizationsSv extends AppLocalizations {
 
   @override
   String get planMonthly => 'Månadsvis';
-
-  @override
-  String get freeTrial3Days => '3 dagar gratis';
-
-  @override
-  String get startFreeTrial => 'Starta gratis provperiod';
 }

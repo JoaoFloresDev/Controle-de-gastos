@@ -183,7 +183,6 @@
     "exportFeature": "Eksport",
     "adFreeFeature": "Bez reklam",
     "backupFeature": "Kopia zapasowa",
-    "popularBadge": "POPULARNE",
     "settings": "Ustawienia",
     "unlockPro": "Odblokuj PRO",
     "proDescription": "Nielimitowane funkcje, brak reklam i synchronizacja z chmurą",
@@ -240,10 +239,7 @@
     "startDate": "Data początkowa",
     "endDate": "Data końcowa",
     "unlockPremium": "Odblokuj Premium",
-    "bestValue": "NAJLEPSZY WYBÓR",
     "perMonthShort": "/mies.",
     "planYearly": "Rocznie",
-    "planMonthly": "Miesięcznie",
-    "freeTrial3Days": "3 dni za darmo",
-    "startFreeTrial": "Rozpocznij darmowy okres próbny"
+    "planMonthly": "Miesięcznie"
 }

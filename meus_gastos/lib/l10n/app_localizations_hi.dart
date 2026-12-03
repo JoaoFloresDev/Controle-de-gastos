@@ -588,9 +588,6 @@ class AppLocalizationsHi extends AppLocalizations {
   String get backupFeature => 'बैकअप';
 
   @override
-  String get popularBadge => 'लोकप्रिय';
-
-  @override
   String get settings => 'सेटिंग्स';
 
   @override
@@ -764,9 +761,6 @@ class AppLocalizationsHi extends AppLocalizations {
   String get unlockPremium => 'Premium अनलॉक करें';
 
   @override
-  String get bestValue => 'सर्वोत्तम मूल्य';
-
-  @override
   String get perMonthShort => '/महीना';
 
   @override
@@ -774,10 +768,4 @@ class AppLocalizationsHi extends AppLocalizations {
 
   @override
   String get planMonthly => 'मासिक';
-
-  @override
-  String get freeTrial3Days => '3 दिन मुफ़्त';
-
-  @override
-  String get startFreeTrial => 'मुफ़्त ट्रायल शुरू करें';
 }

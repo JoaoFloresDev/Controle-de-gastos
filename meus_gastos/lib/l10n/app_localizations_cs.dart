@@ -585,9 +585,6 @@ class AppLocalizationsCs extends AppLocalizations {
   String get backupFeature => 'Zálohování';
 
   @override
-  String get popularBadge => 'NEJOBLÍBENĚJŠÍ';
-
-  @override
   String get settings => 'Nastavení';
 
   @override
@@ -760,9 +757,6 @@ class AppLocalizationsCs extends AppLocalizations {
   String get unlockPremium => 'Odemknout Premium';
 
   @override
-  String get bestValue => 'NEJVÝHODNĚJŠÍ';
-
-  @override
   String get perMonthShort => '/měsíc';
 
   @override
@@ -770,10 +764,4 @@ class AppLocalizationsCs extends AppLocalizations {
 
   @override
   String get planMonthly => 'Měsíční';
-
-  @override
-  String get freeTrial3Days => '3 dny zdarma';
-
-  @override
-  String get startFreeTrial => 'Vyzkoušet zdarma';
 }

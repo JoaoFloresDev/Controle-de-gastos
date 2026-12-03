@@ -183,7 +183,6 @@
     "exportFeature": "Vienti",
     "adFreeFeature": "Ei mainoksia",
     "backupFeature": "Varmuuskopiointi",
-    "popularBadge": "SUOSITTU",
     "settings": "Asetukset",
     "unlockPro": "Avaa PRO",
     "proDescription": "Rajoittamattomat ominaisuudet, ei mainoksia ja pilvisynkronointi",
@@ -240,10 +239,7 @@
     "startDate": "Alkupäivämäärä",
     "endDate": "Loppupäivämäärä",
     "unlockPremium": "Avaa Premium",
-    "bestValue": "PARAS VASTINE",
     "perMonthShort": "/kk",
     "planYearly": "Vuosittain",
-    "planMonthly": "Kuukausittain",
-    "freeTrial3Days": "3 päivää ilmaiseksi",
-    "startFreeTrial": "Aloita ilmainen kokeilu"
+    "planMonthly": "Kuukausittain"
 }

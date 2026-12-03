@@ -590,9 +590,6 @@ class AppLocalizationsHr extends AppLocalizations {
   String get backupFeature => 'Sigurnosna kopija';
 
   @override
-  String get popularBadge => 'POPULARNO';
-
-  @override
   String get settings => 'Postavke';
 
   @override
@@ -766,9 +763,6 @@ class AppLocalizationsHr extends AppLocalizations {
   String get unlockPremium => 'Otključaj Premium';
 
   @override
-  String get bestValue => 'NAJBOLJA VRIJEDNOST';
-
-  @override
   String get perMonthShort => '/mj.';
 
   @override
@@ -776,10 +770,4 @@ class AppLocalizationsHr extends AppLocalizations {
 
   @override
   String get planMonthly => 'Mjesečno';
-
-  @override
-  String get freeTrial3Days => '3 dana besplatno';
-
-  @override
-  String get startFreeTrial => 'Započni besplatno probno razdoblje';
 }

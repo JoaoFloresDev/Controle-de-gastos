@@ -183,7 +183,6 @@
     "exportFeature": "יצוא",
     "adFreeFeature": "ללא פרסומות",
     "backupFeature": "גיבוי",
-    "popularBadge": "פופולרי",
     "settings": "הגדרות",
     "unlockPro": "פתיחת PRO",
     "proDescription": "תכונות ללא הגבלה, ללא פרסומות וסנכרון בענן",
@@ -240,10 +239,7 @@
     "startDate": "תאריך התחלה",
     "endDate": "תאריך סיום",
     "unlockPremium": "פתיחת פרימיום",
-    "bestValue": "המשתלם ביותר",
     "perMonthShort": "/חודש",
     "planYearly": "שנתי",
-    "planMonthly": "חודשי",
-    "freeTrial3Days": "3 ימים חינם",
-    "startFreeTrial": "התחל ניסיון חינם"
+    "planMonthly": "חודשי"
 }

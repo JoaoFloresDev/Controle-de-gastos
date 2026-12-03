@@ -183,7 +183,6 @@
     "exportFeature": "Exportera",
     "adFreeFeature": "Reklamfritt",
     "backupFeature": "Säkerhetskopia",
-    "popularBadge": "POPULÄR",
     "settings": "Inställningar",
     "unlockPro": "Lås upp PRO",
     "proDescription": "Obegränsade funktioner, reklamfritt och molnsynkronisering",
@@ -240,10 +239,7 @@
     "startDate": "Startdatum",
     "endDate": "Slutdatum",
     "unlockPremium": "Lås upp Premium",
-    "bestValue": "BÄSTA PRIS",
     "perMonthShort": "/mån",
     "planYearly": "Årsvis",
-    "planMonthly": "Månadsvis",
-    "freeTrial3Days": "3 dagar gratis",
-    "startFreeTrial": "Starta gratis provperiod"
+    "planMonthly": "Månadsvis"
 }

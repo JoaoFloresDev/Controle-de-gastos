@@ -183,7 +183,6 @@
     "exportFeature": "Εξαγωγή",
     "adFreeFeature": "Χωρίς διαφημίσεις",
     "backupFeature": "Αντίγραφο ασφαλείας",
-    "popularBadge": "ΔΗΜΟΦΙΛΕΣ",
     "settings": "Ρυθμίσεις",
     "unlockPro": "Ξεκλείδωμα PRO",
     "proDescription": "Απεριόριστες δυνατότητες, χωρίς διαφημίσεις και συγχρονισμός στο cloud",
@@ -240,10 +239,7 @@
     "startDate": "Ημερομηνία έναρξης",
     "endDate": "Ημερομηνία λήξης",
     "unlockPremium": "Ξεκλείδωμα Premium",
-    "bestValue": "ΚΑΛΥΤΕΡΗ ΤΙΜΗ",
     "perMonthShort": "/μήνα",
     "planYearly": "Ετήσιο",
-    "planMonthly": "Μηνιαίο",
-    "freeTrial3Days": "3 ημέρες δωρεάν",
-    "startFreeTrial": "Έναρξη δωρεάν δοκιμής"
+    "planMonthly": "Μηνιαίο"
 }

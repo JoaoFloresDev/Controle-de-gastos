@@ -186,7 +186,6 @@
     "exportFeature": "Exportar",
     "adFreeFeature": "Livre de Anúncios",
     "backupFeature": "Backup",
-    "popularBadge": "POPULAR",
     "settings": "Configurações",
     "unlockPro": "Desbloqueie o PRO",
     "proDescription": "Recursos ilimitados, sem anúncios e sincronização na nuvem",
@@ -243,10 +242,7 @@
     "startDate": "Data inicial",
     "endDate": "Data final",
     "unlockPremium": "Desbloqueie o Premium",
-    "bestValue": "MELHOR VALOR",
     "perMonthShort": "/mês",
     "planYearly": "Anual",
-    "planMonthly": "Mensal",
-    "freeTrial3Days": "3 dias grátis",
-    "startFreeTrial": "Iniciar teste grátis"
+    "planMonthly": "Mensal"
 }

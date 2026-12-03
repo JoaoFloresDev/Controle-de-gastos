@@ -579,9 +579,6 @@ class AppLocalizationsTh extends AppLocalizations {
   String get backupFeature => 'สำรองข้อมูล';
 
   @override
-  String get popularBadge => 'ยอดนิยม';
-
-  @override
   String get settings => 'การตั้งค่า';
 
   @override
@@ -753,9 +750,6 @@ class AppLocalizationsTh extends AppLocalizations {
   String get unlockPremium => 'ปลดล็อก Premium';
 
   @override
-  String get bestValue => 'คุ้มค่าที่สุด';
-
-  @override
   String get perMonthShort => '/เดือน';
 
   @override
@@ -763,10 +757,4 @@ class AppLocalizationsTh extends AppLocalizations {
 
   @override
   String get planMonthly => 'รายเดือน';
-
-  @override
-  String get freeTrial3Days => 'ทดลองใช้ฟรี 3 วัน';
-
-  @override
-  String get startFreeTrial => 'เริ่มทดลองใช้ฟรี';
 }

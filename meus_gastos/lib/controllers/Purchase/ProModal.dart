@@ -257,19 +257,25 @@ class _ProModalState extends State<ProModal> {
               child: Row(
                 mainAxisAlignment: MainAxisAlignment.spaceBetween,
                 children: [
+                  // Small, discreet glyphs; the 44 pt tap target stays.
                   IconButton(
-                    icon: const Icon(
+                    key: const Key('paywall_close'),
+                    constraints:
+                        const BoxConstraints(minWidth: 44, minHeight: 44),
+                    icon: Icon(
                       CupertinoIcons.xmark,
-                      color: AppColors.label,
-                      size: 26,
+                      color: AppColors.label.withOpacity(0.4),
+                      size: 18,
                     ),
                     onPressed: widget.onClose ?? () => Navigator.of(context).pop(),
                   ),
                   IconButton(
-                    icon: const Icon(
+                    constraints:
+                        const BoxConstraints(minWidth: 44, minHeight: 44),
+                    icon: Icon(
                       Icons.info_outline_rounded,
-                      color: AppColors.label,
-                      size: 26,
+                      color: AppColors.label.withOpacity(0.4),
+                      size: 20,
                     ),
                     onPressed: () => _showMenuOptions(context),
                   ),
@@ -350,7 +356,6 @@ class _ProModalState extends State<ProModal> {
                   _buildPlanCard(
                     productId: yearlyProId,
                     label: l.planYearly,
-                    badge: l.bestValue,
                     price: yearlyProductDetails != null
                         ? formatPrice(yearlyProductDetails!.rawPrice,
                             yearlyProductDetails!.currencySymbol)
@@ -401,7 +406,7 @@ class _ProModalState extends State<ProModal> {
                           ),
                         )
                       : Text(
-                          _isPro ? l.subscribed : l.startFreeTrial,
+                          _isPro ? l.subscribed : l.subscribe,
                           style: const TextStyle(
                             fontSize: 17,
                             fontWeight: FontWeight.w700,
@@ -544,7 +549,6 @@ class _ProModalState extends State<ProModal> {
     required String label,
     String? price,
     String? priceDetail,
-    String? badge,
   }) {
     final bool isSelected = selectedPlanId == productId;
 
@@ -578,54 +582,15 @@ class _ProModalState extends State<ProModal> {
             ),
             const SizedBox(width: 12),
             Expanded(
-              child: Column(
-                crossAxisAlignment: CrossAxisAlignment.start,
-                children: [
-                  Row(
-                    children: [
-                      Text(
-                        label,
-                        style: const TextStyle(
-                          fontSize: 18,
-                          fontWeight: FontWeight.w700,
-                          color: AppColors.label,
-                          letterSpacing: -0.3,
-                        ),
-                      ),
-                      if (badge != null) ...[
-                        const SizedBox(width: 8),
-                        Container(
-                          padding: const EdgeInsets.symmetric(
-                            horizontal: 8,
-                            vertical: 3,
-                          ),
-                          decoration: BoxDecoration(
-                            color: const Color(0xFFF1A33C),
-                            borderRadius: BorderRadius.circular(8),
-                          ),
-                          child: Text(
-                            badge,
-                            style: const TextStyle(
-                              fontSize: 10,
-                              fontWeight: FontWeight.w800,
-                              color: Colors.white,
-                              letterSpacing: 0.3,
-                            ),
-                          ),
-                        ),
-                      ],
-                    ],
-                  ),
-                  const SizedBox(height: 3),
-                  Text(
-                    AppLocalizations.of(context)!.freeTrial3Days,
-                    style: TextStyle(
-                      fontSize: 13,
-                      fontWeight: FontWeight.w500,
-                      color: AppColors.label.withOpacity(0.6),
-                    ),
-                  ),
-                ],
+              // No free-trial line and no "best value" tag (lab paywall standard).
+              child: Text(
+                label,
+                style: const TextStyle(
+                  fontSize: 18,
+                  fontWeight: FontWeight.w700,
+                  color: AppColors.label,
+                  letterSpacing: -0.3,
+                ),
               ),
             ),
             if (price == null)

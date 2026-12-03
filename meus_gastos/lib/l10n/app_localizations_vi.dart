@@ -587,9 +587,6 @@ class AppLocalizationsVi extends AppLocalizations {
   String get backupFeature => 'Sao lưu';
 
   @override
-  String get popularBadge => 'PHỔ BIẾN';
-
-  @override
   String get settings => 'Cài đặt';
 
   @override
@@ -763,9 +760,6 @@ class AppLocalizationsVi extends AppLocalizations {
   String get unlockPremium => 'Mở khóa Premium';
 
   @override
-  String get bestValue => 'GÓI TỐT NHẤT';
-
-  @override
   String get perMonthShort => '/tháng';
 
   @override
@@ -773,10 +767,4 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String get planMonthly => 'Hàng tháng';
-
-  @override
-  String get freeTrial3Days => 'Miễn phí 3 ngày';
-
-  @override
-  String get startFreeTrial => 'Bắt đầu dùng thử miễn phí';
 }

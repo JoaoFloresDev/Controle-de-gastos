@@ -183,7 +183,6 @@
     "exportFeature": "Export",
     "adFreeFeature": "Bez reklám",
     "backupFeature": "Zálohovanie",
-    "popularBadge": "POPULÁRNE",
     "settings": "Nastavenia",
     "unlockPro": "Odomknúť PRO",
     "proDescription": "Neobmedzené funkcie, bez reklám a cloudová synchronizácia",
@@ -240,10 +239,7 @@
     "startDate": "Dátum začiatku",
     "endDate": "Dátum konca",
     "unlockPremium": "Odomknúť Premium",
-    "bestValue": "NAJVÝHODNEJŠIE",
     "perMonthShort": "/mesiac",
     "planYearly": "Ročne",
-    "planMonthly": "Mesačne",
-    "freeTrial3Days": "3 dni zadarmo",
-    "startFreeTrial": "Začať bezplatnú skúšobnú verziu"
+    "planMonthly": "Mesačne"
 }

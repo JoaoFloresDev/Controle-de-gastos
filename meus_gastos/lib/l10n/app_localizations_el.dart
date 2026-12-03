@@ -591,9 +591,6 @@ class AppLocalizationsEl extends AppLocalizations {
   String get backupFeature => 'Αντίγραφο ασφαλείας';
 
   @override
-  String get popularBadge => 'ΔΗΜΟΦΙΛΕΣ';
-
-  @override
   String get settings => 'Ρυθμίσεις';
 
   @override
@@ -769,9 +766,6 @@ class AppLocalizationsEl extends AppLocalizations {
   String get unlockPremium => 'Ξεκλείδωμα Premium';
 
   @override
-  String get bestValue => 'ΚΑΛΥΤΕΡΗ ΤΙΜΗ';
-
-  @override
   String get perMonthShort => '/μήνα';
 
   @override
@@ -779,10 +773,4 @@ class AppLocalizationsEl extends AppLocalizations {
 
   @override
   String get planMonthly => 'Μηνιαίο';
-
-  @override
-  String get freeTrial3Days => '3 ημέρες δωρεάν';
-
-  @override
-  String get startFreeTrial => 'Έναρξη δωρεάν δοκιμής';
 }

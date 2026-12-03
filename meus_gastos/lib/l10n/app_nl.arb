@@ -183,7 +183,6 @@
     "exportFeature": "Exporteren",
     "adFreeFeature": "Reclamevrij",
     "backupFeature": "Back-up",
-    "popularBadge": "POPULAIR",
     "settings": "Instellingen",
     "unlockPro": "Ontgrendel PRO",
     "proDescription": "Onbeperkte functies, geen reclame en cloudsynchronisatie",
@@ -240,10 +239,7 @@
     "startDate": "Begindatum",
     "endDate": "Einddatum",
     "unlockPremium": "Ontgrendel Premium",
-    "bestValue": "BESTE DEAL",
     "perMonthShort": "/mnd",
     "planYearly": "Jaarlijks",
-    "planMonthly": "Maandelijks",
-    "freeTrial3Days": "3 dagen gratis",
-    "startFreeTrial": "Start gratis proefperiode"
+    "planMonthly": "Maandelijks"
 }

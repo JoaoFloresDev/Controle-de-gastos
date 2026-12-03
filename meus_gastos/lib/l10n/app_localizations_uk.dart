@@ -589,9 +589,6 @@ class AppLocalizationsUk extends AppLocalizations {
   String get backupFeature => 'Резервне копіювання';
 
   @override
-  String get popularBadge => 'ПОПУЛЯРНИЙ';
-
-  @override
   String get settings => 'Налаштування';
 
   @override
@@ -764,9 +761,6 @@ class AppLocalizationsUk extends AppLocalizations {
   String get unlockPremium => 'Розблокувати Premium';
 
   @override
-  String get bestValue => 'НАЙВИГІДНІШЕ';
-
-  @override
   String get perMonthShort => '/міс.';
 
   @override
@@ -774,10 +768,4 @@ class AppLocalizationsUk extends AppLocalizations {
 
   @override
   String get planMonthly => 'Місячний';
-
-  @override
-  String get freeTrial3Days => '3 дні безкоштовно';
-
-  @override
-  String get startFreeTrial => 'Спробувати безкоштовно';
 }

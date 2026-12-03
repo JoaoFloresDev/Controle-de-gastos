@@ -183,7 +183,6 @@
     "exportFeature": "Export",
     "adFreeFeature": "Fără reclame",
     "backupFeature": "Copie de rezervă",
-    "popularBadge": "POPULAR",
     "settings": "Setări",
     "unlockPro": "Deblochează PRO",
     "proDescription": "Funcții nelimitate, fără reclame și sincronizare cloud",
@@ -240,10 +239,7 @@
     "startDate": "Data de început",
     "endDate": "Data de sfârșit",
     "unlockPremium": "Deblochează Premium",
-    "bestValue": "CEA MAI BUNĂ OFERTĂ",
     "perMonthShort": "/lună",
     "planYearly": "Anual",
-    "planMonthly": "Lunar",
-    "freeTrial3Days": "3 zile gratuite",
-    "startFreeTrial": "Încearcă gratuit 3 zile"
+    "planMonthly": "Lunar"
 }

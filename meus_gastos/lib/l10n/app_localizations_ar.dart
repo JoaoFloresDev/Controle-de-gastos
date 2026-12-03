@@ -571,9 +571,6 @@ class AppLocalizationsAr extends AppLocalizations {
   String get backupFeature => 'نسخ احتياطي';
 
   @override
-  String get popularBadge => 'الأكثر شيوعًا';
-
-  @override
   String get settings => 'الإعدادات';
 
   @override
@@ -745,9 +742,6 @@ class AppLocalizationsAr extends AppLocalizations {
   String get unlockPremium => 'Unlock Premium';
 
   @override
-  String get bestValue => 'BEST VALUE';
-
-  @override
   String get perMonthShort => '/month';
 
   @override
@@ -755,10 +749,4 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get planMonthly => 'Monthly';
-
-  @override
-  String get freeTrial3Days => '3 days free';
-
-  @override
-  String get startFreeTrial => 'Start free trial';
 }

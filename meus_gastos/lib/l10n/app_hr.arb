@@ -183,7 +183,6 @@
     "exportFeature": "Izvoz",
     "adFreeFeature": "Bez oglasa",
     "backupFeature": "Sigurnosna kopija",
-    "popularBadge": "POPULARNO",
     "settings": "Postavke",
     "unlockPro": "Otključaj PRO",
     "proDescription": "Neograničene mogućnosti, bez oglasa i sinkronizacija u oblaku",
@@ -240,10 +239,7 @@
     "startDate": "Početni datum",
     "endDate": "Završni datum",
     "unlockPremium": "Otključaj Premium",
-    "bestValue": "NAJBOLJA VRIJEDNOST",
     "perMonthShort": "/mj.",
     "planYearly": "Godišnje",
-    "planMonthly": "Mjesečno",
-    "freeTrial3Days": "3 dana besplatno",
-    "startFreeTrial": "Započni besplatno probno razdoblje"
+    "planMonthly": "Mjesečno"
 }

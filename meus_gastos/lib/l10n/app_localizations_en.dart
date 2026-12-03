@@ -586,9 +586,6 @@ class AppLocalizationsEn extends AppLocalizations {
   String get backupFeature => 'Backup';
 
   @override
-  String get popularBadge => 'POPULAR';
-
-  @override
   String get settings => 'Settings';
 
   @override
@@ -761,9 +758,6 @@ class AppLocalizationsEn extends AppLocalizations {
   String get unlockPremium => 'Unlock Premium';
 
   @override
-  String get bestValue => 'BEST VALUE';
-
-  @override
   String get perMonthShort => '/month';
 
   @override
@@ -771,10 +765,4 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get planMonthly => 'Monthly';
-
-  @override
-  String get freeTrial3Days => '3 days free';
-
-  @override
-  String get startFreeTrial => 'Start free trial';
 }

@@ -183,7 +183,6 @@
     "exportFeature": "Export",
     "adFreeFeature": "Ad-Free",
     "backupFeature": "Backup",
-    "popularBadge": "POPULAR",
     "settings": "Settings",
     "unlockPro": "Unlock PRO",
     "proDescription": "Unlimited features, no ads and cloud sync",
@@ -240,10 +239,7 @@
     "startDate": "Start date",
     "endDate": "End date",
     "unlockPremium": "Unlock Premium",
-    "bestValue": "BEST VALUE",
     "perMonthShort": "/month",
     "planYearly": "Yearly",
-    "planMonthly": "Monthly",
-    "freeTrial3Days": "3 days free",
-    "startFreeTrial": "Start free trial"
+    "planMonthly": "Monthly"
 }

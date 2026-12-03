@@ -183,7 +183,6 @@
     "exportFeature": "Xuất dữ liệu",
     "adFreeFeature": "Không quảng cáo",
     "backupFeature": "Sao lưu",
-    "popularBadge": "PHỔ BIẾN",
     "settings": "Cài đặt",
     "unlockPro": "Mở khóa PRO",
     "proDescription": "Tính năng không giới hạn, không quảng cáo và đồng bộ đám mây",
@@ -240,10 +239,7 @@
     "startDate": "Ngày bắt đầu",
     "endDate": "Ngày kết thúc",
     "unlockPremium": "Mở khóa Premium",
-    "bestValue": "GÓI TỐT NHẤT",
     "perMonthShort": "/tháng",
     "planYearly": "Hàng năm",
-    "planMonthly": "Hàng tháng",
-    "freeTrial3Days": "Miễn phí 3 ngày",
-    "startFreeTrial": "Bắt đầu dùng thử miễn phí"
+    "planMonthly": "Hàng tháng"
 }

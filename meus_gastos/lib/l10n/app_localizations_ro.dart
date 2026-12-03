@@ -587,9 +587,6 @@ class AppLocalizationsRo extends AppLocalizations {
   String get backupFeature => 'Copie de rezervă';
 
   @override
-  String get popularBadge => 'POPULAR';
-
-  @override
   String get settings => 'Setări';
 
   @override
@@ -764,9 +761,6 @@ class AppLocalizationsRo extends AppLocalizations {
   String get unlockPremium => 'Deblochează Premium';
 
   @override
-  String get bestValue => 'CEA MAI BUNĂ OFERTĂ';
-
-  @override
   String get perMonthShort => '/lună';
 
   @override
@@ -774,10 +768,4 @@ class AppLocalizationsRo extends AppLocalizations {
 
   @override
   String get planMonthly => 'Lunar';
-
-  @override
-  String get freeTrial3Days => '3 zile gratuite';
-
-  @override
-  String get startFreeTrial => 'Încearcă gratuit 3 zile';
 }

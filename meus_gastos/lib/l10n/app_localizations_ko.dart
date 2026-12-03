@@ -562,9 +562,6 @@ class AppLocalizationsKo extends AppLocalizations {
   String get backupFeature => '백업';
 
   @override
-  String get popularBadge => '인기';
-
-  @override
   String get settings => '설정';
 
   @override
@@ -733,9 +730,6 @@ class AppLocalizationsKo extends AppLocalizations {
   String get unlockPremium => 'Unlock Premium';
 
   @override
-  String get bestValue => 'BEST VALUE';
-
-  @override
   String get perMonthShort => '/month';
 
   @override
@@ -743,10 +737,4 @@ class AppLocalizationsKo extends AppLocalizations {
 
   @override
   String get planMonthly => 'Monthly';
-
-  @override
-  String get freeTrial3Days => '3 days free';
-
-  @override
-  String get startFreeTrial => 'Start free trial';
 }

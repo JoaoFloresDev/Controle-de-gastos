@@ -576,9 +576,6 @@ class AppLocalizationsHe extends AppLocalizations {
   String get backupFeature => 'גיבוי';
 
   @override
-  String get popularBadge => 'פופולרי';
-
-  @override
   String get settings => 'הגדרות';
 
   @override
@@ -750,9 +747,6 @@ class AppLocalizationsHe extends AppLocalizations {
   String get unlockPremium => 'פתיחת פרימיום';
 
   @override
-  String get bestValue => 'המשתלם ביותר';
-
-  @override
   String get perMonthShort => '/חודש';
 
   @override
@@ -760,10 +754,4 @@ class AppLocalizationsHe extends AppLocalizations {
 
   @override
   String get planMonthly => 'חודשי';
-
-  @override
-  String get freeTrial3Days => '3 ימים חינם';
-
-  @override
-  String get startFreeTrial => 'התחל ניסיון חינם';
 }

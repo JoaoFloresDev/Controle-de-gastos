@@ -183,7 +183,6 @@
     "exportFeature": "Экспорт",
     "adFreeFeature": "Без рекламы",
     "backupFeature": "Резервное копирование",
-    "popularBadge": "ПОПУЛЯРНОЕ",
     "settings": "Настройки",
     "unlockPro": "Разблокировать PRO",
     "proDescription": "Безлимитные функции, без рекламы и с облачной синхронизацией",
@@ -240,10 +239,7 @@
     "startDate": "Дата начала",
     "endDate": "Дата окончания",
     "unlockPremium": "Разблокировать Premium",
-    "bestValue": "ВЫГОДНО",
     "perMonthShort": "/мес.",
     "planYearly": "Годовой",
-    "planMonthly": "Ежемесячный",
-    "freeTrial3Days": "3 дня бесплатно",
-    "startFreeTrial": "Попробовать бесплатно"
+    "planMonthly": "Ежемесячный"
 }

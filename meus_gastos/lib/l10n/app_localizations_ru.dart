@@ -587,9 +587,6 @@ class AppLocalizationsRu extends AppLocalizations {
   String get backupFeature => 'Резервное копирование';
 
   @override
-  String get popularBadge => 'ПОПУЛЯРНОЕ';
-
-  @override
   String get settings => 'Настройки';
 
   @override
@@ -763,9 +760,6 @@ class AppLocalizationsRu extends AppLocalizations {
   String get unlockPremium => 'Разблокировать Premium';
 
   @override
-  String get bestValue => 'ВЫГОДНО';
-
-  @override
   String get perMonthShort => '/мес.';
 
   @override
@@ -773,10 +767,4 @@ class AppLocalizationsRu extends AppLocalizations {
 
   @override
   String get planMonthly => 'Ежемесячный';
-
-  @override
-  String get freeTrial3Days => '3 дня бесплатно';
-
-  @override
-  String get startFreeTrial => 'Попробовать бесплатно';
 }
