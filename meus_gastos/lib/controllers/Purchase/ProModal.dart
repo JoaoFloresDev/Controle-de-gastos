@@ -3,6 +3,7 @@ import 'package:url_launcher/url_launcher.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 import 'package:flutter/cupertino.dart';
 import 'package:flutter/material.dart';
+import 'package:flutter/services.dart';
 import 'package:meus_gastos/designSystem/ImplDS.dart';
 import 'package:in_app_purchase/in_app_purchase.dart';
 import 'package:intl/intl.dart';
@@ -70,6 +71,7 @@ class _ProModalState extends State<ProModal> {
 
   Future<void> updateProStatus() async {
     final prefs = await SharedPreferences.getInstance();
+    if (!mounted) return;
     setState(() {
       isYearlyPro = prefs.getBool('yearly.pro') ?? false;
       isMonthlyPro = prefs.getBool('monthly.pro') ?? false;
@@ -106,6 +108,7 @@ class _ProModalState extends State<ProModal> {
     if (isPurchaseUpdated) {
       widget.onSubscriptionPurchased();
     }
+    if (!mounted) return;
     setState(() {
       loadingPurchases.clear();
     });
@@ -114,7 +117,7 @@ class _ProModalState extends State<ProModal> {
   Future<void> saveIsPremiummonthly() async {
     final prefs = await SharedPreferences.getInstance();
     await prefs.setBool('monthly.pro', true);
-
+    if (!mounted) return;
     setState(() {
       isMonthlyPro = true;
     });
@@ -123,23 +126,28 @@ class _ProModalState extends State<ProModal> {
   Future<void> saveIsPremiumyearly() async {
     final prefs = await SharedPreferences.getInstance();
     await prefs.setBool('yearly.pro', true);
+    if (!mounted) return;
     setState(() {
       isYearlyPro = true;
     });
   }
 
   void _deliverProduct(PurchaseDetails purchase) {
+    if (!mounted) return;
     setState(() {
       purchasedProductIds.add(purchase.productID);
     });
   }
 
+  // The paywall can be closed while the store is still answering (crash in
+  // 45.3.1: setState after dispose), so every await re-checks `mounted`.
   Future<void> _fetchProductDetails() async {
     setState(() {
       isLoadingPrice = true;
     });
 
     final bool available = await InAppPurchase.instance.isAvailable();
+    if (!mounted) return;
     if (!available) {
       setState(() {
         isLoadingPrice = false;
@@ -149,6 +157,7 @@ class _ProModalState extends State<ProModal> {
 
     final ProductDetailsResponse response = await InAppPurchase.instance
         .queryProductDetails({yearlyProId, monthlyProId});
+    if (!mounted) return;
     if (response.error != null || response.productDetails.isEmpty) {
       setState(() {
         isLoadingPrice = false;
@@ -158,9 +167,11 @@ class _ProModalState extends State<ProModal> {
 
     setState(() {
       yearlyProductDetails = response.productDetails
-          .firstWhere((product) => product.id == yearlyProId);
+          .where((product) => product.id == yearlyProId)
+          .firstOrNull;
       monthlyProductDetails = response.productDetails
-          .firstWhere((product) => product.id == monthlyProId);
+          .where((product) => product.id == monthlyProId)
+          .firstOrNull;
       isLoadingPrice = false;
     });
   }
@@ -181,9 +192,7 @@ class _ProModalState extends State<ProModal> {
 
     final bool available = await InAppPurchase.instance.isAvailable();
     if (!available) {
-      setState(() {
-        loadingPurchases.remove(productId);
-      });
+      _stopLoading(productId);
       return;
     }
 
@@ -192,16 +201,40 @@ class _ProModalState extends State<ProModal> {
     if (response.error == null && response.productDetails.isNotEmpty) {
       final productDetails = response.productDetails.first;
       final purchaseParam = PurchaseParam(productDetails: productDetails);
-      InAppPurchase.instance.buyNonConsumable(purchaseParam: purchaseParam);
+      // With StoreKit 2 a cancelled or failed purchase is thrown here instead of
+      // reaching purchaseStream. Unawaited, it became an uncaught error that
+      // Crashlytics recorded as fatal (45.3.1: PlatformException StoreKitError).
+      try {
+        await InAppPurchase.instance
+            .buyNonConsumable(purchaseParam: purchaseParam);
+      } on PlatformException catch (e) {
+        if (e.code != 'storekit2_purchase_cancelled' &&
+            e.code != 'storekit2_purchase_pending') {
+          AnalyticsService().purchaseFailed(productId);
+        }
+        _stopLoading(productId);
+      } catch (_) {
+        AnalyticsService().purchaseFailed(productId);
+        _stopLoading(productId);
+      }
     } else {
-      setState(() {
-        loadingPurchases.remove(productId);
-      });
+      _stopLoading(productId);
     }
   }
 
+  void _stopLoading(String productId) {
+    if (!mounted) return;
+    setState(() {
+      loadingPurchases.remove(productId);
+    });
+  }
+
   Future<void> _restorePurchases() async {
-    await InAppPurchase.instance.restorePurchases();
+    try {
+      await InAppPurchase.instance.restorePurchases();
+    } catch (_) {
+      // A failed silent restore on open must not surface as a crash.
+    }
   }
 
   bool get _isPro => isYearlyPro || isMonthlyPro;
