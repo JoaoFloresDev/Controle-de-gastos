@@ -805,4 +805,10 @@ class AppLocalizationsUk extends AppLocalizations {
   @override
   String get ratingGateFeedbackThanks =>
       'Дякуємо! Ми читаємо кожне повідомлення.';
+
+  @override
+  String get plansLoadError => 'Не вдалося завантажити тарифи.';
+
+  @override
+  String get tryAgain => 'Спробувати ще раз';
 }

@@ -2,6 +2,7 @@ import 'package:flutter/cupertino.dart';
 import 'package:meus_gastos/services/AnalyticsService.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_masked_text2/flutter_masked_text2.dart';
+import 'package:meus_gastos/designSystem/Components/SafeMoneyMaskedTextController.dart';
 import 'package:meus_gastos/designSystem/Components/CustomHeader.dart';
 import 'CardDetailsScreen/DetailScreen.dart';
 import 'package:meus_gastos/controllers/AddTransaction/UIComponents/Header/ValorTextField.dart';
@@ -58,7 +59,7 @@ class _RecurrentExpenseScreenState extends State<RecurrentExpenseScreen> {
       final locale = Localizations.localeOf(context);
       final currencySymbol = TranslateService.getCurrencySymbol(context);
 
-      valueController = MoneyMaskedTextController(
+      valueController = SafeMoneyMaskedTextController(
         leftSymbol: currencySymbol,
         decimalSeparator: locale.languageCode == 'pt' ? ',' : '.',
         initialValue: 0.0,

@@ -33,6 +33,9 @@ dependencies:
   share_plus: ^10.0.3
   tutorial_coach_mark: ^1.2.11
   in_app_purchase: ^3.2.0
+  # Direct dep only to call enableStoreKit1() at boot (picks SK2 only where the
+  # native side supports it: iOS 15+ / macOS 12+). Same version as the lock.
+  in_app_purchase_storekit: ^0.4.3
   onepref: ^0.0.17
   file_picker: ^8.1.4
   table_calendar: ^3.0.7

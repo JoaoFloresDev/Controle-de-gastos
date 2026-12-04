@@ -773,4 +773,10 @@ class AppLocalizationsKo extends AppLocalizations {
 
   @override
   String get ratingGateFeedbackThanks => '감사합니다! 모든 의견을 읽고 있어요.';
+
+  @override
+  String get plansLoadError => '요금제를 불러올 수 없습니다.';
+
+  @override
+  String get tryAgain => '다시 시도';
 }

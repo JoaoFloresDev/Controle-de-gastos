@@ -1,5 +1,6 @@
 import 'package:flutter/cupertino.dart';
 import 'package:flutter_masked_text2/flutter_masked_text2.dart';
+import 'package:meus_gastos/designSystem/Components/SafeMoneyMaskedTextController.dart';
 import 'package:meus_gastos/controllers/CardDetails/ViewComponents/HorizontalCircleListRefatore.dart';
 import 'package:meus_gastos/controllers/CategoryCreater/CetegoryViewModel.dart';
 import 'CampoComMascara.dart';
@@ -58,7 +59,7 @@ class HeaderCardState extends State<HeaderCard> {
     final locale = Localizations.localeOf(context);
     final currencySymbol = TranslateService.getCurrencySymbol(context);
 
-    valorController = MoneyMaskedTextController(
+    valorController = SafeMoneyMaskedTextController(
       leftSymbol: currencySymbol,
       decimalSeparator: locale.languageCode == 'pt' ? ',' : '.',
       initialValue: 0.0,

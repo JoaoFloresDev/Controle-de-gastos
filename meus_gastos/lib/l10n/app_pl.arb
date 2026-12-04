@@ -253,5 +253,7 @@
     "ratingGateFeedbackTitle": "Co możemy poprawić?",
     "ratingGateFeedbackPlaceholder": "Napisz, co poszło nie tak...",
     "ratingGateFeedbackSend": "Wyślij",
-    "ratingGateFeedbackThanks": "Dziękujemy! Czytamy każdą wiadomość."
+    "ratingGateFeedbackThanks": "Dziękujemy! Czytamy każdą wiadomość.",
+    "plansLoadError": "Nie udało się wczytać planów.",
+    "tryAgain": "Spróbuj ponownie"
 }

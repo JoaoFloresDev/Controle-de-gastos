@@ -1,5 +1,6 @@
 import "package:firebase_auth/firebase_auth.dart";
 import 'package:google_sign_in/google_sign_in.dart';
+import 'package:meus_gastos/controllers/Login/GoogleSignInFactory.dart';
 
 class Authentication {
   static final Authentication _instance = Authentication._internal();
@@ -9,7 +10,7 @@ class Authentication {
   factory Authentication() => _instance;
 
   final FirebaseAuth _firebaseAuth = FirebaseAuth.instance;
-  final GoogleSignIn _googleSignIn = GoogleSignIn();
+  final GoogleSignIn _googleSignIn = GoogleSignInFactory.create();
 
   String? _userId;
   String? get userId => _userId;

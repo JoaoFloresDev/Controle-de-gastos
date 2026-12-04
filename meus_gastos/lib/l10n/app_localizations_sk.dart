@@ -801,4 +801,10 @@ class AppLocalizationsSk extends AppLocalizations {
 
   @override
   String get ratingGateFeedbackThanks => 'Ďakujeme! Čítame každú správu.';
+
+  @override
+  String get plansLoadError => 'Plány sa nepodarilo načítať.';
+
+  @override
+  String get tryAgain => 'Skúsiť znova';
 }

@@ -772,4 +772,10 @@ class AppLocalizationsJa extends AppLocalizations {
 
   @override
   String get ratingGateFeedbackThanks => 'ありがとうございます！すべて拝見しています。';
+
+  @override
+  String get plansLoadError => 'プランを読み込めませんでした。';
+
+  @override
+  String get tryAgain => '再試行';
 }

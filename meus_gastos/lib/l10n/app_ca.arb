@@ -253,5 +253,7 @@
     "ratingGateFeedbackTitle": "Què podem millorar?",
     "ratingGateFeedbackPlaceholder": "Explica'ns què ha fallat...",
     "ratingGateFeedbackSend": "Envia",
-    "ratingGateFeedbackThanks": "Gràcies! Llegim tots els missatges."
+    "ratingGateFeedbackThanks": "Gràcies! Llegim tots els missatges.",
+    "plansLoadError": "No s'han pogut carregar els plans.",
+    "tryAgain": "Torna-ho a provar"
 }

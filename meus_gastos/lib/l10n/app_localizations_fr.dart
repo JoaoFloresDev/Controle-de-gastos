@@ -811,4 +811,10 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String get ratingGateFeedbackThanks => 'Merci ! Nous lisons chaque message.';
+
+  @override
+  String get plansLoadError => 'Impossible de charger les offres.';
+
+  @override
+  String get tryAgain => 'Réessayer';
 }

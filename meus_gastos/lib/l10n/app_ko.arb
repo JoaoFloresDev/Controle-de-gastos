@@ -246,5 +246,7 @@
     "ratingGateFeedbackTitle": "무엇을 개선하면 좋을까요?",
     "ratingGateFeedbackPlaceholder": "무엇이 불편했는지 알려주세요...",
     "ratingGateFeedbackSend": "보내기",
-    "ratingGateFeedbackThanks": "감사합니다! 모든 의견을 읽고 있어요."
+    "ratingGateFeedbackThanks": "감사합니다! 모든 의견을 읽고 있어요.",
+    "plansLoadError": "요금제를 불러올 수 없습니다.",
+    "tryAgain": "다시 시도"
 }

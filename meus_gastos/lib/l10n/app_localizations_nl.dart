@@ -806,4 +806,10 @@ class AppLocalizationsNl extends AppLocalizations {
 
   @override
   String get ratingGateFeedbackThanks => 'Bedankt! We lezen elk bericht.';
+
+  @override
+  String get plansLoadError => 'Kan de abonnementen niet laden.';
+
+  @override
+  String get tryAgain => 'Opnieuw proberen';
 }

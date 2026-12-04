@@ -253,5 +253,7 @@
     "ratingGateFeedbackTitle": "Co můžeme zlepšit?",
     "ratingGateFeedbackPlaceholder": "Napište nám, co nefungovalo...",
     "ratingGateFeedbackSend": "Odeslat",
-    "ratingGateFeedbackThanks": "Děkujeme! Čteme každou zprávu."
+    "ratingGateFeedbackThanks": "Děkujeme! Čteme každou zprávu.",
+    "plansLoadError": "Tarify se nepodařilo načíst.",
+    "tryAgain": "Zkusit znovu"
 }

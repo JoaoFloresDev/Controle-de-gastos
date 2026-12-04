@@ -253,5 +253,7 @@
     "ratingGateFeedbackTitle": "Ce putem îmbunătăți?",
     "ratingGateFeedbackPlaceholder": "Spune-ne ce n-a mers...",
     "ratingGateFeedbackSend": "Trimite",
-    "ratingGateFeedbackThanks": "Mulțumim! Citim fiecare mesaj."
+    "ratingGateFeedbackThanks": "Mulțumim! Citim fiecare mesaj.",
+    "plansLoadError": "Planurile nu au putut fi încărcate.",
+    "tryAgain": "Încearcă din nou"
 }

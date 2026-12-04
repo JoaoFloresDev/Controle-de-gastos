@@ -804,4 +804,10 @@ class AppLocalizationsRo extends AppLocalizations {
 
   @override
   String get ratingGateFeedbackThanks => 'Mulțumim! Citim fiecare mesaj.';
+
+  @override
+  String get plansLoadError => 'Planurile nu au putut fi încărcate.';
+
+  @override
+  String get tryAgain => 'Încearcă din nou';
 }

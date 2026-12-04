@@ -790,4 +790,10 @@ class AppLocalizationsHe extends AppLocalizations {
 
   @override
   String get ratingGateFeedbackThanks => 'תודה! אנחנו קוראים כל הודעה.';
+
+  @override
+  String get plansLoadError => 'לא ניתן לטעון את התוכניות.';
+
+  @override
+  String get tryAgain => 'נסו שוב';
 }

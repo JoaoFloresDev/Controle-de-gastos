@@ -253,5 +253,7 @@
     "ratingGateFeedbackTitle": "Chúng tôi có thể cải thiện điều gì?",
     "ratingGateFeedbackPlaceholder": "Cho chúng tôi biết điều gì chưa ổn...",
     "ratingGateFeedbackSend": "Gửi",
-    "ratingGateFeedbackThanks": "Cảm ơn bạn! Chúng tôi đọc mọi tin nhắn."
+    "ratingGateFeedbackThanks": "Cảm ơn bạn! Chúng tôi đọc mọi tin nhắn.",
+    "plansLoadError": "Không thể tải các gói.",
+    "tryAgain": "Thử lại"
 }

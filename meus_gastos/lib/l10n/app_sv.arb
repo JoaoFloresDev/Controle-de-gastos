@@ -253,5 +253,7 @@
     "ratingGateFeedbackTitle": "Vad kan vi göra bättre?",
     "ratingGateFeedbackPlaceholder": "Berätta vad som gick fel...",
     "ratingGateFeedbackSend": "Skicka",
-    "ratingGateFeedbackThanks": "Tack! Vi läser alla meddelanden."
+    "ratingGateFeedbackThanks": "Tack! Vi läser alla meddelanden.",
+    "plansLoadError": "Det gick inte att läsa in abonnemangen.",
+    "tryAgain": "Försök igen"
 }

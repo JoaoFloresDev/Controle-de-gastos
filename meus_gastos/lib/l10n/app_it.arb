@@ -246,5 +246,7 @@
     "ratingGateFeedbackTitle": "Cosa possiamo migliorare?",
     "ratingGateFeedbackPlaceholder": "Raccontaci cosa non ha funzionato...",
     "ratingGateFeedbackSend": "Invia",
-    "ratingGateFeedbackThanks": "Grazie! Leggiamo ogni messaggio."
+    "ratingGateFeedbackThanks": "Grazie! Leggiamo ogni messaggio.",
+    "plansLoadError": "Impossibile caricare i piani.",
+    "tryAgain": "Riprova"
 }

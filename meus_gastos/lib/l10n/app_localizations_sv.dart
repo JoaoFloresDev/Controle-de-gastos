@@ -800,4 +800,10 @@ class AppLocalizationsSv extends AppLocalizations {
 
   @override
   String get ratingGateFeedbackThanks => 'Tack! Vi läser alla meddelanden.';
+
+  @override
+  String get plansLoadError => 'Det gick inte att läsa in abonnemangen.';
+
+  @override
+  String get tryAgain => 'Försök igen';
 }

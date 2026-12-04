@@ -246,5 +246,7 @@
     "ratingGateFeedbackTitle": "我们可以改进什么？",
     "ratingGateFeedbackPlaceholder": "告诉我们哪里不对劲…",
     "ratingGateFeedbackSend": "发送",
-    "ratingGateFeedbackThanks": "谢谢！每条留言我们都会看。"
+    "ratingGateFeedbackThanks": "谢谢！每条留言我们都会看。",
+    "plansLoadError": "无法加载订阅方案。",
+    "tryAgain": "重试"
 }

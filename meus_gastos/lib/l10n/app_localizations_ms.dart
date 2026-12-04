@@ -812,4 +812,10 @@ class AppLocalizationsMs extends AppLocalizations {
   @override
   String get ratingGateFeedbackThanks =>
       'Terima kasih! Kami membaca setiap mesej.';
+
+  @override
+  String get plansLoadError => 'Pelan tidak dapat dimuatkan.';
+
+  @override
+  String get tryAgain => 'Cuba lagi';
 }

@@ -246,5 +246,7 @@
     "ratingGateFeedbackTitle": "どこを改善できますか？",
     "ratingGateFeedbackPlaceholder": "うまくいかなかった点をお書きください...",
     "ratingGateFeedbackSend": "送信",
-    "ratingGateFeedbackThanks": "ありがとうございます！すべて拝見しています。"
+    "ratingGateFeedbackThanks": "ありがとうございます！すべて拝見しています。",
+    "plansLoadError": "プランを読み込めませんでした。",
+    "tryAgain": "再試行"
 }

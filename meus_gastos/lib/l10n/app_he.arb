@@ -253,5 +253,7 @@
     "ratingGateFeedbackTitle": "מה נוכל לשפר?",
     "ratingGateFeedbackPlaceholder": "ספרו לנו מה לא עבד...",
     "ratingGateFeedbackSend": "שליחה",
-    "ratingGateFeedbackThanks": "תודה! אנחנו קוראים כל הודעה."
+    "ratingGateFeedbackThanks": "תודה! אנחנו קוראים כל הודעה.",
+    "plansLoadError": "לא ניתן לטעון את התוכניות.",
+    "tryAgain": "נסו שוב"
 }

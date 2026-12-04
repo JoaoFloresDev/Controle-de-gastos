@@ -1,10 +1,11 @@
 // DELETAR
 import "package:firebase_auth/firebase_auth.dart";
 import 'package:google_sign_in/google_sign_in.dart';
+import 'package:meus_gastos/controllers/Login/GoogleSignInFactory.dart';
 
 class Authentication {
   final FirebaseAuth _firebaseAuth = FirebaseAuth.instance;
-  final GoogleSignIn _googleSignIn = GoogleSignIn();
+  final GoogleSignIn _googleSignIn = GoogleSignInFactory.create();
 
   String? _userId;
   String? get userId => _userId;

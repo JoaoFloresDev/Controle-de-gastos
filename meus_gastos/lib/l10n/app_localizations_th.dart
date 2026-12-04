@@ -793,4 +793,10 @@ class AppLocalizationsTh extends AppLocalizations {
 
   @override
   String get ratingGateFeedbackThanks => 'ขอบคุณ! เราอ่านทุกข้อความ';
+
+  @override
+  String get plansLoadError => 'ไม่สามารถโหลดแพ็กเกจได้';
+
+  @override
+  String get tryAgain => 'ลองอีกครั้ง';
 }

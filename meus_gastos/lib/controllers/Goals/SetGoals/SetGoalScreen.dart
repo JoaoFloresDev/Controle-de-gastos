@@ -1,4 +1,5 @@
 import 'package:flutter_masked_text2/flutter_masked_text2.dart';
+import 'package:meus_gastos/designSystem/Components/SafeMoneyMaskedTextController.dart';
 import 'package:meus_gastos/controllers/AddTransaction/UIComponents/Header/ValueInputSection.dart';
 import 'package:meus_gastos/designSystem/ImplDS.dart';
 import 'package:meus_gastos/l10n/app_localizations.dart';
@@ -32,7 +33,7 @@ class SetSetGoalsState extends State<SetGoalsScreen> {
       final locale = Localizations.localeOf(context);
       final currencySymbol = TranslateService.getCurrencySymbol(context);
 
-      valorController = MoneyMaskedTextController(
+      valorController = SafeMoneyMaskedTextController(
         leftSymbol: currencySymbol,
         decimalSeparator: locale.languageCode == 'pt' ? ',' : '.',
         initialValue: widget.initialValue,

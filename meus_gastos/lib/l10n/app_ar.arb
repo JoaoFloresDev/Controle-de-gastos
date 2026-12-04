@@ -246,5 +246,7 @@
     "ratingGateFeedbackTitle": "ما الذي يمكننا تحسينه؟",
     "ratingGateFeedbackPlaceholder": "أخبرنا بما لم ينجح...",
     "ratingGateFeedbackSend": "إرسال",
-    "ratingGateFeedbackThanks": "شكرًا لك! نقرأ كل رسالة."
+    "ratingGateFeedbackThanks": "شكرًا لك! نقرأ كل رسالة.",
+    "plansLoadError": "تعذّر تحميل الخطط.",
+    "tryAgain": "إعادة المحاولة"
 }

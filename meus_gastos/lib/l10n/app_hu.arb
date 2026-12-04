@@ -253,5 +253,7 @@
     "ratingGateFeedbackTitle": "Mit csinálhatnánk jobban?",
     "ratingGateFeedbackPlaceholder": "Írd meg, mi nem működött...",
     "ratingGateFeedbackSend": "Küldés",
-    "ratingGateFeedbackThanks": "Köszönjük! Minden üzenetet elolvasunk."
+    "ratingGateFeedbackThanks": "Köszönjük! Minden üzenetet elolvasunk.",
+    "plansLoadError": "Nem sikerült betölteni a csomagokat.",
+    "tryAgain": "Próbáld újra"
 }

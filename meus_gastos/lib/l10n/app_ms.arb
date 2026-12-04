@@ -253,5 +253,7 @@
     "ratingGateFeedbackTitle": "Apa yang boleh kami perbaiki?",
     "ratingGateFeedbackPlaceholder": "Beritahu kami apa yang tidak kena...",
     "ratingGateFeedbackSend": "Hantar",
-    "ratingGateFeedbackThanks": "Terima kasih! Kami membaca setiap mesej."
+    "ratingGateFeedbackThanks": "Terima kasih! Kami membaca setiap mesej.",
+    "plansLoadError": "Pelan tidak dapat dimuatkan.",
+    "tryAgain": "Cuba lagi"
 }

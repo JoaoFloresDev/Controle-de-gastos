@@ -809,4 +809,10 @@ class AppLocalizationsCa extends AppLocalizations {
 
   @override
   String get ratingGateFeedbackThanks => 'Gràcies! Llegim tots els missatges.';
+
+  @override
+  String get plansLoadError => 'No s\'han pogut carregar els plans.';
+
+  @override
+  String get tryAgain => 'Torna-ho a provar';
 }

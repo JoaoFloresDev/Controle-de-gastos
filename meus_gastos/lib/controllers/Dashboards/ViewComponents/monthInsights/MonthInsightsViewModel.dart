@@ -186,9 +186,9 @@ class MonthInsightsViewModel extends ChangeNotifier {
                 "${AppLocalizations.of(context)!.geral}: ${TranslateService.formatCurrency(((currentDate.month == DateTime.now().month && currentDate.year == DateTime.now().year)) ? ((avaregeDaily - monthFixedExpenses) * Monthinsightsservices().daysInCurrentMonth(currentDate) + projecaoFixed) : monthExpenses + (((currentDate.month > DateTime.now().month && currentDate.year == DateTime.now().year) || (currentDate.year > DateTime.now().year)) ? projecaoFixed : 0), context)}",
               ],
               [
-                "${AppLocalizations.of(context)!.custoFixo}: ${TranslateService.formatCurrency(projecaoFixed, context)} (${((projecaoFixed == 0 ? 0 : projecaoFixed) / ((currentDate.month == DateTime.now().month && currentDate.year == DateTime.now().year) ? ((((avaregeDaily == 0 ? 0 : avaregeDaily) - (monthFixedExpenses == 0 ? 0 : monthFixedExpenses)) * Monthinsightsservices().daysInCurrentMonth(currentDate)) + (projecaoFixed == 0 ? 1 : projecaoFixed)) : (monthExpenses == 0 ? (projecaoFixed == 0 ? 1 : projecaoFixed) : monthExpenses)) * 100).round()}%)",
+                "${AppLocalizations.of(context)!.custoFixo}: ${TranslateService.formatCurrency(projecaoFixed, context)} (${_safeRound((projecaoFixed == 0 ? 0 : projecaoFixed) / ((currentDate.month == DateTime.now().month && currentDate.year == DateTime.now().year) ? ((((avaregeDaily == 0 ? 0 : avaregeDaily) - (monthFixedExpenses == 0 ? 0 : monthFixedExpenses)) * Monthinsightsservices().daysInCurrentMonth(currentDate)) + (projecaoFixed == 0 ? 1 : projecaoFixed)) : (monthExpenses == 0 ? (projecaoFixed == 0 ? 1 : projecaoFixed) : monthExpenses)) * 100)}%)",
                 "${AppLocalizations.of(context)!.custoVariavel}: ${TranslateService.formatCurrency(((avaregeDaily - monthFixedExpenses) * Monthinsightsservices().daysInCurrentMonth(currentDate)), context)} "
-                    "(${(((avaregeDaily == 0 ? 0 : avaregeDaily) - (monthFixedExpenses == 0 ? 0 : monthFixedExpenses)) * Monthinsightsservices().daysInCurrentMonth(currentDate) / ((currentDate.month == DateTime.now().month && currentDate.year == DateTime.now().year) ? (((avaregeDaily == 0 ? 0 : avaregeDaily) - (monthFixedExpenses == 0 ? 0 : monthFixedExpenses)) * Monthinsightsservices().daysInCurrentMonth(currentDate) + (projecaoFixed == 0 ? 1 : projecaoFixed)) : (monthExpenses == 0 ? 1 : monthExpenses)) * 100).round()}%)"
+                    "(${_safeRound(((avaregeDaily == 0 ? 0 : avaregeDaily) - (monthFixedExpenses == 0 ? 0 : monthFixedExpenses)) * Monthinsightsservices().daysInCurrentMonth(currentDate) / ((currentDate.month == DateTime.now().month && currentDate.year == DateTime.now().year) ? (((avaregeDaily == 0 ? 0 : avaregeDaily) - (monthFixedExpenses == 0 ? 0 : monthFixedExpenses)) * Monthinsightsservices().daysInCurrentMonth(currentDate) + (projecaoFixed == 0 ? 1 : projecaoFixed)) : (monthExpenses == 0 ? 1 : monthExpenses)) * 100)}%)"
               ],
             ],
           },
@@ -236,32 +236,32 @@ class MonthInsightsViewModel extends ChangeNotifier {
                 "${AppLocalizations.of(context)!.geral}:"
                     " ${TranslateService.formatCurrency(resumeCurrentMonth['general'] ?? 0, context)} / "
                     "${TranslateService.formatCurrency(resumePreviousMonth['general'] ?? 0, context)} "
-                    "(${(resumeCurrentMonth['general'] != null && resumeCurrentMonth['general']! > 0 ? ((((resumeCurrentMonth['general']! - (resumePreviousMonth['general'] ?? 0)) / resumeCurrentMonth['general']!) * 100).round()) : 0) > 0 ? '+' : ''}"
-                    "${resumeCurrentMonth['general'] != null && resumeCurrentMonth['general']! > 0 ? ((((resumeCurrentMonth['general']! - (resumePreviousMonth['general'] ?? 0)) / resumeCurrentMonth['general']!) * 100).round()) : 0}%)",
+                    "(${_changePercent('general') > 0 ? '+' : ''}"
+                    "${_changePercent('general')}%)",
               ],
               [
                 "${AppLocalizations.of(context)!.custoFixo}:"
                     " ${TranslateService.formatCurrency(resumeCurrentMonth['fixed'] ?? 0, context)} / "
                     "${TranslateService.formatCurrency(resumePreviousMonth['fixed'] ?? 0, context)} "
-                    "(${(resumeCurrentMonth['fixed'] != null && resumeCurrentMonth['fixed']! > 0 ? ((((resumeCurrentMonth['fixed']! - (resumePreviousMonth['fixed'] ?? 0)) / resumeCurrentMonth['fixed']!) * 100).round()) : 0) > 0 ? '+' : ''}"
-                    "${resumeCurrentMonth['fixed'] != null && resumeCurrentMonth['fixed']! > 0 ? ((((resumeCurrentMonth['fixed']! - (resumePreviousMonth['fixed'] ?? 0)) / resumeCurrentMonth['fixed']!) * 100).round()) : 0}%)",
+                    "(${_changePercent('fixed') > 0 ? '+' : ''}"
+                    "${_changePercent('fixed')}%)",
                 "${AppLocalizations.of(context)!.custoVariavel}: "
                     "${TranslateService.formatCurrency(resumeCurrentMonth['variable'] ?? 0, context)} / "
                     "${TranslateService.formatCurrency(resumePreviousMonth['variable'] ?? 0, context)} "
-                    "(${(resumeCurrentMonth['variable'] != null && resumeCurrentMonth['variable']! > 0 ? ((((resumeCurrentMonth['variable']! - (resumePreviousMonth['variable'] ?? 0)) / resumeCurrentMonth['variable']!) * 100).round()) : 0) > 0 ? '+' : ''}"
-                    "${resumeCurrentMonth['variable'] != null && resumeCurrentMonth['variable']! > 0 ? ((((resumeCurrentMonth['variable']! - (resumePreviousMonth['variable'] ?? 0)) / resumeCurrentMonth['variable']!) * 100).round()) : 0}%)",
+                    "(${_changePercent('variable') > 0 ? '+' : ''}"
+                    "${_changePercent('variable')}%)",
               ],
               [
                 "${AppLocalizations.of(context)!.finaisDeSemana}: "
                     "${TranslateService.formatCurrency(resumeCurrentMonth['weekends'] ?? 0, context)} / "
                     "${TranslateService.formatCurrency(resumePreviousMonth['weekends'] ?? 0, context)} "
-                    "(${(resumeCurrentMonth['weekends'] != null && resumeCurrentMonth['weekends']! > 0 ? ((((resumeCurrentMonth['weekends']! - (resumePreviousMonth['weekends'] ?? 0)) / resumeCurrentMonth['weekends']!) * 100).round()) : 0) > 0 ? '+' : ''}"
-                    "${resumeCurrentMonth['weekends'] != null && resumeCurrentMonth['weekends']! > 0 ? ((((resumeCurrentMonth['weekends']! - (resumePreviousMonth['weekends'] ?? 0)) / resumeCurrentMonth['weekends']!) * 100).round()) : 0}%)",
+                    "(${_changePercent('weekends') > 0 ? '+' : ''}"
+                    "${_changePercent('weekends')}%)",
                 "${AppLocalizations.of(context)!.diasUteis}: "
                     "${TranslateService.formatCurrency(resumeCurrentMonth['businessDays'] ?? 0, context)} /"
                     " ${TranslateService.formatCurrency(resumePreviousMonth['businessDays'] ?? 0, context)} "
-                    "(${(resumeCurrentMonth['businessDays'] != null && resumeCurrentMonth['businessDays']! > 0 ? ((((resumeCurrentMonth['businessDays']! - (resumePreviousMonth['businessDays'] ?? 0)) / resumeCurrentMonth['businessDays']!) * 100).round()) : 0) > 0 ? '+' : ''}"
-                    "${resumeCurrentMonth['businessDays'] != null && resumeCurrentMonth['businessDays']! > 0 ? ((((resumeCurrentMonth['businessDays']! - (resumePreviousMonth['businessDays'] ?? 0)) / resumeCurrentMonth['businessDays']!) * 100).round()) : 0}%)",
+                    "(${_changePercent('businessDays') > 0 ? '+' : ''}"
+                    "${_changePercent('businessDays')}%)",
               ]
             ],
           },
@@ -277,7 +277,7 @@ class MonthInsightsViewModel extends ChangeNotifier {
                                   ? highestIncrease.keys.first
                                   : ''),
                           orElse: () => CategoryModel(id: '', name: ''),
-                        ).name)} (+${highestIncrease.isNotEmpty && (listOfExpensesByCategoryOfCurrentMonth[highestIncrease.keys.first] ?? 0) > 0 ? ((highestIncrease.values.first / (listOfExpenseByCategoryOfPreviousMonth[highestIncrease.keys.first] ?? 1))).round() : 0}%)",
+                        ).name)} (+${highestIncrease.isNotEmpty && (listOfExpensesByCategoryOfCurrentMonth[highestIncrease.keys.first] ?? 0) > 0 ? _safeRound(highestIncrease.values.first / (listOfExpenseByCategoryOfPreviousMonth[highestIncrease.keys.first] ?? 1)) : 0}%)",
                 "${AppLocalizations.of(context)!.highestDrop}: "
                     "${TranslateService.getTranslatedCategoryName(context, categories.firstWhere(
                           (cat) =>
@@ -318,6 +318,18 @@ class MonthInsightsViewModel extends ChangeNotifier {
     final drop = ((current - previous) / previous) * 100;
     if (drop.isNaN || drop.isInfinite) return 0;
     return drop.round();
+  }
+
+  /// Rounds a computed ratio, mapping NaN/Infinity (a zero denominator) to 0.
+  /// Crashlytics 3fd136ef: "Infinity or NaN toInt" in buildGroupedPhrases.
+  int _safeRound(double value) => value.isFinite ? value.round() : 0;
+
+  /// Month-over-month change of [key] in percent, relative to this month.
+  int _changePercent(String key) {
+    final current = (resumeCurrentMonth[key] as num?)?.toDouble();
+    if (current == null || !(current > 0)) return 0;
+    final previous = (resumePreviousMonth[key] as num?)?.toDouble() ?? 0;
+    return _safeRound((current - previous) / current * 100);
   }
 
   int _safePercent(double value, double total) {

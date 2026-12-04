@@ -253,5 +253,7 @@
     "ratingGateFeedbackTitle": "Čo môžeme zlepšiť?",
     "ratingGateFeedbackPlaceholder": "Napíšte nám, čo nefungovalo...",
     "ratingGateFeedbackSend": "Odoslať",
-    "ratingGateFeedbackThanks": "Ďakujeme! Čítame každú správu."
+    "ratingGateFeedbackThanks": "Ďakujeme! Čítame každú správu.",
+    "plansLoadError": "Plány sa nepodarilo načítať.",
+    "tryAgain": "Skúsiť znova"
 }

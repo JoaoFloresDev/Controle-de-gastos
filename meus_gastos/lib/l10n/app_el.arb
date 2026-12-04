@@ -253,5 +253,7 @@
     "ratingGateFeedbackTitle": "Τι μπορούμε να βελτιώσουμε;",
     "ratingGateFeedbackPlaceholder": "Πείτε μας τι δεν πήγε καλά...",
     "ratingGateFeedbackSend": "Αποστολή",
-    "ratingGateFeedbackThanks": "Ευχαριστούμε! Διαβάζουμε κάθε μήνυμα."
+    "ratingGateFeedbackThanks": "Ευχαριστούμε! Διαβάζουμε κάθε μήνυμα.",
+    "plansLoadError": "Δεν ήταν δυνατή η φόρτωση των πακέτων.",
+    "tryAgain": "Δοκιμάστε ξανά"
 }

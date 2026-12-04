@@ -805,4 +805,10 @@ class AppLocalizationsVi extends AppLocalizations {
   @override
   String get ratingGateFeedbackThanks =>
       'Cảm ơn bạn! Chúng tôi đọc mọi tin nhắn.';
+
+  @override
+  String get plansLoadError => 'Không thể tải các gói.';
+
+  @override
+  String get tryAgain => 'Thử lại';
 }

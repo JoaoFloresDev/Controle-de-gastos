@@ -798,4 +798,10 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String get ratingGateFeedbackThanks => 'Teşekkürler! Her mesajı okuyoruz.';
+
+  @override
+  String get plansLoadError => 'Planlar yüklenemedi.';
+
+  @override
+  String get tryAgain => 'Tekrar dene';
 }

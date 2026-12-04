@@ -246,5 +246,7 @@
     "ratingGateFeedbackTitle": "Que pouvons-nous améliorer ?",
     "ratingGateFeedbackPlaceholder": "Dites-nous ce qui n'a pas marché...",
     "ratingGateFeedbackSend": "Envoyer",
-    "ratingGateFeedbackThanks": "Merci ! Nous lisons chaque message."
+    "ratingGateFeedbackThanks": "Merci ! Nous lisons chaque message.",
+    "plansLoadError": "Impossible de charger les offres.",
+    "tryAgain": "Réessayer"
 }

@@ -804,4 +804,10 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get ratingGateFeedbackThanks => '¡Gracias! Leemos todos los mensajes.';
+
+  @override
+  String get plansLoadError => 'No se pudieron cargar los planes.';
+
+  @override
+  String get tryAgain => 'Reintentar';
 }

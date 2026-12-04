@@ -1,6 +1,7 @@
 import 'package:meus_gastos/designSystem/ImplDS.dart';
 import 'package:flutter/cupertino.dart';
 import 'package:flutter_masked_text2/flutter_masked_text2.dart';
+import 'package:meus_gastos/designSystem/Components/SafeMoneyMaskedTextController.dart';
 import 'package:intl/intl.dart';
 import 'package:meus_gastos/controllers/RecurrentExpense/UI/HorizontalCircleList.dart';
 import 'package:meus_gastos/controllers/RecurrentExpense/fixedExpensesModel.dart';
@@ -81,7 +82,7 @@ class _EditionHeaderCardState extends State<EditionHeaderCard> {
     super.didChangeDependencies();
     final locale = Localizations.localeOf(context);
 
-    valorController = MoneyMaskedTextController(
+    valorController = SafeMoneyMaskedTextController(
       leftSymbol: TranslateService.getCurrencySymbol(context),
       decimalSeparator: locale.languageCode == 'pt' ? ',' : '.',
       initialValue: widget.card.price,

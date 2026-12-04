@@ -810,4 +810,10 @@ class AppLocalizationsEl extends AppLocalizations {
   @override
   String get ratingGateFeedbackThanks =>
       'Ευχαριστούμε! Διαβάζουμε κάθε μήνυμα.';
+
+  @override
+  String get plansLoadError => 'Δεν ήταν δυνατή η φόρτωση των πακέτων.';
+
+  @override
+  String get tryAgain => 'Δοκιμάστε ξανά';
 }

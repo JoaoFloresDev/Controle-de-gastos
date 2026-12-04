@@ -1687,6 +1687,18 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Thank you! We read every message.'**
   String get ratingGateFeedbackThanks;
+
+  /// No description provided for @plansLoadError.
+  ///
+  /// In en, this message translates to:
+  /// **'Couldn\'t load the plans.'**
+  String get plansLoadError;
+
+  /// No description provided for @tryAgain.
+  ///
+  /// In en, this message translates to:
+  /// **'Try again'**
+  String get tryAgain;
 }
 
 class _AppLocalizationsDelegate

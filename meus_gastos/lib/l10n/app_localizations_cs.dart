@@ -800,4 +800,10 @@ class AppLocalizationsCs extends AppLocalizations {
 
   @override
   String get ratingGateFeedbackThanks => 'Děkujeme! Čteme každou zprávu.';
+
+  @override
+  String get plansLoadError => 'Tarify se nepodařilo načíst.';
+
+  @override
+  String get tryAgain => 'Zkusit znovu';
 }

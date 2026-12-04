@@ -253,5 +253,7 @@
     "ratingGateFeedbackTitle": "Što možemo poboljšati?",
     "ratingGateFeedbackPlaceholder": "Recite nam što nije radilo...",
     "ratingGateFeedbackSend": "Pošalji",
-    "ratingGateFeedbackThanks": "Hvala! Čitamo svaku poruku."
+    "ratingGateFeedbackThanks": "Hvala! Čitamo svaku poruku.",
+    "plansLoadError": "Planove nije moguće učitati.",
+    "tryAgain": "Pokušaj ponovno"
 }

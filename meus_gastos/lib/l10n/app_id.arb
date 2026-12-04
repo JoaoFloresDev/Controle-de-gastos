@@ -246,5 +246,7 @@
     "ratingGateFeedbackTitle": "Apa yang bisa kami perbaiki?",
     "ratingGateFeedbackPlaceholder": "Ceritakan apa yang kurang pas...",
     "ratingGateFeedbackSend": "Kirim",
-    "ratingGateFeedbackThanks": "Terima kasih! Kami membaca setiap pesan."
+    "ratingGateFeedbackThanks": "Terima kasih! Kami membaca setiap pesan.",
+    "plansLoadError": "Paket tidak dapat dimuat.",
+    "tryAgain": "Coba lagi"
 }

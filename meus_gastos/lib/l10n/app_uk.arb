@@ -253,5 +253,7 @@
     "ratingGateFeedbackTitle": "Що можна покращити?",
     "ratingGateFeedbackPlaceholder": "Розкажіть, що пішло не так...",
     "ratingGateFeedbackSend": "Надіслати",
-    "ratingGateFeedbackThanks": "Дякуємо! Ми читаємо кожне повідомлення."
+    "ratingGateFeedbackThanks": "Дякуємо! Ми читаємо кожне повідомлення.",
+    "plansLoadError": "Не вдалося завантажити тарифи.",
+    "tryAgain": "Спробувати ще раз"
 }

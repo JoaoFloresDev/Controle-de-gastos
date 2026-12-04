@@ -803,4 +803,10 @@ class AppLocalizationsRu extends AppLocalizations {
 
   @override
   String get ratingGateFeedbackThanks => 'Спасибо! Мы читаем каждое сообщение.';
+
+  @override
+  String get plansLoadError => 'Не удалось загрузить тарифы.';
+
+  @override
+  String get tryAgain => 'Повторить';
 }

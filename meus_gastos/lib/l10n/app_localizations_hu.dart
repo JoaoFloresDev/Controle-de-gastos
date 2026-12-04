@@ -807,4 +807,10 @@ class AppLocalizationsHu extends AppLocalizations {
   @override
   String get ratingGateFeedbackThanks =>
       'Köszönjük! Minden üzenetet elolvasunk.';
+
+  @override
+  String get plansLoadError => 'Nem sikerült betölteni a csomagokat.';
+
+  @override
+  String get tryAgain => 'Próbáld újra';
 }

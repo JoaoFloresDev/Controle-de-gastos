@@ -253,5 +253,7 @@
     "ratingGateFeedbackTitle": "हम क्या बेहतर कर सकते हैं?",
     "ratingGateFeedbackPlaceholder": "बताइए क्या ठीक नहीं रहा...",
     "ratingGateFeedbackSend": "भेजें",
-    "ratingGateFeedbackThanks": "धन्यवाद! हम हर संदेश पढ़ते हैं।"
+    "ratingGateFeedbackThanks": "धन्यवाद! हम हर संदेश पढ़ते हैं।",
+    "plansLoadError": "प्लान लोड नहीं हो सके।",
+    "tryAgain": "फिर से कोशिश करें"
 }

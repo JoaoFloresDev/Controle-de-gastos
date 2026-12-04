@@ -253,5 +253,7 @@
     "ratingGateFeedbackTitle": "Hva kan vi gjøre bedre?",
     "ratingGateFeedbackPlaceholder": "Fortell oss hva som gikk galt...",
     "ratingGateFeedbackSend": "Send",
-    "ratingGateFeedbackThanks": "Takk! Vi leser alle meldinger."
+    "ratingGateFeedbackThanks": "Takk! Vi leser alle meldinger.",
+    "plansLoadError": "Kunne ikke laste inn abonnementene.",
+    "tryAgain": "Prøv igjen"
 }

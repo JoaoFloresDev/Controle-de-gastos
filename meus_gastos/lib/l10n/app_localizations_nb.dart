@@ -804,4 +804,10 @@ class AppLocalizationsNb extends AppLocalizations {
 
   @override
   String get ratingGateFeedbackThanks => 'Takk! Vi leser alle meldinger.';
+
+  @override
+  String get plansLoadError => 'Kunne ikke laste inn abonnementene.';
+
+  @override
+  String get tryAgain => 'Prøv igjen';
 }

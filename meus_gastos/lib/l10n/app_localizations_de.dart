@@ -803,4 +803,10 @@ class AppLocalizationsDe extends AppLocalizations {
 
   @override
   String get ratingGateFeedbackThanks => 'Danke! Wir lesen jede Nachricht.';
+
+  @override
+  String get plansLoadError => 'Die Abos konnten nicht geladen werden.';
+
+  @override
+  String get tryAgain => 'Erneut versuchen';
 }

@@ -806,4 +806,10 @@ class AppLocalizationsHr extends AppLocalizations {
 
   @override
   String get ratingGateFeedbackThanks => 'Hvala! Čitamo svaku poruku.';
+
+  @override
+  String get plansLoadError => 'Planove nije moguće učitati.';
+
+  @override
+  String get tryAgain => 'Pokušaj ponovno';
 }

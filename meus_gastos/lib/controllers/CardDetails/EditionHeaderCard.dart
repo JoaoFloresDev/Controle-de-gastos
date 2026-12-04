@@ -1,6 +1,7 @@
 import 'package:meus_gastos/designSystem/ImplDS.dart';
 import 'package:flutter/cupertino.dart';
 import 'package:flutter_masked_text2/flutter_masked_text2.dart';
+import 'package:meus_gastos/designSystem/Components/SafeMoneyMaskedTextController.dart';
 import 'package:intl/intl.dart';
 import 'package:meus_gastos/models/CardModel.dart';
 import 'package:meus_gastos/services/CardServiceRefatore.dart';
@@ -61,7 +62,7 @@ class _EditionHeaderCardState extends State<EditionHeaderCard> {
     // With that, acess AppLocalizations.of(context) is security
     DateFormat(AppLocalizations.of(context)!.dateFormat).format(date);
 
-    valorController = MoneyMaskedTextController(
+    valorController = SafeMoneyMaskedTextController(
       leftSymbol: TranslateService.getCurrencySymbol(context),
       decimalSeparator: locale.languageCode == 'pt' ? ',' : '.',
       initialValue: widget.card.amount,

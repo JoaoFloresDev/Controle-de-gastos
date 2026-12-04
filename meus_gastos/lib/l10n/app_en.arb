@@ -253,5 +253,7 @@
     "ratingGateFeedbackTitle": "What can we do better?",
     "ratingGateFeedbackPlaceholder": "Tell us what went wrong...",
     "ratingGateFeedbackSend": "Send",
-    "ratingGateFeedbackThanks": "Thank you! We read every message."
+    "ratingGateFeedbackThanks": "Thank you! We read every message.",
+    "plansLoadError": "Couldn't load the plans.",
+    "tryAgain": "Try again"
 }

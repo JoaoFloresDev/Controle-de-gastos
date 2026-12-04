@@ -797,4 +797,10 @@ class AppLocalizationsFi extends AppLocalizations {
 
   @override
   String get ratingGateFeedbackThanks => 'Kiitos! Luemme jokaisen viestin.';
+
+  @override
+  String get plansLoadError => 'Tilauksia ei voitu ladata.';
+
+  @override
+  String get tryAgain => 'Yritä uudelleen';
 }

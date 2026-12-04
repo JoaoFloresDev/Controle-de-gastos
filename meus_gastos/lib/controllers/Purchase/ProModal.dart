@@ -1,4 +1,6 @@
 import 'dart:async';
+import 'package:firebase_crashlytics/firebase_crashlytics.dart';
+import 'package:flutter/services.dart';
 import 'package:url_launcher/url_launcher.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 import 'package:flutter/cupertino.dart';
@@ -37,6 +39,7 @@ class _ProModalState extends State<ProModal> {
   bool isYearlyPro = false;
   bool isMonthlyPro = false;
   bool isLoadingPrice = true;
+  bool plansLoadFailed = false;
   late String selectedPlanId = yearlyProId;
 
   Set<String> purchasedProductIds = {};
@@ -50,12 +53,16 @@ class _ProModalState extends State<ProModal> {
     super.initState();
     AnalyticsService().paywallViewed('pro_modal');
     _inAppPurchase = InAppPurchase.instance;
-    _purchaseSubscription = _inAppPurchase.purchaseStream.listen(
-      _listenToPurchaseUpdated,
-      onError: (error) {
-        // Trate erros aqui, se necessário
-      },
-    );
+    // Listening/cancelling makes the StoreKit plugin call the native side
+    // without awaiting it; a channel failure there surfaced as an uncaught
+    // (fatal) error. The guarded zone turns it into a non-fatal report.
+    _guardStore('purchase_stream_listen', () {
+      _purchaseSubscription = _inAppPurchase.purchaseStream.listen(
+        _listenToPurchaseUpdated,
+        onError: (Object error, StackTrace stack) =>
+            _reportStoreError(error, stack, 'purchase_stream'),
+      );
+    });
 
     _fetchProductDetails();
     _restorePurchases();
@@ -64,12 +71,47 @@ class _ProModalState extends State<ProModal> {
 
   @override
   void dispose() {
-    _purchaseSubscription?.cancel();
+    final subscription = _purchaseSubscription;
+    _guardStore('purchase_stream_cancel', () => subscription?.cancel());
     super.dispose();
+  }
+
+  // MARK: - Store error handling
+
+  /// Runs [body] in a zone that reports async store errors as non-fatal
+  /// instead of letting them reach PlatformDispatcher.onError (fatal).
+  void _guardStore(String reason, void Function() body) {
+    runZonedGuarded(body, (error, stack) {
+      _reportStoreError(error, stack, reason);
+    });
+  }
+
+  static void _reportStoreError(Object error, StackTrace stack, String reason) {
+    try {
+      unawaited(FirebaseCrashlytics.instance
+          .recordError(error, stack, reason: 'iap:$reason', fatal: false)
+          .catchError((Object _) {}));
+    } catch (_) {
+      // Crashlytics unavailable on this platform/build: nothing to report.
+    }
+  }
+
+  static bool _isUserCancellation(Object error) {
+    if (error is! PlatformException) return false;
+    final code = error.code.toLowerCase();
+    return code.contains('cancel');
+  }
+
+  ProductDetails? _productById(List<ProductDetails> products, String id) {
+    for (final product in products) {
+      if (product.id == id) return product;
+    }
+    return null;
   }
 
   Future<void> updateProStatus() async {
     final prefs = await SharedPreferences.getInstance();
+    if (!mounted) return;
     setState(() {
       isYearlyPro = prefs.getBool('yearly.pro') ?? false;
       isMonthlyPro = prefs.getBool('monthly.pro') ?? false;
@@ -99,13 +141,17 @@ class _ProModalState extends State<ProModal> {
         AnalyticsService().purchaseFailed(purchaseDetails.productID);
       }
       if (purchaseDetails.pendingCompletePurchase) {
-        InAppPurchase.instance.completePurchase(purchaseDetails);
+        unawaited(InAppPurchase.instance
+            .completePurchase(purchaseDetails)
+            .catchError((Object error, StackTrace stack) =>
+                _reportStoreError(error, stack, 'complete_purchase')));
       }
     }
 
     if (isPurchaseUpdated) {
       widget.onSubscriptionPurchased();
     }
+    if (!mounted) return;
     setState(() {
       loadingPurchases.clear();
     });
@@ -114,7 +160,7 @@ class _ProModalState extends State<ProModal> {
   Future<void> saveIsPremiummonthly() async {
     final prefs = await SharedPreferences.getInstance();
     await prefs.setBool('monthly.pro', true);
-
+    if (!mounted) return;
     setState(() {
       isMonthlyPro = true;
     });
@@ -123,12 +169,14 @@ class _ProModalState extends State<ProModal> {
   Future<void> saveIsPremiumyearly() async {
     final prefs = await SharedPreferences.getInstance();
     await prefs.setBool('yearly.pro', true);
+    if (!mounted) return;
     setState(() {
       isYearlyPro = true;
     });
   }
 
   void _deliverProduct(PurchaseDetails purchase) {
+    if (!mounted) return;
     setState(() {
       purchasedProductIds.add(purchase.productID);
     });
@@ -137,31 +185,41 @@ class _ProModalState extends State<ProModal> {
   Future<void> _fetchProductDetails() async {
     setState(() {
       isLoadingPrice = true;
+      plansLoadFailed = false;
     });
 
-    final bool available = await InAppPurchase.instance.isAvailable();
-    if (!available) {
-      setState(() {
-        isLoadingPrice = false;
-      });
-      return;
+    ProductDetails? yearly;
+    ProductDetails? monthly;
+    try {
+      final bool available = await InAppPurchase.instance.isAvailable();
+      if (available) {
+        final ProductDetailsResponse response = await InAppPurchase.instance
+            .queryProductDetails({yearlyProId, monthlyProId});
+        if (response.error == null) {
+          // Safe lookup: the store may return only one of the two plans
+          // (Crashlytics c20c4994 — firstWhere threw "No element").
+          yearly = _productById(response.productDetails, yearlyProId);
+          monthly = _productById(response.productDetails, monthlyProId);
+        }
+      }
+    } catch (error, stack) {
+      _reportStoreError(error, stack, 'query_products');
     }
 
-    final ProductDetailsResponse response = await InAppPurchase.instance
-        .queryProductDetails({yearlyProId, monthlyProId});
-    if (response.error != null || response.productDetails.isEmpty) {
-      setState(() {
-        isLoadingPrice = false;
-      });
-      return;
-    }
-
+    if (!mounted) return;
     setState(() {
-      yearlyProductDetails = response.productDetails
-          .firstWhere((product) => product.id == yearlyProId);
-      monthlyProductDetails = response.productDetails
-          .firstWhere((product) => product.id == monthlyProId);
+      yearlyProductDetails = yearly;
+      monthlyProductDetails = monthly;
       isLoadingPrice = false;
+      plansLoadFailed = yearly == null && monthly == null;
+      // Never leave the CTA pointing at a plan the store did not return.
+      if (selectedPlanId == yearlyProId && yearly == null && monthly != null) {
+        selectedPlanId = monthlyProId;
+      } else if (selectedPlanId == monthlyProId &&
+          monthly == null &&
+          yearly != null) {
+        selectedPlanId = yearlyProId;
+      }
     });
   }
 
@@ -179,29 +237,57 @@ class _ProModalState extends State<ProModal> {
       loadingPurchases.add(productId);
     });
 
-    final bool available = await InAppPurchase.instance.isAvailable();
-    if (!available) {
-      setState(() {
-        loadingPurchases.remove(productId);
-      });
-      return;
-    }
+    try {
+      final bool available = await InAppPurchase.instance.isAvailable();
+      if (!available) {
+        _endPurchaseAttempt(productId, loadFailed: true);
+        return;
+      }
 
-    final ProductDetailsResponse response =
-        await InAppPurchase.instance.queryProductDetails({productId});
-    if (response.error == null && response.productDetails.isNotEmpty) {
-      final productDetails = response.productDetails.first;
+      final ProductDetailsResponse response =
+          await InAppPurchase.instance.queryProductDetails({productId});
+      final productDetails =
+          _productById(response.productDetails, productId);
+      if (response.error != null || productDetails == null) {
+        _endPurchaseAttempt(productId, loadFailed: true);
+        return;
+      }
+
       final purchaseParam = PurchaseParam(productDetails: productDetails);
-      InAppPurchase.instance.buyNonConsumable(purchaseParam: purchaseParam);
-    } else {
-      setState(() {
-        loadingPurchases.remove(productId);
-      });
+      // Awaited so a StoreKit 2 error (cancel included) is caught here
+      // instead of escaping as an uncaught fatal (Crashlytics e445dc0a).
+      // Success is delivered through purchaseStream.
+      await InAppPurchase.instance.buyNonConsumable(purchaseParam: purchaseParam);
+    } catch (error, stack) {
+      if (_isUserCancellation(error)) {
+        // User closed the App Store sheet: not an error, just stop loading.
+        _endPurchaseAttempt(productId);
+        return;
+      }
+      AnalyticsService().purchaseFailed(productId);
+      _reportStoreError(error, stack, 'buy');
+      _endPurchaseAttempt(productId);
     }
   }
 
+  void _endPurchaseAttempt(String productId, {bool loadFailed = false}) {
+    if (!mounted) return;
+    setState(() {
+      loadingPurchases.remove(productId);
+      if (loadFailed &&
+          yearlyProductDetails == null &&
+          monthlyProductDetails == null) {
+        plansLoadFailed = true;
+      }
+    });
+  }
+
   Future<void> _restorePurchases() async {
-    await InAppPurchase.instance.restorePurchases();
+    try {
+      await InAppPurchase.instance.restorePurchases();
+    } catch (error, stack) {
+      _reportStoreError(error, stack, 'restore');
+    }
   }
 
   bool get _isPro => isYearlyPro || isMonthlyPro;
@@ -314,6 +400,10 @@ class _ProModalState extends State<ProModal> {
               padding: const EdgeInsets.symmetric(horizontal: 24),
               child: Column(
                 children: [
+                  if (plansLoadFailed) ...[
+                    _buildPlansLoadError(l),
+                    const SizedBox(height: 12),
+                  ],
                   _buildPlanCard(
                     productId: yearlyProId,
                     label: l.planYearly,
@@ -404,6 +494,43 @@ class _ProModalState extends State<ProModal> {
     );
   }
 
+  Widget _buildPlansLoadError(AppLocalizations l) {
+    return GestureDetector(
+      onTap: _fetchProductDetails,
+      behavior: HitTestBehavior.opaque,
+      child: Row(
+        mainAxisAlignment: MainAxisAlignment.center,
+        children: [
+          Icon(
+            CupertinoIcons.exclamationmark_circle,
+            color: AppColors.label.withOpacity(0.7),
+            size: 16,
+          ),
+          const SizedBox(width: 6),
+          Flexible(
+            child: Text(
+              l.plansLoadError,
+              style: TextStyle(
+                fontSize: 13,
+                fontWeight: FontWeight.w500,
+                color: AppColors.label.withOpacity(0.7),
+              ),
+            ),
+          ),
+          const SizedBox(width: 8),
+          Text(
+            l.tryAgain,
+            style: const TextStyle(
+              fontSize: 13,
+              fontWeight: FontWeight.w700,
+              color: AppColors.button,
+            ),
+          ),
+        ],
+      ),
+    );
+  }
+
   Widget _footerDot() {
     return Text(
       ' · ',
@@ -465,11 +592,12 @@ class _ProModalState extends State<ProModal> {
   }
 
   void _launchURL(String url) async {
-    if (await canLaunch(url)) {
-      await launch(url);
-    } else {
-      throw 'Could not launch $url';
-    }
+    // A throw here was uncaught (fatal); failing to open a link is not a crash.
+    try {
+      if (await canLaunch(url)) {
+        await launch(url);
+      }
+    } catch (_) {}
   }
 
   Widget _buildFeatureRow({
@@ -595,7 +723,16 @@ class _ProModalState extends State<ProModal> {
                 ],
               ),
             ),
-            if (price == null)
+            if (price == null && !isLoadingPrice)
+              Text(
+                '—',
+                style: TextStyle(
+                  fontSize: 20,
+                  fontWeight: FontWeight.w700,
+                  color: AppColors.label.withOpacity(0.35),
+                ),
+              )
+            else if (price == null)
               const SizedBox(
                 width: 16,
                 height: 16,

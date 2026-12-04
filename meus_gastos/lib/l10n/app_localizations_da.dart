@@ -803,4 +803,10 @@ class AppLocalizationsDa extends AppLocalizations {
 
   @override
   String get ratingGateFeedbackThanks => 'Tak! Vi læser alle beskeder.';
+
+  @override
+  String get plansLoadError => 'Abonnementerne kunne ikke indlæses.';
+
+  @override
+  String get tryAgain => 'Prøv igen';
 }

@@ -15,6 +15,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_localizations/flutter_localizations.dart';
 import 'package:in_app_purchase/in_app_purchase.dart';
+import 'package:in_app_purchase_storekit/in_app_purchase_storekit.dart';
 import 'controllers/Dashboards/DashboardsFactory.dart';
 import 'package:meus_gastos/services/ProManeger.dart';
 import 'package:meus_gastos/services/firebase/FirebaseServiceSingleton.dart';
@@ -42,7 +43,7 @@ void main() async {
   WidgetsFlutterBinding.ensureInitialized();
   SystemChrome.setSystemUIOverlayStyle(SystemUiOverlayStyle.light);
   // inapp
-  InAppPurchase.instance.isAvailable();
+  await _configureStoreKit();
   if (Platform.isMacOS) {
     // Matches MainFlutterWindow.minSize; below this the sidebar and the charts
     // start clipping.
@@ -56,8 +57,10 @@ void main() async {
   // inicializa firebase
   await FirebaseService().init();
   if (Platform.isIOS || Platform.isAndroid || Platform.isMacOS) {
-    FlutterError.onError =
-        FirebaseCrashlytics.instance.recordFlutterFatalError;
+    // Framework errors (layout overflow, build exceptions) do not kill the
+    // app: record them as non-fatal so they stop inflating crash-free users.
+    // Truly uncaught async errors below stay fatal.
+    FlutterError.onError = FirebaseCrashlytics.instance.recordFlutterError;
     PlatformDispatcher.instance.onError = (error, stack) {
       FirebaseCrashlytics.instance.recordError(error, stack, fatal: true);
       return true;
@@ -74,6 +77,27 @@ void main() async {
       prefs.getBool(OnboardingScreen.hasSeenKey) ?? false;
   runApp(
     MyApp(showOnboarding: !hasSeenOnboarding),
+  );
+}
+
+// MARK: - StoreKit
+
+/// in_app_purchase_storekit 0.4.x uses StoreKit 2 by default, but its native
+/// SK2 channel is only registered on iOS 15+ / macOS 12+. On older systems
+/// (the Mac build supports macOS 11) every SK2 call failed with
+/// `PlatformException(channel-error ...)` — Crashlytics 0e1f012b, 142a0e60,
+/// 7a70bcae, e385f7ce — and the paywall never loaded. enableStoreKit1() asks
+/// the native side and keeps SK2 only where it is supported, SK1 otherwise.
+Future<void> _configureStoreKit() async {
+  if (!(Platform.isIOS || Platform.isMacOS)) return;
+  try {
+    // ignore: deprecated_member_use
+    await InAppPurchaseStoreKitPlatform.enableStoreKit1();
+  } catch (_) {
+    // Keep the plugin default; the paywall handles store errors itself.
+  }
+  unawaited(
+    InAppPurchase.instance.isAvailable().catchError((Object _) => false),
   );
 }
 

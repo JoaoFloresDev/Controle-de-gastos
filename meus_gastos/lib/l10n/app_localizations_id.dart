@@ -801,4 +801,10 @@ class AppLocalizationsId extends AppLocalizations {
   @override
   String get ratingGateFeedbackThanks =>
       'Terima kasih! Kami membaca setiap pesan.';
+
+  @override
+  String get plansLoadError => 'Paket tidak dapat dimuat.';
+
+  @override
+  String get tryAgain => 'Coba lagi';
 }

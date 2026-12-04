@@ -246,5 +246,7 @@
     "ratingGateFeedbackTitle": "Neyi daha iyi yapabiliriz?",
     "ratingGateFeedbackPlaceholder": "Neyin ters gittiğini yazın...",
     "ratingGateFeedbackSend": "Gönder",
-    "ratingGateFeedbackThanks": "Teşekkürler! Her mesajı okuyoruz."
+    "ratingGateFeedbackThanks": "Teşekkürler! Her mesajı okuyoruz.",
+    "plansLoadError": "Planlar yüklenemedi.",
+    "tryAgain": "Tekrar dene"
 }

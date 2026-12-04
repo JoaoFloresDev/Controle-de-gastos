@@ -772,4 +772,10 @@ class AppLocalizationsZh extends AppLocalizations {
 
   @override
   String get ratingGateFeedbackThanks => '谢谢！每条留言我们都会看。';
+
+  @override
+  String get plansLoadError => '无法加载订阅方案。';
+
+  @override
+  String get tryAgain => '重试';
 }

@@ -253,5 +253,7 @@
     "ratingGateFeedbackTitle": "Wat kunnen we beter doen?",
     "ratingGateFeedbackPlaceholder": "Vertel ons wat er misging...",
     "ratingGateFeedbackSend": "Versturen",
-    "ratingGateFeedbackThanks": "Bedankt! We lezen elk bericht."
+    "ratingGateFeedbackThanks": "Bedankt! We lezen elk bericht.",
+    "plansLoadError": "Kan de abonnementen niet laden.",
+    "tryAgain": "Opnieuw proberen"
 }

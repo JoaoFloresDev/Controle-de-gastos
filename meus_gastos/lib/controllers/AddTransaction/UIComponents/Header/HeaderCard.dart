@@ -6,6 +6,7 @@ import 'package:meus_gastos/designSystem/ImplDS.dart';
 import 'package:meus_gastos/services/TranslateService.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_masked_text2/flutter_masked_text2.dart';
+import 'package:meus_gastos/designSystem/Components/SafeMoneyMaskedTextController.dart';
 import 'package:meus_gastos/models/CategoryModel.dart';
 import 'HeaderBar.dart';
 import 'ValueInputSection.dart';
@@ -78,7 +79,7 @@ class HeaderCardState extends State<HeaderCard> with TickerProviderStateMixin {
     super.didChangeDependencies();
     final locale = Localizations.localeOf(context);
     final currencySymbol = TranslateService.getCurrencySymbol(context);
-    valorController = MoneyMaskedTextController(
+    valorController = SafeMoneyMaskedTextController(
       leftSymbol: '$currencySymbol ',
       decimalSeparator: locale.languageCode == 'pt' ? ',' : '.',
       initialValue: 0.0,

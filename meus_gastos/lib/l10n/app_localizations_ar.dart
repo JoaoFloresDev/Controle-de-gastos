@@ -785,4 +785,10 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get ratingGateFeedbackThanks => 'شكرًا لك! نقرأ كل رسالة.';
+
+  @override
+  String get plansLoadError => 'تعذّر تحميل الخطط.';
+
+  @override
+  String get tryAgain => 'إعادة المحاولة';
 }

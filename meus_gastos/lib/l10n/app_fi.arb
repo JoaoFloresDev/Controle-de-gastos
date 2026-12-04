@@ -253,5 +253,7 @@
     "ratingGateFeedbackTitle": "Mitä voisimme tehdä paremmin?",
     "ratingGateFeedbackPlaceholder": "Kerro, mikä meni pieleen...",
     "ratingGateFeedbackSend": "Lähetä",
-    "ratingGateFeedbackThanks": "Kiitos! Luemme jokaisen viestin."
+    "ratingGateFeedbackThanks": "Kiitos! Luemme jokaisen viestin.",
+    "plansLoadError": "Tilauksia ei voitu ladata.",
+    "tryAgain": "Yritä uudelleen"
 }
