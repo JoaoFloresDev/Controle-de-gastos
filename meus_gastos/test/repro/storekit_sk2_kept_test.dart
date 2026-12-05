@@ -6,14 +6,13 @@
 import 'package:flutter/foundation.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:in_app_purchase/in_app_purchase.dart';
+import 'package:meus_gastos/services/StoreKitBootstrap.dart';
 
 import 'native_storekit_emulator.dart';
 
-/// The app's StoreKit boot step. Field 45.4.0 has it inline in lib/main.dart
-/// (`InAppPurchase.instance.isAvailable();`, first call after the binding).
-Future<void> bootStoreKit() async {
-  await InAppPurchase.instance.isAvailable();
-}
+/// The app's StoreKit boot step: since the fix it is configureStoreKit()
+/// (lib/services/StoreKitBootstrap.dart), called first thing in main().
+Future<void> bootStoreKit() => configureStoreKit();
 
 void main() {
   testWidgets(

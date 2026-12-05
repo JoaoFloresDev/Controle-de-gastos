@@ -7,17 +7,19 @@
 // or cuts it: the field holds fewer digits than `precision` (2).
 
 import 'package:flutter/material.dart';
-import 'package:flutter_masked_text2/flutter_masked_text2.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:meus_gastos/designSystem/Components/SafeMoneyMaskedTextController.dart';
 
-/// Same configuration as the amount field of AddTransaction/HeaderCard.dart.
-MoneyMaskedTextController buildAmountController() => MoneyMaskedTextController(
+/// Same configuration as the amount field of AddTransaction/HeaderCard.dart
+/// (the call sites now build SafeMoneyMaskedTextController).
+SafeMoneyMaskedTextController buildAmountController() =>
+    SafeMoneyMaskedTextController(
       leftSymbol: 'R\$ ',
       decimalSeparator: ',',
       initialValue: 0.0,
     );
 
-Future<MoneyMaskedTextController> _pumpField(WidgetTester tester) async {
+Future<SafeMoneyMaskedTextController> _pumpField(WidgetTester tester) async {
   final controller = buildAmountController();
   addTearDown(controller.dispose);
   await tester.pumpWidget(MaterialApp(
