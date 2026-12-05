@@ -6,6 +6,7 @@ import 'package:flutter/services.dart';
 import 'package:in_app_purchase/in_app_purchase.dart';
 import 'package:intl/intl.dart';
 import 'package:meus_gastos/services/AnalyticsService.dart';
+import 'package:meus_gastos/services/StoreKitBootstrap.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 // MARK: - ProPurchaseController
@@ -44,6 +45,16 @@ class ProPurchaseController extends ChangeNotifier {
 
   /// Same sequence the paywall ran in initState.
   void start() {
+    if (!isStoreKitSupported) {
+      // No StoreKit 2 on this OS (macOS 11): never touch the store, whose
+      // every call fails there with a channel error.
+      updateProStatus();
+      _update(() {
+        isLoadingPrice = false;
+        plansLoadFailed = true;
+      });
+      return;
+    }
     _inAppPurchase = InAppPurchase.instance;
     // Listening/cancelling makes the StoreKit plugin call the native side
     // without awaiting it; a channel failure there surfaced as an uncaught
@@ -65,7 +76,9 @@ class ProPurchaseController extends ChangeNotifier {
   void dispose() {
     _disposed = true;
     final subscription = _purchaseSubscription;
-    _guardStore('purchase_stream_cancel', () => subscription?.cancel());
+    if (subscription != null) {
+      _guardStore('purchase_stream_cancel', () => subscription.cancel());
+    }
     super.dispose();
   }
 
@@ -177,6 +190,7 @@ class ProPurchaseController extends ChangeNotifier {
   // MARK: - Plans
 
   Future<void> fetchProductDetails() async {
+    if (!isStoreKitSupported) return;
     _update(() {
       isLoadingPrice = true;
       plansLoadFailed = false;
@@ -227,6 +241,10 @@ class ProPurchaseController extends ChangeNotifier {
   // MARK: - Purchase
 
   Future<void> buySubscription(String productId) async {
+    if (!isStoreKitSupported) {
+      _endPurchaseAttempt(productId, loadFailed: true);
+      return;
+    }
     AnalyticsService().purchaseStarted(productId);
     _update(() => loadingPurchases.add(productId));
 
@@ -275,6 +293,7 @@ class ProPurchaseController extends ChangeNotifier {
   }
 
   Future<void> restorePurchases() async {
+    if (!isStoreKitSupported) return;
     try {
       await InAppPurchase.instance.restorePurchases();
     } catch (error, stack) {
