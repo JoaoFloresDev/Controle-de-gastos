@@ -1,0 +1,93 @@
+{
+  "รายจ่าย": {
+    "measured": true,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [
+      {
+        "id": "6456409633",
+        "name": "Expense tracker cute: Moneypod",
+        "subtitle": "Scan receipts income, expenses",
+        "ratings": 11013,
+        "avg": 4.9,
+        "rank": 1
+      },
+      {
+        "id": "1510760825",
+        "name": "Money+ Cute Expense Tracker",
+        "subtitle": "Simple & No Ad Budget App",
+        "ratings": 57606,
+        "avg": 4.9,
+        "rank": 2
+      },
+      {
+        "id": "6457365306",
+        "name": "MeowJot: Auto-Track Expenses",
+        "subtitle": "via E-receipts & Credit Card",
+        "ratings": 11482,
+        "avg": 4.9,
+        "rank": 3
+      },
+      {
+        "id": "1482496559",
+        "name": "Wallet Story - Expense Manager",
+        "subtitle": "Budget, Bills & Receipt Scan",
+        "ratings": 28503,
+        "avg": 4.8,
+        "rank": 4
+      },
+      {
+        "id": "6784250762",
+        "name": "Money Meow: Expense Tracker",
+        "subtitle": "Super Cute Money Manager",
+        "ratings": 279,
+        "avg": 4.9,
+        "rank": 5
+      },
+      {
+        "id": "1504374836",
+        "name": "รายรับ-รายจ่าย : Save Money",
+        "subtitle": "Expense Management",
+        "ratings": 11738,
+        "avg": 4.7,
+        "rank": 6
+      },
+      {
+        "id": "6818940531",
+        "name": "MeeTang - มีตังค์",
+        "subtitle": null,
+        "ratings": 11,
+        "avg": 5,
+        "rank": 7
+      },
+      {
+        "id": "6444691821",
+        "name": "Money Note Plus",
+        "subtitle": "Money Tracker & Reports",
+        "ratings": 3670,
+        "avg": 4.8,
+        "rank": 8
+      },
+      {
+        "id": "1505160194",
+        "name": "Daak - Budget & Money Tracker",
+        "subtitle": "Expense Manager & Planner App",
+        "ratings": 243,
+        "avg": 4.8,
+        "rank": 9
+      },
+      {
+        "id": "6827580433",
+        "name": "Ebbly รายรับรายจ่าย",
+        "subtitle": null,
+        "ratings": 3,
+        "avg": 5,
+        "rank": 10
+      }
+    ],
+    "pulled_at": "2026-12-04T17:49:42+00:00",
+    "store": "th",
+    "state": "ok",
+    "attempts": 1
+  }
+}

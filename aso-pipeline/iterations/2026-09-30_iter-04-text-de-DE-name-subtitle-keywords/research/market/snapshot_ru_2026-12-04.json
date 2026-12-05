@@ -1,0 +1,248 @@
+{
+  "generator": "market_intel.py",
+  "country": "ru",
+  "date": "2026-12-04",
+  "pulled_at": "2026-12-04T17:58:12+00:00",
+  "apps": [
+    {
+      "id": "1212024409",
+      "state": "ok",
+      "name": "Monefy - учет расходов",
+      "subtitle": "Мой бюджет и планирование",
+      "subtitle_state": "ok",
+      "version": "1.11.4",
+      "released": "2026-12-04T05:33:03Z",
+      "ratingCount": 13944,
+      "averageRating": 4.64092,
+      "screenshotUrls": [
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple113/v4/7c/e7/c5/7ce7c5c6-2ad8-5650-04a7-a2087ae72a85/pr_source.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple113/v4/a9/78/39/a97839e9-20f9-3784-fe0a-74e836624e79/pr_source.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple113/v4/a6/68/5b/a6685b46-9651-0143-e6ff-8d78205fa753/pr_source.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple123/v4/40/fb/d4/40fbd4eb-0edc-0e98-4f1a-f4ddf4cbfc5a/pr_source.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple113/v4/ee/c3/11/eec311dc-084c-8c47-58c6-06fef5c4c025/pr_source.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple113/v4/a1/1d/62/a11d62fb-8fc2-ae76-7541-27164f0b82c0/pr_source.png/392x696bb.png"
+      ],
+      "developer": "Reflective Technologies ApS",
+      "genre": "Finance"
+    },
+    {
+      "id": "1510997753",
+      "state": "ok",
+      "name": "Финансы - расходы и доходы",
+      "subtitle": "Финансы - расходы и доходы",
+      "subtitle_state": "ok",
+      "version": "1.16.0",
+      "released": "2026-11-11T23:29:35Z",
+      "ratingCount": 76929,
+      "averageRating": 4.96364,
+      "screenshotUrls": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource124/v4/b3/7e/42/b37e4288-17c3-6e6f-a43e-f014c34a65af/5a8a3ce7-6bb7-4491-8bcd-03c184a5d725_Screen_1242x2208px_IPhone8_01.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource124/v4/9f/2f/93/9f2f932e-e6ab-ca6a-bd43-1fec82bb6f75/9432683c-ea0a-44ba-886d-4984c827d4f8_Screen_1242x2208px_IPhone8_02.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource124/v4/de/28/84/de2884c5-df97-561b-a27e-1bc6b5dab5b4/9aa67e03-5774-4c2b-a00b-3fd99b779218_Screen_1242x2208px_IPhone8_03.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource124/v4/c1/c4/bf/c1c4bf67-d2f4-ae42-94fc-f304075e3f0c/4e1c96e4-fcd9-4fde-8637-f930b6f37f64_Screen_1242x2208px_IPhone8_04.png/392x696bb.png"
+      ],
+      "developer": "Orange Dog",
+      "genre": "Finance"
+    },
+    {
+      "id": "606031670",
+      "state": "ok",
+      "name": "Бюджет и финансы - Деньги ОК",
+      "subtitle": "Расходы денег,доходы и расходы",
+      "subtitle_state": "ok",
+      "version": "22.0.3",
+      "released": "2026-11-09T17:08:17Z",
+      "ratingCount": 22144,
+      "averageRating": 4.86416,
+      "screenshotUrls": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/bf/ed/ed/bfedede8-524c-8e7e-287a-15524ba4f271/1.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/c9/90/0f/c9900f75-fe09-9483-923e-38db70f2177a/2.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e9/16/81/e91681d8-f2ab-32a4-00f0-6da0a9695d90/3.png/320x480bb.jpg"
+      ],
+      "developer": "Mobion OOO",
+      "genre": "Finance"
+    },
+    {
+      "id": "6751852727",
+      "state": "ok",
+      "name": "CoinBox·Финансы, учёт расходов",
+      "subtitle": "Бюджет, копилка, подписки и ИИ",
+      "subtitle_state": "ok",
+      "version": "3.0",
+      "released": "2026-09-29T16:13:27Z",
+      "ratingCount": 644,
+      "averageRating": 4.9146,
+      "screenshotUrls": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a7/ee/1b/a7ee1be4-61c9-522d-2cb4-b2c9173f85ff/01-voice.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/fe/f9/49/fef949cb-c860-81d1-323f-0fbd5c625c5f/02-subs.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d4/78/6b/d4786bda-16e3-a29a-7606-36cda0ecda97/03-audit.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/17/cc/ea/17cceae7-3555-e997-f340-c71616bd6490/04-limit.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/8e/e5/db/8ee5db82-8623-860b-7639-022d8f51f54d/05-couldbuy.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/29/47/8e/29478ef1-9dc2-e6ed-db2d-91028deec6a0/06-debts.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/0b/3a/20/0b3a208f-daec-fba7-8e1a-af54f694aa27/07-credits.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d4/13/74/d4137467-a45e-ea9b-3d82-fb340973a284/08-cashback.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/53/e4/c1/53e4c1e5-562e-26a9-adcd-904fb082ab93/09-investments.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/05/28/4c/05284c28-87c7-a8d3-f973-3e3d316f5bba/10-goals.png/320x480bb.jpg"
+      ],
+      "developer": "Dmitriy Biserov",
+      "genre": "Finance"
+    },
+    {
+      "id": "6756522502",
+      "state": "ok",
+      "name": "Учет расходов: Бюджет AI",
+      "subtitle": "Расходы и доходы, финансы с ИИ",
+      "subtitle_state": "ok",
+      "version": "2.0.5",
+      "released": "2026-11-09T14:42:20Z",
+      "ratingCount": 40,
+      "averageRating": 4.72499,
+      "screenshotUrls": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/6e/79/e5/6e79e5de-71f6-08f9-ec0b-aceae1cb596f/01.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f5/56/b9/f556b960-b742-0bd7-3eec-d19527a5bb5c/02.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d2/0e/0e/d20e0eed-167b-f5f6-2b9f-3b7a1540a5ff/03.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e2/05/22/e2052205-e3a5-d7f7-1f2a-6a9cf8b2d8e0/04.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ef/82/f7/ef82f7fa-24b5-d84a-506e-33abbac9cdab/05.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/fa/57/50/fa5750be-8f1d-9ff7-6aa9-a5f377a4b890/06.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/7a/5a/95/7a5a954d-318f-1daf-43c2-90ed1126aeba/07.png/320x480bb.jpg"
+      ],
+      "developer": "Aleksandr Gostiuzhev",
+      "genre": "Finance"
+    },
+    {
+      "id": "6768756670",
+      "state": "ok",
+      "name": "Траты и долги",
+      "subtitle": "Учёт расходов и долгов",
+      "subtitle_state": "ok",
+      "version": "210.0",
+      "released": "2026-05-29T20:58:33Z",
+      "ratingCount": 5,
+      "averageRating": 4.4,
+      "screenshotUrls": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/39/ac/ca/39accaac-a5a0-9f34-af92-25b2bc210d99/1284_U00d72778.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/0b/f2/f0/0bf2f012-dd4b-338e-6ef4-847549ff3f62/1284_U00d72778-1.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/12/6e/eb/126eeba4-e9da-9a06-590e-a8ac9176a74d/1284_U00d72778-2.png/320x480bb.jpg"
+      ],
+      "developer": "Natalia Shevliakova",
+      "genre": "Finance"
+    },
+    {
+      "id": "6795912129",
+      "state": "ok",
+      "name": "Revius - Учет Расходов",
+      "subtitle": "Учёт и контроль финансов",
+      "subtitle_state": "ok",
+      "version": "1.1.8",
+      "released": "2026-12-01T13:45:18Z",
+      "ratingCount": 433,
+      "averageRating": 4.23787,
+      "screenshotUrls": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5e/d7/6c/5ed76cfd-414b-0c63-3ba0-bfa9481fabc3/1.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/55/6b/d0/556bd046-f5c5-720f-3ace-cf5cd7e3dfb5/2.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/08/b6/8a/08b68a9e-8b3b-7cde-9ed4-bf51e2b9b179/3.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/64/98/7d/64987df5-4688-1b54-eb81-a251d3449d86/4.png/320x480bb.jpg"
+      ],
+      "developer": "SUNRISE, LLC",
+      "genre": "Finance"
+    },
+    {
+      "id": "6810765166",
+      "state": "ok",
+      "name": "Yudao — милый дневник расходов",
+      "subtitle": "Копите деньги на свои желания!",
+      "subtitle_state": "ok",
+      "version": "1.7.0",
+      "released": "2026-11-21T21:32:35Z",
+      "ratingCount": 3,
+      "averageRating": 5,
+      "screenshotUrls": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/6c/ed/58/6ced58c6-215a-17c2-165e-5671d483d199/v1.4.0-iphone-ru-01-save-1e9728cb88dbac53.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ef/de/2a/efde2abc-5a2c-b505-96ca-6dd2cdecdc26/v1.2.0-02-widgets.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ea/44/b9/ea44b9d4-7ef6-65b9-ae07-9ae69ec08ec2/v1.4.0-iphone-ru-03-entry-b369513e5e7db21e.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/df/7e/c6/df7ec61c-84d1-5a7e-30ac-491fbc7515b0/v1.4.0-iphone-ru-04-spending-9f00595174a01517.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/32/e6/b3/32e6b3f8-f0f0-2b64-8c4e-760e7af14eef/v1.4.0-iphone-ru-05-wish-b5577b621facf4de.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/17/6f/b6/176fb642-0050-3e4a-cda8-65d61e14121d/v1.4.0-iphone-ru-06-funds-af0832c09144a2ac.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/31/e9/c3/31e9c39d-249d-788f-a33d-24199bfbc110/v1.4.0-iphone-ru-07-companions-0e62a2a884437266.png/320x480bb.jpg"
+      ],
+      "developer": "冬艳 王",
+      "genre": "Finance"
+    },
+    {
+      "id": "900890647",
+      "state": "ok",
+      "name": "Учет расходов - Money Flow",
+      "subtitle": "Бюджет, доходы и расходы",
+      "subtitle_state": "ok",
+      "version": "1.47.2",
+      "released": "2026-11-21T00:06:05Z",
+      "ratingCount": 7753,
+      "averageRating": 4.72952,
+      "screenshotUrls": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/10/5f/6f/105f6f95-fd0b-64b2-0df8-791a6069ee6e/1.jpg/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/8d/fe/46/8dfe4602-e06d-bacb-0bc1-775d0d81964f/2.jpg/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/1c/b6/d9/1cb6d97a-44be-796c-37b5-1a1a488cf1e7/3.jpg/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d7/49/a6/d749a6e7-f4fd-91a7-00e9-506887e2dd46/4.jpg/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/8b/48/4f/8b484fc5-e6b4-e665-1fe5-78d83b4fd25a/5.jpg/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/22/ab/61/22ab614d-9582-daa0-e267-b2c66b856485/6.jpg/320x480bb.jpg"
+      ],
+      "developer": "Hermann Wagenleitner",
+      "genre": "Finance"
+    },
+    {
+      "id": "932322041",
+      "state": "ok",
+      "name": "Расходы ОК - учет расходов",
+      "subtitle": "Личные финансы",
+      "subtitle_state": "ok",
+      "version": "4.0.1",
+      "released": "2024-11-27T09:42:14Z",
+      "ratingCount": 8451,
+      "averageRating": 4.8289,
+      "screenshotUrls": [
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple116/v4/53/ff/66/53ff669e-63c7-cd4a-ca9b-25e658c18c36/mzl.anftzfdt.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple126/v4/79/09/a2/7909a247-ec9c-1cef-4f8e-d676470d7e23/mzl.jrgmxiwu.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple116/v4/ac/2d/78/ac2d788a-38bc-34a5-8fb8-5d8edcb76304/mzl.nxsiqojq.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple126/v4/0f/bd/89/0fbd89c0-80f9-a3ad-1eb6-abe36e852bc0/mzl.wpefifwb.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource116/v4/17/9d/a8/179da824-9c94-b5fd-d0d6-303389ffde66/9cfacb5e-b0ab-4007-9c63-9234d46733fc_Simulator_Screenshot_-_iPhone_SE__U00283rd_generation_U0029_-_2023-11-10_at_16.56.04.png/392x696bb.png"
+      ],
+      "developer": "Mobion OOO",
+      "genre": "Finance"
+    },
+    {
+      "id": "6502218501",
+      "state": "ok",
+      "name": "Мои расходы: учет финансов",
+      "subtitle": "Контроль трат и личный бюджет",
+      "subtitle_state": "ok",
+      "version": "45.3.3",
+      "released": "2026-12-03T23:47:04Z",
+      "ratingCount": 0,
+      "averageRating": 0,
+      "screenshotUrls": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/81/0e/86/810e86f4-0ee5-24f3-c0ef-bb8c30594ad5/01_budget.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/11/02/3d/11023d01-f717-dc7b-5179-6ff682911e1c/02_add.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/2d/1b/10/2d1b10e8-352a-ebb3-f8eb-0db685a4c64d/03_insights.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/88/0f/08/880f08b0-9fd1-89b8-5d39-5aec63b058e6/04_fixed.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/2d/6d/83/2d6d8335-60f5-54c9-fdeb-54690738e250/05_export.png/320x480bb.jpg"
+      ],
+      "developer": "Joao Victor Flores da Costa LTDA",
+      "genre": "Finance"
+    }
+  ],
+  "unreadable": [],
+  "rankings": {
+    "serp:учет расходов": [
+      "1510997753",
+      "6795912129",
+      "900890647",
+      "6756522502",
+      "6768756670",
+      "1212024409",
+      "6751852727",
+      "932322041",
+      "606031670",
+      "6810765166"
+    ]
+  }
+}

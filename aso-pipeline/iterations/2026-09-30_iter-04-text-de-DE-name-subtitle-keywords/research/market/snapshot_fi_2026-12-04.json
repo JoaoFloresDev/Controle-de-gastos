@@ -1,0 +1,251 @@
+{
+  "generator": "market_intel.py",
+  "country": "fi",
+  "date": "2026-12-04",
+  "pulled_at": "2026-12-04T17:54:46+00:00",
+  "apps": [
+    {
+      "id": "1212024409",
+      "state": "ok",
+      "name": "Monefy: Money Tracker",
+      "subtitle": "Budget & Finance Management",
+      "subtitle_state": "ok",
+      "version": "1.11.4",
+      "released": "2026-12-04T05:33:03Z",
+      "ratingCount": 218,
+      "averageRating": 4.30734,
+      "screenshotUrls": [
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple113/v4/ba/b8/15/bab815e4-530e-626f-63a1-9691f5a8fbcf/pr_source.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple123/v4/56/41/06/56410667-93d5-6eed-8245-5abb4edb2a24/pr_source.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple123/v4/3f/0e/f8/3f0ef811-5c93-cb95-90f0-cba97fd5f827/pr_source.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple123/v4/85/a7/4e/85a74ebe-c812-3ece-caa9-bf098a1b5709/pr_source.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple123/v4/37/f5/c7/37f5c7eb-d729-2b51-b398-3fc3e3e826ef/pr_source.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple113/v4/b0/3e/c6/b03ec6ad-d2a5-44f1-54dd-713cfa07f4a7/pr_source.png/392x696bb.png"
+      ],
+      "developer": "Reflective Technologies ApS",
+      "genre": "Finance"
+    },
+    {
+      "id": "1584657093",
+      "state": "ok",
+      "name": "Budget: expense tracker, money",
+      "subtitle": "Track, save, organize finances",
+      "subtitle_state": "ok",
+      "version": "0.14.1",
+      "released": "2026-07-17T18:55:20Z",
+      "ratingCount": 49,
+      "averageRating": 4.93878,
+      "screenshotUrls": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e4/ef/ff/e4efff8b-56c9-8262-9a86-87c52163e3a5/Banner_1.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f0/89/1d/f0891da0-b1ee-adfe-8eda-54bf0dc81cd7/Banner_2.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/52/d0/8b/52d08b80-8455-b81a-6947-70dfb08a8f14/Banner_3.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/0b/14/71/0b147117-ab7d-471d-3292-7b5404358ba6/Banner_4.png/392x696bb.png"
+      ],
+      "developer": "Orange Dog",
+      "genre": "Finance"
+    },
+    {
+      "id": "1621020173",
+      "state": "ok",
+      "name": "Budget Planner App - Fleur",
+      "subtitle": "Money Finance & Bills Tracker",
+      "subtitle_state": "ok",
+      "version": "3.1.8",
+      "released": "2026-12-02T13:11:30Z",
+      "ratingCount": 229,
+      "averageRating": 4.85153,
+      "screenshotUrls": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ec/a3/95/eca39559-4488-495d-5c1b-6f7ac9b9e098/1.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/06/c6/10/06c6104a-19bb-fd5d-80ed-b2d73c05e29e/2.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d5/57/c8/d557c8a0-9ee7-88eb-17c8-072abc363fc2/5.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/bd/36/ee/bd36ee6a-0724-4ee5-b23e-07994569b3a9/3.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e6/0d/8e/e60d8eee-e490-0b08-55ea-cd9528295323/4.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/7a/ec/42/7aec4216-baeb-6c84-be80-632ca4ba1f4c/7.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f2/b5/46/f2b546db-f1f0-9d7d-d78e-0c094c3d604e/6.png/320x480bb.jpg"
+      ],
+      "developer": "Akash Jain",
+      "genre": "Finance"
+    },
+    {
+      "id": "1642319032",
+      "state": "ok",
+      "name": "RULEIT - Your Budget App",
+      "subtitle": "Budget with the 50/30/20 rule",
+      "subtitle_state": "ok",
+      "version": "1.1.2",
+      "released": "2024-03-18T17:13:54Z",
+      "ratingCount": 7,
+      "averageRating": 4.71429,
+      "screenshotUrls": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource122/v4/1f/54/3a/1f543a2f-1fbc-0b66-ea13-a70cb6a2b0ea/cb4e894e-3fc4-497d-b82b-01b2c7aa0bfe_RULEIT_Promo_1.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource112/v4/b5/56/03/b55603bb-f583-aa22-32f8-af33be40e239/62ec33f5-484e-465f-8cf2-e4a57e2ead82_RULEIT_Promo_2.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource112/v4/07/a6/bf/07a6bf58-19a9-6a5f-944e-9dee1abad4d4/50c8a19c-cd7b-4317-b1c7-ae0698eb64e4_RULEIT_Promo_3.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource112/v4/29/87/02/2987025f-8525-ce14-e408-2f618701173c/878b3dca-2c0c-48b1-a14a-d3c2ea3ac75e_RULEIT_Promo_4.png/392x696bb.png"
+      ],
+      "developer": "Mikko Jokinen",
+      "genre": "Finance"
+    },
+    {
+      "id": "586683407",
+      "state": "ok",
+      "name": "Microsoft Excel",
+      "subtitle": "Organize Your Data and Budget",
+      "subtitle_state": "ok",
+      "version": "2.116.2",
+      "released": "2026-11-30T05:17:32Z",
+      "ratingCount": 8478,
+      "averageRating": 4.3088,
+      "screenshotUrls": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/3b/83/9a/3b839af3-068c-79d2-d064-c5e98688308a/iOS_AS_iPhone_6.5_Value_1.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d8/ca/84/d8ca843a-954b-9c13-d935-ad9600228265/iOS_AS_iPhone_6.5_Value_2.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/4b/b2/f7/4bb2f777-8933-f828-ae6a-b97698a9a784/iOS_AS_iPhone_6.5_Value_3.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/88/59/42/8859426c-cf78-4dbf-e78d-a4ba46c81548/iOS_AS_iPhone_6.5_Value_4.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/eb/37/96/eb3796a6-7587-846e-4ee7-c5e30bf8a0d2/iOS_AS_iPhone_6.5_Value_5.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/cb/e5/f1/cbe5f1c5-92dc-8999-6560-478f7ddac859/iOS_AS_iPhone_6.5_Value_6.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/eb/95/68/eb9568fd-3c2a-dd90-758a-083e1e24e974/iOS_AS_iPhone_6.5_Value_7.png/320x480bb.jpg"
+      ],
+      "developer": "Microsoft Corporation",
+      "genre": "Productivity"
+    },
+    {
+      "id": "635861140",
+      "state": "ok",
+      "name": "Money Tracker: Spendee",
+      "subtitle": "Finance & Money Dashboard",
+      "subtitle_state": "ok",
+      "version": "6.0.14",
+      "released": "2026-11-22T12:32:01Z",
+      "ratingCount": 298,
+      "averageRating": 4.28188,
+      "screenshotUrls": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e7/c2/da/e7c2da3b-c484-3531-f6af-a8b67912efc6/66db33bb-191d-41e6-bc04-3c814990e71e_2208_iOS_App_Store_Screenshots_1_Copy_7.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/cc/24/f6/cc24f6c7-f3bb-4f0a-eb86-9c43be16bfa3/be40356c-7f4d-4d81-9390-043f097ffbc9_2208_iOS_App_Store_Screenshots_1_Copy_8.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/84/9e/93/849e93d0-a835-b003-5071-2714b2b152f3/d1e631be-f53c-4428-87c8-1343e895d983_2208_iOS_App_Store_Screenshots_1_Copy_9.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/19/e8/55/19e85526-4939-6b66-78a6-e88d371aed77/7b699b2c-c00e-4b4f-ae14-2cf4469d95cd_2208_iOS_App_Store_Screenshots_1_Copy_10.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/6e/df/70/6edf707b-4d32-6e8d-390b-b3d6ce7c4f71/ab723ce2-cb3b-43e3-8fe7-07596c83fc9f_2208_iOS_App_Store_Screenshots_1_Copy_11.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/6c/19/7a/6c197ac9-ec7c-abf3-17a3-35eae98a4a20/439d9fcc-4a6a-48cf-be2d-7850988bc568_2208_iOS_App_Store_Screenshots_1_Copy_12.png/392x696bb.png"
+      ],
+      "developer": "Cleevio s.r.o.",
+      "genre": "Finance"
+    },
+    {
+      "id": "6448874070",
+      "state": "ok",
+      "name": "BudgetPad - Savings Goals",
+      "subtitle": "Help save money + tracker",
+      "subtitle_state": "ok",
+      "version": "3.3.0",
+      "released": "2026-06-08T19:12:20Z",
+      "ratingCount": 0,
+      "averageRating": 0,
+      "screenshotUrls": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/2b/43/73/2b4373fb-7ed1-bcb4-7364-4fa41d812c78/iPhone_17_Pro_Max-01ExpectedSavings.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d5/8a/e5/d58ae5a6-cb20-0bec-fffc-1a468cd73d9f/iPhone_17_Pro_Max-02PlanBudget.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a6/b9/75/a6b97502-a96f-3449-c06d-42d8df3c4203/iPhone_17_Pro_Max-03MonthOverview.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/26/e9/09/26e90953-01ef-5f2d-7e16-69afbf34b724/iPhone_17_Pro_Max-04ProjectSummary.png/320x480bb.jpg"
+      ],
+      "developer": "Valentin Totski",
+      "genre": "Finance"
+    },
+    {
+      "id": "6757117665",
+      "state": "ok",
+      "name": "Budjettikoutsi",
+      "subtitle": null,
+      "subtitle_state": "none",
+      "version": "2.7",
+      "released": "2026-10-20T08:00:26Z",
+      "ratingCount": 4,
+      "averageRating": 4.75,
+      "screenshotUrls": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/41/d3/df/41d3df5f-78f0-9b63-d079-fb93e4e63e87/Kuva1_App_store__U00281_U0029.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/06/2e/8d/062e8d13-c2bb-b820-1f8a-6ba676062fa2/Kuva2_App_store.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/8e/59/da/8e59daab-e511-b26d-dca3-c335386ca934/Kuva3_App_store.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b2/be/de/b2bede72-3ba9-a65c-126d-150f23560224/Kuva4_App_store.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/50/cd/96/50cd96b9-1f43-37e5-4df9-a6aa13629a9b/Kuva5_App_store.png/320x480bb.jpg"
+      ],
+      "developer": "Budjettikoutsi Oy",
+      "genre": "Finance"
+    },
+    {
+      "id": "6770984755",
+      "state": "ok",
+      "name": "Purso: Budget & Debt Tracker",
+      "subtitle": "No Bank. No Cloud. Offline.",
+      "subtitle_state": "ok",
+      "version": "4.4.3",
+      "released": "2026-11-14T17:09:47Z",
+      "ratingCount": 31,
+      "averageRating": 4.6129,
+      "screenshotUrls": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5c/82/5c/5c825c16-9e91-85f4-01ea-eff2eacd537f/01-TrustLines.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/0f/80/f8/0f80f825-f9ff-6a0c-be93-392dcab65c7d/02-Widgets.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/73/3e/be/733ebed1-2a20-db70-0e83-57f1893c816b/03-Import.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/15/92/6e/15926e81-8ea0-07e5-d2fc-94dec0d1c50e/04-Home.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/16/15/05/16150500-3022-b11d-0094-c372fb44bb8c/05-Budgets.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a9/18/3d/a9183d13-def1-11e9-35ef-251aa4e53723/06-Recurring.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f5/66/14/f5661426-9a63-2513-c36a-016af901e7d1/07-Debts.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/66/39/f3/6639f345-add8-fcfd-97cf-9f3394869c34/08-Reports.png/320x480bb.jpg"
+      ],
+      "developer": "Muhammed Mustafa Demir",
+      "genre": "Finance"
+    },
+    {
+      "id": "936422955",
+      "state": "ok",
+      "name": "Budget Money Planner | Buddy",
+      "subtitle": "Spending Tracker Bills Manager",
+      "subtitle_state": "ok",
+      "version": "13.55",
+      "released": "2026-12-01T07:10:10Z",
+      "ratingCount": 183,
+      "averageRating": 4.49179,
+      "screenshotUrls": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/06/1e/25/061e25de-17f2-caa0-06c1-cab17d06dd38/buddy_appstore_en_01.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e5/2d/1b/e52d1b55-d078-7bc1-e732-aa2c698fab0a/buddy_appstore_en_02.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f3/f0/f3/f3f0f35d-0c0b-50bb-0c44-8ff5682e966e/buddy_appstore_en_03.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/9f/b5/27/9fb5275a-12ec-7814-dcb8-e3f40824c0af/buddy_appstore_en_04.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/44/9e/d4/449ed4b5-c68e-5893-3e8b-182544e5ddc0/buddy_appstore_en_05.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ac/4b/86/ac4b86a0-31b4-fb56-925c-5cfc2955c2ac/buddy_appstore_en_06.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f8/e9/92/f8e99243-82c8-40b9-5748-0aa67e8474ed/buddy_appstore_en_07.png/320x480bb.jpg"
+      ],
+      "developer": "Buddy Budgeting AB",
+      "genre": "Finance"
+    },
+    {
+      "id": "6502218501",
+      "state": "ok",
+      "name": "My Expenses: Personal Finances",
+      "subtitle": "Where's My Money? Easy Control",
+      "subtitle_state": "ok",
+      "version": "45.3.3",
+      "released": "2026-12-03T23:47:04Z",
+      "ratingCount": 1,
+      "averageRating": 5,
+      "screenshotUrls": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/fb/0e/84/fb0e848d-8877-d973-0725-4999a89189b8/01_budget.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/35/f1/39/35f13938-b983-5177-15e2-3d282219d304/02_add.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/64/0e/5a/640e5ad9-a94c-5eda-b16b-ebedb40437d5/03_insights.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d0/27/66/d02766d5-b6bc-c140-8458-2e1c5a5caccf/04_fixed.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/7b/89/ef/7b89efb5-3617-a2e6-6f7c-ff6af21fd5ce/05_export.png/392x696bb.png"
+      ],
+      "developer": "Joao Victor Flores da Costa LTDA",
+      "genre": "Finance"
+    }
+  ],
+  "unreadable": [],
+  "rankings": {
+    "serp:budjetti": [
+      "1621020173",
+      "1584657093",
+      "1212024409",
+      "635861140",
+      "6757117665",
+      "936422955",
+      "1642319032",
+      "6770984755",
+      "6448874070",
+      "586683407"
+    ]
+  }
+}

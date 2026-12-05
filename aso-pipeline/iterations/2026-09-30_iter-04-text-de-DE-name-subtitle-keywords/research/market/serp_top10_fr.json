@@ -1,0 +1,184 @@
+{
+  "budget": {
+    "measured": true,
+    "our_rank": null,
+    "our_rank_state": "absent",
+    "top10": [
+      {
+        "id": "936422955",
+        "name": "Buddy: Budget & Money Planner",
+        "subtitle": "Gerer son argent et dépenses",
+        "ratings": 4329,
+        "avg": 4.7,
+        "rank": 1
+      },
+      {
+        "id": "447040033",
+        "name": "Bankin' - Gérer son budget",
+        "subtitle": "Compte, banque, crédit, budget",
+        "ratings": 92922,
+        "avg": 4.7,
+        "rank": 2
+      },
+      {
+        "id": "1621020173",
+        "name": "Gestion Budget - Fleur",
+        "subtitle": "Gerer son argent et dépenses",
+        "ratings": 1801,
+        "avg": 4.8,
+        "rank": 3
+      },
+      {
+        "id": "1510997753",
+        "name": "Gestion des dépenses et budget",
+        "subtitle": "Gestion des dépenses et budget",
+        "ratings": 6013,
+        "avg": 4.8,
+        "rank": 4
+      },
+      {
+        "id": "440509306",
+        "name": "Linxo - L'app n°1 de budget",
+        "subtitle": "Mes comptes mes dépenses",
+        "ratings": 11519,
+        "avg": 4.4,
+        "rank": 5
+      },
+      {
+        "id": "1525179720",
+        "name": "Budget Planner - Money Gestion",
+        "subtitle": "Gérer son argent et dépenses",
+        "ratings": 300,
+        "avg": 4.7,
+        "rank": 6
+      },
+      {
+        "id": "1664271238",
+        "name": "Budgetiz : Budget & Épargne",
+        "subtitle": "Sortez du découvert facilement",
+        "ratings": 147,
+        "avg": 4.7,
+        "rank": 7
+      },
+      {
+        "id": "1569413444",
+        "name": "Finary : Patrimoine & Budget",
+        "subtitle": "Investissement, budget, crypto",
+        "ratings": 15612,
+        "avg": 4.7,
+        "rank": 8
+      },
+      {
+        "id": "1584657093",
+        "name": "Budget et suivi de dépenses",
+        "subtitle": "Contrôle et gestion",
+        "ratings": 1187,
+        "avg": 4.9,
+        "rank": 9
+      },
+      {
+        "id": "625887028",
+        "name": "Budget & Dépenses - Moneyboard",
+        "subtitle": "Suivi Argent, Comptes & Solde",
+        "ratings": 1998,
+        "avg": 4.6,
+        "rank": 10
+      }
+    ],
+    "pulled_at": "2026-12-04T17:50:13+00:00",
+    "store": "fr",
+    "state": "ok",
+    "attempts": 1
+  },
+  "suivi depenses": {
+    "measured": true,
+    "our_rank": null,
+    "our_rank_state": "absent",
+    "top10": [
+      {
+        "id": "1621020173",
+        "name": "Gestion Budget - Fleur",
+        "subtitle": "Gerer son argent et dépenses",
+        "ratings": 1801,
+        "avg": 4.8,
+        "rank": 1
+      },
+      {
+        "id": "1510997753",
+        "name": "Gestion des dépenses et budget",
+        "subtitle": "Gestion des dépenses et budget",
+        "ratings": 6013,
+        "avg": 4.8,
+        "rank": 2
+      },
+      {
+        "id": "936422955",
+        "name": "Buddy: Budget & Money Planner",
+        "subtitle": "Gerer son argent et dépenses",
+        "ratings": 4329,
+        "avg": 4.7,
+        "rank": 3
+      },
+      {
+        "id": "447040033",
+        "name": "Bankin' - Gérer son budget",
+        "subtitle": "Compte, banque, crédit, budget",
+        "ratings": 92922,
+        "avg": 4.7,
+        "rank": 4
+      },
+      {
+        "id": "1204316311",
+        "name": "Gestion des dépenses",
+        "subtitle": "Enregistrer les dépenses",
+        "ratings": 2287,
+        "avg": 4.4,
+        "rank": 5
+      },
+      {
+        "id": "440509306",
+        "name": "Linxo - L'app n°1 de budget",
+        "subtitle": "Mes comptes mes dépenses",
+        "ratings": 11519,
+        "avg": 4.4,
+        "rank": 6
+      },
+      {
+        "id": "6478205894",
+        "name": "Budget et Suivi de Dépenses.",
+        "subtitle": "Gestion finances personnelles",
+        "ratings": 105,
+        "avg": 4.7,
+        "rank": 7
+      },
+      {
+        "id": "1492055171",
+        "name": "Expenses : Suivi des dépenses",
+        "subtitle": "Factures et abonnements",
+        "ratings": 295,
+        "avg": 4.8,
+        "rank": 8
+      },
+      {
+        "id": "625887028",
+        "name": "Budget & Dépenses - Moneyboard",
+        "subtitle": "Suivi Argent, Comptes & Solde",
+        "ratings": 1998,
+        "avg": 4.6,
+        "rank": 9
+      },
+      {
+        "id": "1584657093",
+        "name": "Budget et suivi de dépenses",
+        "subtitle": "Contrôle et gestion",
+        "ratings": 1187,
+        "avg": 4.9,
+        "rank": 10
+      }
+    ],
+    "pulled_at": "2026-12-04T17:50:14+00:00",
+    "store": "fr",
+    "state": "ok",
+    "attempts": 1
+  }
+}

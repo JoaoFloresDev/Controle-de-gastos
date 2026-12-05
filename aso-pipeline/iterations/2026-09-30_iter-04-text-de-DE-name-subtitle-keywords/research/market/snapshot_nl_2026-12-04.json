@@ -1,0 +1,261 @@
+{
+  "generator": "market_intel.py",
+  "country": "nl",
+  "date": "2026-12-04",
+  "pulled_at": "2026-12-04T17:57:21+00:00",
+  "apps": [
+    {
+      "id": "1118912417",
+      "state": "ok",
+      "name": "Financieel",
+      "subtitle": "Inzicht in kosten en inkomen",
+      "subtitle_state": "ok",
+      "version": "2.2.0",
+      "released": "2026-10-27T13:56:41Z",
+      "ratingCount": 5857,
+      "averageRating": 4.57589,
+      "screenshotUrls": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d5/aa/c6/d5aac6b6-146d-b869-0cee-a989d85a3661/iPhone_17_Pro_Max-01_Overview.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/35/ac/d1/35acd1f1-07d7-d3f5-aac4-1abdb636b9e3/iPhone_17_Pro_Max-02_Expenses.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/06/ba/70/06ba70cc-dafd-2ef9-754f-18629d525e72/iPhone_17_Pro_Max-03_Income.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/db/99/1b/db991b0e-be09-a7ac-8144-da088baa4ff8/iPhone_17_Pro_Max-04_Income_Details.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ec/68/4e/ec684eb2-bc80-7c60-c69c-fdeb41f254bc/iPhone_17_Pro_Max-05_Categories.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a3/e2/c0/a3e2c0e7-46d9-4c16-b88b-5188391ad8e3/iPhone_17_Pro_Max-06_Settings.png/320x480bb.jpg"
+      ],
+      "developer": "Maurice van Breukelen",
+      "genre": "Finance"
+    },
+    {
+      "id": "1249678565",
+      "state": "ok",
+      "name": "MoneyStats - budget & uitgaven",
+      "subtitle": "Beheer inkomsten en uitgaven",
+      "subtitle_state": "ok",
+      "version": "9.28",
+      "released": "2026-11-29T18:36:09Z",
+      "ratingCount": 112,
+      "averageRating": 4.72321,
+      "screenshotUrls": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource124/v4/99/07/bd/9907bd63-e1c5-cb80-a787-b4a731a6b121/e0238e86-1199-42db-953a-8816839bdb27_iPhone8_nl_0.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource114/v4/12/41/50/124150d0-2ee0-f796-d52c-108dd7280bcd/8e7461ec-d468-4a0f-a06d-cbc31d9fa4f4_iPhone8_nl_1.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource124/v4/2f/cf/ee/2fcfee05-cfa0-4d3c-7fef-df8765ae5ad9/3df4c265-00b0-4fda-a7d0-ba1fd3188fc1_iPhone8_nl_2.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource124/v4/d3/f5/ee/d3f5ee3a-3982-7c92-6415-2d859a40d3d0/8aa7c18f-16ba-4ed9-9409-cbb03b95461e_iPhone8_nl_3.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource114/v4/d6/fe/28/d6fe283a-f35c-9e57-f718-c3dce6bf58a9/28523de1-9402-4e2e-808d-da73fac05bbd_iPhone8_nl_4.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource114/v4/1d/34/e3/1d34e34c-8bf3-cb78-1815-30af2b7e2aea/94dfef25-1299-4791-b24a-898eb15f1aa2_iPhone8_nl_5.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource124/v4/15/55/72/15557206-9659-e772-0c70-90c0d4709afa/f198ff14-fe1d-4342-aac3-914ac0861472_iPhone8_nl_6.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource114/v4/74/9d/23/749d2315-97f5-90d9-30d8-eb8a49350a7a/57090883-241d-434f-a4f0-5db1735ca4a6_iPhone8_nl_7.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource124/v4/90/a9/ad/90a9ad83-dbbd-f804-9aee-1de8c7b6d754/8880fbe9-2b10-435f-90b5-549826d87855_iPhone8_nl_8.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource114/v4/7b/b1/3e/7bb13ed1-aadb-4a81-d0c7-93c24039fd81/a6c5400f-6e41-4032-ab71-728ebf32ce27_iPhone8_nl_9.png/392x696bb.png"
+      ],
+      "developer": "Tom Tennstedt",
+      "genre": "Finance"
+    },
+    {
+      "id": "1320730220",
+      "state": "ok",
+      "name": "Huishoudboekje - Budgetbeheer",
+      "subtitle": "Budgetplanner & uitgavenbeheer",
+      "subtitle_state": "ok",
+      "version": "6.0.0",
+      "released": "2026-12-01T01:31:32Z",
+      "ratingCount": 27,
+      "averageRating": 4.66667,
+      "screenshotUrls": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/47/83/1f/47831f77-e87b-851c-4255-14741143a901/01_APP_IPHONE_65_1.jpeg/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/fd/92/49/fd924962-abd3-df86-4e94-c5b81a224811/02_APP_IPHONE_65_2.jpeg/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f4/8a/26/f48a2670-041e-b81b-ce52-57a602d1e2d6/03_APP_IPHONE_65_3.jpeg/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/6b/54/d2/6b54d225-71e9-6f86-46e8-afa1e4a1ceee/04_APP_IPHONE_65_4.jpeg/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/cc/c1/e3/ccc1e363-d6ce-33e6-1587-82eaa4340d31/05_APP_IPHONE_65_5.jpeg/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/42/0d/7c/420d7cd9-dfad-cfe3-f268-4132ef92669e/06_APP_IPHONE_65_6.jpeg/320x480bb.jpg"
+      ],
+      "developer": "Komorebi Inc.",
+      "genre": "Finance"
+    },
+    {
+      "id": "1417253858",
+      "state": "ok",
+      "name": "WAKOSTA?!",
+      "subtitle": "Budgetcontrole",
+      "subtitle_state": "ok",
+      "version": "2.8.2",
+      "released": "2026-10-17T14:06:47Z",
+      "ratingCount": 1,
+      "averageRating": 5,
+      "screenshotUrls": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/8d/80/f8/8d80f8af-7cc4-ba51-588f-375a8b3e461c/d3a8c89f-e608-4057-8b1e-ec98e6d442fc_ios-5.5inch-01-home-empty.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ef/60/11/ef601149-e450-243e-bfa7-22325ade7d5a/768c1691-de9d-4eb0-9095-37d7ce72dbd3_ios-5.5inch-02-home-list-transactions.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/4e/c3/21/4ec321fc-d69b-958f-a68f-442a989b967f/c5bd2701-89b4-4ae6-95d6-7b21a5681f1f_ios-5.5inch-03-add-transaction.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/82/28/a8/8228a813-948d-06d3-f107-b0427a7dd4cc/9ab6c549-82aa-48da-8d67-900c6b1ab0ba_ios-5.5inch-04-category-choice.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/0f/9a/44/0f9a4430-12b2-0f2e-cb5d-b2c2e9c13294/622dc32b-a393-40e5-880e-b63a6fd83d5d_ios-5.5inch-05-frequency-choice.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/28/bb/39/28bb39bb-c7b4-6d4f-180b-6087fd8fc808/1d5cbf00-9314-4b2e-91fb-42ca3280fd06_ios-5.5inch-06-summary-expenses.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e2/e7/5e/e2e75e9a-e812-19b1-dee9-8651f71529d5/f3b224ea-d0ec-4a81-b4ec-09aac07cc3c6_ios-5.5inch-07-piggy-banks-empty.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/0c/56/4e/0c564e34-7839-6c85-706b-5592888738dd/d1da4606-7c38-4864-8f95-4bfc98fbf975_ios-5.5inch-08-piggy-bank-create.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/91/ae/22/91ae2206-30b0-eb79-ec42-6d3f9dc8a29e/280e330a-a2d7-46a3-9f9b-8edc9cede136_ios-5.5inch-09-piggy-banks-overview.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/6c/13/ad/6c13adeb-e3cc-f8c8-5dd2-00fe93f1a1eb/9eee1240-43cb-48b2-bf7b-9c352a3af734_ios-5.5inch-10-piggy-bank-detail.png/392x696bb.png"
+      ],
+      "developer": "BudgetInZicht",
+      "genre": "Finance"
+    },
+    {
+      "id": "1438647102",
+      "state": "ok",
+      "name": "Dyme: Budget, Geld & Kasboek",
+      "subtitle": "Uitgaven, Grip, Cash & Sparen",
+      "subtitle_state": "ok",
+      "version": "18.1.3",
+      "released": "2026-11-28T20:15:01Z",
+      "ratingCount": 11329,
+      "averageRating": 4.65592,
+      "screenshotUrls": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5b/81/4f/5b814f06-9386-faf2-f478-2fefe25688ee/7341ff9f-fda4-4cfc-b638-2b4df043fa5b_iPhone_5.5__-_Home.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e3/35/a0/e335a09e-cb71-0122-ae33-e08a05a5eb0c/iPhone_5.5_2__U0028NL_U0029.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b0/3e/d7/b03ed717-ff2d-e29a-b1cd-c067aba2fb34/0e58b7f9-2d7b-46d4-a588-644fad806174_iPhone_5.5__-_Expenses.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/bf/fb/64/bffb642d-2ac0-6678-0b0d-fad97666b63b/6c289c36-3e8a-47a1-bd5d-8df6a4d102ab_iPhone_5.5_4__U0028NL_U0029.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/17/29/f1/1729f15a-d60b-e5cf-8f25-9d800300ac77/5087e813-cb07-4b16-975c-e72a53a62fd1_iPhone_5.5_5__U0028NL_U0029.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e9/de/b0/e9deb0a1-36bb-2241-82b3-19b5023294f9/dac75ef1-46ec-477c-bef1-be639a180b66_iPhone_5.5__-_Budgets.png/392x696bb.png"
+      ],
+      "developer": "Dyme B.V.",
+      "genre": "Finance"
+    },
+    {
+      "id": "1492055171",
+      "state": "ok",
+      "name": "Expenses: Uitgaven bijhouden",
+      "subtitle": "Factuur- en abonnementsapp",
+      "subtitle_state": "ok",
+      "version": "4.1.12",
+      "released": "2026-11-21T21:52:28Z",
+      "ratingCount": 62,
+      "averageRating": 4.56452,
+      "screenshotUrls": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ad/7f/e6/ad7fe614-8054-38c1-e317-dcd5ed68d954/Dutch__U0028Netherlands_U0029__U005bnl-NL_U005d_-_iPhone_-_6.9_U0022_Display_-_1.jpeg/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ab/4e/9b/ab4e9b88-b1f2-3dce-adb9-4d524bc392e5/Dutch__U0028Netherlands_U0029__U005bnl-NL_U005d_-_iPhone_-_6.9_U0022_Display_-_2.jpeg/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/66/33/b8/6633b8cd-5ef3-d022-d383-8ea32f1ece44/Dutch__U0028Netherlands_U0029__U005bnl-NL_U005d_-_iPhone_-_6.9_U0022_Display_-_3.jpeg/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e9/c1/2e/e9c12e34-8f23-1985-95c3-ccd5330a4a20/Dutch__U0028Netherlands_U0029__U005bnl-NL_U005d_-_iPhone_-_6.9_U0022_Display_-_4.jpeg/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/44/f8/1c/44f81c4f-0859-c18e-e7fc-7eb44b53cf78/Dutch__U0028Netherlands_U0029__U005bnl-NL_U005d_-_iPhone_-_6.9_U0022_Display_-_5.jpeg/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/64/c1/e8/64c1e82d-b5fa-4b85-bdcf-1fb24df97329/Dutch__U0028Netherlands_U0029__U005bnl-NL_U005d_-_iPhone_-_6.9_U0022_Display_-_6.jpeg/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/bb/5c/34/bb5c34a0-ad03-0fce-15c2-8df93a0dfd87/Dutch__U0028Netherlands_U0029__U005bnl-NL_U005d_-_iPhone_-_6.9_U0022_Display_-_7.jpeg/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/53/00/9a/53009acd-7ffa-db4f-b75e-8686a628442b/Dutch__U0028Netherlands_U0029__U005bnl-NL_U005d_-_iPhone_-_6.9_U0022_Display_-_8.jpeg/320x480bb.jpg"
+      ],
+      "developer": "BLUE COMET LABS LLC",
+      "genre": "Finance"
+    },
+    {
+      "id": "1510997753",
+      "state": "ok",
+      "name": "Uitgaven bijhouden, budget",
+      "subtitle": "Uitgaven bijhouden, budget",
+      "subtitle_state": "ok",
+      "version": "1.16.0",
+      "released": "2026-11-11T23:29:35Z",
+      "ratingCount": 517,
+      "averageRating": 4.81818,
+      "screenshotUrls": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource114/v4/b2/31/be/b231becc-e85a-382e-8bc2-409b6abaae7a/ec3a2fb2-a907-460e-ba91-ab7f7602a9a2_Screen_1242x2208px_IPhone8_01_NL.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource114/v4/64/8f/a9/648fa9fe-0ff8-87d8-9b5f-987f07ff03a4/88f18e85-d82d-4d2a-ba27-672abd36c169_Screen_1242x2208px_IPhone8_02_NL.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource124/v4/46/53/95/46539569-ae73-048d-59ef-f2b902030e1d/ff497b09-df67-4b2c-bda1-3b755fdc74f4_Screen_1242x2208px_IPhone8_03_NL.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource114/v4/80/03/0c/80030c63-d6ac-f394-31bd-68a54b2ec297/cf9d2fbd-5676-4181-b3ae-78eda31613f5_Screen_1242x2208px_IPhone8_04_NL.png/392x696bb.png"
+      ],
+      "developer": "Orange Dog",
+      "genre": "Finance"
+    },
+    {
+      "id": "1621020173",
+      "state": "ok",
+      "name": "Huishoudboekje & Budget Fleur",
+      "subtitle": "Financien Kasboek, Geld Sparen",
+      "subtitle_state": "ok",
+      "version": "3.1.8",
+      "released": "2026-12-02T13:11:30Z",
+      "ratingCount": 619,
+      "averageRating": 4.68821,
+      "screenshotUrls": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/64/04/fc/6404fc88-a137-b723-0142-3cca21500d9e/1.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/10/14/cd/1014cdac-939c-8010-bc1c-e57f821a5058/2.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c5/2e/e7/c52ee7bc-c5d5-0195-8333-9f8be4cf2184/5.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/38/56/ed/3856ed84-fa7f-4ab8-3b63-ca815487356b/3.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/1a/05/13/1a051349-4a1b-321c-1c2c-6ccf93a93da2/4.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/18/1b/28/181b2844-1568-7e07-8429-8dbb37e1fc0f/7.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/03/94/bc/0394bcc0-98d8-b9fb-44aa-e756599f3567/6.png/320x480bb.jpg"
+      ],
+      "developer": "Akash Jain",
+      "genre": "Finance"
+    },
+    {
+      "id": "6444122615",
+      "state": "ok",
+      "name": "Geldmanager:Uitgaven bijhouden",
+      "subtitle": "onkosten tracker, budget",
+      "subtitle_state": "ok",
+      "version": "1.1.52",
+      "released": "2026-11-26T16:51:23Z",
+      "ratingCount": 47,
+      "averageRating": 4.82979,
+      "screenshotUrls": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource113/v4/90/38/eb/9038ebe8-db46-11f3-a726-a1c145b5f64d/7c754f5a-c877-40b7-9757-ca0ebf589d74_1.jpg/392x696bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource113/v4/05/f6/13/05f61338-3685-6ce0-6eed-99937c127caa/df534498-496a-445e-aea6-23c5a771ae2a_2.jpg/392x696bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource123/v4/13/c4/cf/13c4cfb6-023c-47d2-3db4-b7e61c46008d/f73254a0-f7b4-4811-bb7d-30c8d816511b_3.jpg/392x696bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource113/v4/67/7a/b5/677ab5c3-a928-08d6-6ca3-96de7d938bfb/0803e172-40df-440b-841b-cb6a915aea1d_4.jpg/392x696bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource123/v4/51/fc/a8/51fca87e-4c4c-6a93-d521-eeabca4ef6b8/a3011be2-79ed-4a04-a337-4601524bcf46_5.jpg/392x696bb.jpg"
+      ],
+      "developer": "奎 郑",
+      "genre": "Finance"
+    },
+    {
+      "id": "900890647",
+      "state": "ok",
+      "name": "Budget en Uitgaven: Money Flow",
+      "subtitle": "Kostenbeheer, Financiën, Geld",
+      "subtitle_state": "ok",
+      "version": "1.47.2",
+      "released": "2026-11-21T00:06:05Z",
+      "ratingCount": 22,
+      "averageRating": 4.81818,
+      "screenshotUrls": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e2/f0/07/e2f00735-b7f5-a3b7-573e-d4012bd44975/1.jpg/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/9d/87/d6/9d87d6c0-6cbb-6b78-4ed9-201abe426af4/2.jpg/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f9/d5/05/f9d50542-ab6e-9d8e-56d6-b72c2742eb0b/3.jpg/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/65/f0/ba/65f0bade-297b-ee30-3c52-ed91dbd8b3af/4.jpg/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/69/b4/d1/69b4d194-a193-8a48-f807-242bd29a6b5e/5.jpg/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/14/fc/1a/14fc1a8a-995c-11c0-abd4-84cf69360e29/6.jpg/320x480bb.jpg"
+      ],
+      "developer": "Hermann Wagenleitner",
+      "genre": "Finance"
+    },
+    {
+      "id": "6502218501",
+      "state": "ok",
+      "name": "Mijn Uitgaven: Budgetbeheer",
+      "subtitle": "Snel geld & budget bijhouden",
+      "subtitle_state": "ok",
+      "version": "45.3.3",
+      "released": "2026-12-03T23:47:04Z",
+      "ratingCount": 0,
+      "averageRating": 0,
+      "screenshotUrls": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/2a/9d/05/2a9d05ef-b019-487a-7f59-fa0bee1745f3/01_budget.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f3/2b/77/f32b7777-93c0-c655-83dd-d4e9d824ae24/02_add.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/30/bd/15/30bd1559-c47a-752c-aa7e-554039d12587/03_insights.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/0d/c6/21/0dc62144-1f6f-5467-349e-0e36c59ae4b1/04_fixed.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b8/fa/70/b8fa70c4-8261-f307-0421-227697828883/05_export.png/320x480bb.jpg"
+      ],
+      "developer": "Joao Victor Flores da Costa LTDA",
+      "genre": "Finance"
+    }
+  ],
+  "unreadable": [],
+  "rankings": {
+    "serp:uitgaven": [
+      "1438647102",
+      "1621020173",
+      "1118912417",
+      "1510997753",
+      "6444122615",
+      "1417253858",
+      "900890647",
+      "1249678565",
+      "1320730220",
+      "1492055171"
+    ]
+  }
+}

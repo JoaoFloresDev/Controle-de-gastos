@@ -1,0 +1,253 @@
+{
+  "generator": "market_intel.py",
+  "country": "no",
+  "date": "2026-12-04",
+  "pulled_at": "2026-12-04T17:57:38+00:00",
+  "apps": [
+    {
+      "id": "1212024409",
+      "state": "ok",
+      "name": "Monefy: Money Tracker",
+      "subtitle": "Budget & Finance Management",
+      "subtitle_state": "ok",
+      "version": "1.11.4",
+      "released": "2026-12-04T05:33:03Z",
+      "ratingCount": 301,
+      "averageRating": 4.50166,
+      "screenshotUrls": [
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple113/v4/ba/b8/15/bab815e4-530e-626f-63a1-9691f5a8fbcf/pr_source.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple123/v4/56/41/06/56410667-93d5-6eed-8245-5abb4edb2a24/pr_source.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple123/v4/3f/0e/f8/3f0ef811-5c93-cb95-90f0-cba97fd5f827/pr_source.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple123/v4/85/a7/4e/85a74ebe-c812-3ece-caa9-bf098a1b5709/pr_source.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple123/v4/37/f5/c7/37f5c7eb-d729-2b51-b398-3fc3e3e826ef/pr_source.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple113/v4/b0/3e/c6/b03ec6ad-d2a5-44f1-54dd-713cfa07f4a7/pr_source.png/392x696bb.png"
+      ],
+      "developer": "Reflective Technologies ApS",
+      "genre": "Finance"
+    },
+    {
+      "id": "1562877905",
+      "state": "ok",
+      "name": "Budget App: Expense Tracker+",
+      "subtitle": "Money Manager & Bill Planner",
+      "subtitle_state": "ok",
+      "version": "4.3",
+      "released": "2026-06-10T19:07:53Z",
+      "ratingCount": 24,
+      "averageRating": 4.08333,
+      "screenshotUrls": [
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/4d/02/a0/4d02a0bf-98a5-1980-17b5-381d933684d9/52b6a7c5-dc76-4c5d-889b-3f484c2fc87c_1242x2208bb-24.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d9/47/9f/d9479f64-c4a2-e5d8-2a2c-253008e34f89/1eac7464-13a1-4949-8494-4ef11ba57e01_1242x2208bb-24_copy_2.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/19/f2/01/19f201db-bc09-0d82-2bd8-6f47be8b2198/132a52b5-3d4d-41c5-a2ac-6715895e61f8_1242x2208bb-24_copy.png/392x696bb.png"
+      ],
+      "developer": "WALABOK LLC",
+      "genre": "Finance"
+    },
+    {
+      "id": "1602750979",
+      "state": "ok",
+      "name": "Budget Planner – Cirka",
+      "subtitle": "Track Bills, Loans & Savings",
+      "subtitle_state": "ok",
+      "version": "2.13.1",
+      "released": "2026-11-07T22:22:24Z",
+      "ratingCount": 12,
+      "averageRating": 3.83333,
+      "screenshotUrls": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/57/97/66/57976695-a589-63e1-fffe-4cb7431f98fd/8513e149-8e08-4cab-a69f-f007e2248af5_Screen_6.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d5/a8/b5/d5a8b58e-dfc4-2137-2079-b43e8673bde9/a060a054-336b-4af2-98ef-b94e6a1db491_Screen_1.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/8e/62/54/8e6254be-651b-4e84-1123-2656769b44b2/Screen_5.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/35/c2/4e/35c24e73-83ab-5ebf-d656-a5ef29fc6fe1/fdc6c89f-5c57-4cf6-964d-8bb701134bb3_Screen_3.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/04/35/c5/0435c525-5333-f4a9-01d0-1e830729fcd1/7cfdef4c-e38d-4fd5-9b5c-311027fbc01d_Screen_7.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/20/dc/51/20dc5162-0e9e-88b9-8bb0-73affcd085c2/44a15e02-90c4-44e5-bae9-59f61c1716d3_Screen_4.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b8/6d/97/b86d97ee-79a5-9aef-270e-7ccc2bcf440c/82878826-4c8c-4db9-a9b8-6504e65f00ab_Screen_9.png/392x696bb.png"
+      ],
+      "developer": "Soren Clausen",
+      "genre": "Finance"
+    },
+    {
+      "id": "1621020173",
+      "state": "ok",
+      "name": "Budget Planner App - Fleur",
+      "subtitle": "Money Finance & Bills Tracker",
+      "subtitle_state": "ok",
+      "version": "3.1.8",
+      "released": "2026-12-02T13:11:30Z",
+      "ratingCount": 137,
+      "averageRating": 4.66423,
+      "screenshotUrls": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ec/a3/95/eca39559-4488-495d-5c1b-6f7ac9b9e098/1.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/06/c6/10/06c6104a-19bb-fd5d-80ed-b2d73c05e29e/2.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d5/57/c8/d557c8a0-9ee7-88eb-17c8-072abc363fc2/5.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/bd/36/ee/bd36ee6a-0724-4ee5-b23e-07994569b3a9/3.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e6/0d/8e/e60d8eee-e490-0b08-55ea-cd9528295323/4.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/7a/ec/42/7aec4216-baeb-6c84-be80-632ca4ba1f4c/7.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f2/b5/46/f2b546db-f1f0-9d7d-d78e-0c094c3d604e/6.png/320x480bb.jpg"
+      ],
+      "developer": "Akash Jain",
+      "genre": "Finance"
+    },
+    {
+      "id": "1639140748",
+      "state": "ok",
+      "name": "Balance: Budgeting made easy",
+      "subtitle": "Find economic balance",
+      "subtitle_state": "ok",
+      "version": "4.1.0",
+      "released": "2026-01-12T15:02:51Z",
+      "ratingCount": 40,
+      "averageRating": 4.45,
+      "screenshotUrls": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ab/61/10/ab6110af-0514-cb17-6dc8-f2db33d67169/Screenshot_1.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/12/07/30/12073029-fd41-aa9d-455b-b99b2234e626/Screenshot_2.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b7/74/c3/b774c304-165f-234e-8479-a4be551356dd/Screenshot_3.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/7e/65/31/7e653176-b8c2-c22e-4cba-e9325ba833a3/Screenshot_4.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/26/8d/1a/268d1a5e-0b5e-2921-41f4-940863c12fd2/Screenshot_5.png/320x480bb.jpg"
+      ],
+      "developer": "Markus Jahnsrud",
+      "genre": "Finance"
+    },
+    {
+      "id": "361304891",
+      "state": "ok",
+      "name": "Numbers: Make Spreadsheets",
+      "subtitle": "Plan, organise and visualise",
+      "subtitle_state": "ok",
+      "version": "16.0",
+      "released": "2026-11-18T17:01:21Z",
+      "ratingCount": 2367,
+      "averageRating": 4.45796,
+      "screenshotUrls": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c6/93/b6/c693b602-bd4c-0c77-7a85-0f0476655f7e/01_Numbers.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b7/6a/36/b76a367a-d7b6-2b05-f14c-ff4badc4ed00/02_Numbers.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/5b/e8/11/5be8115f-d977-222c-453e-243ea2eb89dd/03_Numbers.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/9e/31/71/9e317106-b4b5-4db4-716f-16b954cf477f/04_Numbers.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/31/7e/63/317e6340-c7a6-4d91-1ebc-26bd1e8cf7d6/05_Numbers.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/41/cb/93/41cb938c-bfcd-0e88-b99c-87418523740b/06_Numbers.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e9/41/c9/e941c948-b406-d8de-554a-ee2a45b251bc/07_Numbers.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/51/1b/53/511b533c-38d6-e73c-d9e4-97205363c027/08_Numbers.png/320x480bb.jpg"
+      ],
+      "developer": "Apple",
+      "genre": "Productivity"
+    },
+    {
+      "id": "6749039650",
+      "state": "ok",
+      "name": "Pengefix",
+      "subtitle": null,
+      "subtitle_state": "none",
+      "version": "1.4.4",
+      "released": "2026-11-13T23:01:23Z",
+      "ratingCount": 3,
+      "averageRating": 5,
+      "screenshotUrls": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/24/89/fd/2489fd40-14dc-7cf5-261f-53d1a51962a7/01-hjem.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/77/09/6d/77096de3-8f97-17e9-85dd-8a7bf521f1e6/02-chat.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/61/d0/71/61d071b2-c302-8ff4-ff92-ab0577c2c6d6/03-strom.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/89/88/27/89882765-feb6-253b-b5fd-213b1bab7b7d/04-boliglan.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d0/15/1f/d0151f67-7d62-3166-abdc-85100e33e79b/05-booking.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/38/36/55/383655ba-57da-90f6-abd8-d600ab095d84/06-oppgaver.png/320x480bb.jpg"
+      ],
+      "developer": "Pengefix",
+      "genre": "Finance"
+    },
+    {
+      "id": "6749465250",
+      "state": "ok",
+      "name": "Splitt: Couple Finance",
+      "subtitle": "Shared bills and payday plan",
+      "subtitle_state": "ok",
+      "version": "1.0.7",
+      "released": "2026-11-27T17:06:42Z",
+      "ratingCount": 3,
+      "averageRating": 5,
+      "screenshotUrls": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/6f/9e/c4/6f9ec4f1-130f-6aaf-b1bf-c6a9bf217f08/appstore-v5-1-lonna-1206x2622.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/3f/f7/4e/3ff74ee2-8747-a849-8b08-57e0a4b75401/appstore-v5-2-rad-1206x2622.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/1f/69/fd/1f69fddd-ce37-231d-bf7c-8c0696c78a1b/appstore-v5-3-betaler-1206x2622.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a3/a3/e7/a3a3e7ff-89c2-8869-7f96-8a364fd062fb/appstore-v5-4-skylder-1206x2622.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/cc/b6/6e/ccb66ebf-7aa8-12bd-a2a7-5a327e3ee88d/appstore-v5-5-oversikt-1206x2622.png/320x480bb.jpg"
+      ],
+      "developer": "Joakim Skonseng",
+      "genre": "Finance"
+    },
+    {
+      "id": "6810790736",
+      "state": "ok",
+      "name": "Lomma - Budsjett og sparing",
+      "subtitle": null,
+      "subtitle_state": "none",
+      "version": "1.2.1",
+      "released": "2026-11-05T16:44:35Z",
+      "ratingCount": 8,
+      "averageRating": 5,
+      "screenshotUrls": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/cc/cb/a3/cccba3cc-b7f3-17bc-9583-10e01b3a5be2/Lomma-01.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/44/d3/11/44d31167-ad81-36c2-2440-c9a30c094b52/Lomma-02.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/87/dc/aa/87dcaa5d-3149-f88c-b03a-7c1582bad674/Lomma-03.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/02/24/31/022431e8-fe0b-3dd7-1d2e-2ee26a0d928f/Lomma-04.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/34/8b/16/348b16d2-711b-2baa-b496-2827ac4c4b18/Lomma-05.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/51/11/c5/5111c5ae-7c41-57de-6abb-57efbe15ed1b/Lomma-06.png/320x480bb.jpg"
+      ],
+      "developer": "anne ruud",
+      "genre": "Finance"
+    },
+    {
+      "id": "936422955",
+      "state": "ok",
+      "name": "Budget Money Planner | Buddy",
+      "subtitle": "Spending Tracker Bills Manager",
+      "subtitle_state": "ok",
+      "version": "13.55",
+      "released": "2026-12-01T07:10:10Z",
+      "ratingCount": 891,
+      "averageRating": 4.56117,
+      "screenshotUrls": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/06/1e/25/061e25de-17f2-caa0-06c1-cab17d06dd38/buddy_appstore_en_01.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e5/2d/1b/e52d1b55-d078-7bc1-e732-aa2c698fab0a/buddy_appstore_en_02.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f3/f0/f3/f3f0f35d-0c0b-50bb-0c44-8ff5682e966e/buddy_appstore_en_03.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/9f/b5/27/9fb5275a-12ec-7814-dcb8-e3f40824c0af/buddy_appstore_en_04.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/44/9e/d4/449ed4b5-c68e-5893-3e8b-182544e5ddc0/buddy_appstore_en_05.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ac/4b/86/ac4b86a0-31b4-fb56-925c-5cfc2955c2ac/buddy_appstore_en_06.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f8/e9/92/f8e99243-82c8-40b9-5748-0aa67e8474ed/buddy_appstore_en_07.png/320x480bb.jpg"
+      ],
+      "developer": "Buddy Budgeting AB",
+      "genre": "Finance"
+    },
+    {
+      "id": "6502218501",
+      "state": "ok",
+      "name": "My Expenses: Personal Finances",
+      "subtitle": "Where's My Money? Easy Control",
+      "subtitle_state": "ok",
+      "version": "45.3.3",
+      "released": "2026-12-03T23:47:04Z",
+      "ratingCount": 0,
+      "averageRating": 0,
+      "screenshotUrls": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/fb/0e/84/fb0e848d-8877-d973-0725-4999a89189b8/01_budget.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/35/f1/39/35f13938-b983-5177-15e2-3d282219d304/02_add.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/64/0e/5a/640e5ad9-a94c-5eda-b16b-ebedb40437d5/03_insights.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d0/27/66/d02766d5-b6bc-c140-8458-2e1c5a5caccf/04_fixed.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/7b/89/ef/7b89efb5-3617-a2e6-6f7c-ff6af21fd5ce/05_export.png/392x696bb.png"
+      ],
+      "developer": "Joao Victor Flores da Costa LTDA",
+      "genre": "Finance"
+    }
+  ],
+  "unreadable": [],
+  "rankings": {
+    "serp:budsjett": [
+      "1621020173",
+      "6810790736",
+      "1639140748",
+      "936422955",
+      "1212024409",
+      "1562877905",
+      "361304891",
+      "6749039650",
+      "6749465250",
+      "1602750979"
+    ]
+  }
+}

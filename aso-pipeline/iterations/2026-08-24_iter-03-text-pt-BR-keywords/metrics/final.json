@@ -1,0 +1,48 @@
+{
+  "alvo_antes": 64,
+  "alvo_depois": 45,
+  "RR": 0.703,
+  "IC_low": 0.48,
+  "IC_high": 1.03,
+  "controle_mediana": null,
+  "n_alvo": 45,
+  "alvo_paises": [
+    "BR"
+  ],
+  "outros_antes": 79,
+  "outros_depois": 138,
+  "RR_outros": 1.747,
+  "IC_outros": [
+    1.325,
+    2.303
+  ],
+  "controle_apps": [],
+  "n_controles": 0,
+  "janela": {
+    "antes": [
+      "2026-07-29",
+      "2026-08-27"
+    ],
+    "depois": [
+      "2026-08-28",
+      "2026-09-26"
+    ],
+    "dias_antes": 30,
+    "dias_depois": 30,
+    "completa": true
+  },
+  "metodo": "Sales Report 1* apenas; RR depois/antes por dia; IC 95% poisson; controle = mediana de apps sem release/PPO/texto na janela",
+  "veredito": "não é do texto",
+  "motivo": "alvo RR 0.70 [0.48, 1.03] dentro do ruído; ganho só fora do país-alvo (RR 1.75)",
+  "fonte": "pull_analytics.py",
+  "computed_at": "2026-10-01T15:34:08Z",
+  "controle_tipo": "relaxado (sem release nem texto; PPO ignorado) — só 0 app(s) no estrito",
+  "mode": "standard",
+  "confounders": {
+    "algorithm_changes": {
+      "state": "ok",
+      "events": [],
+      "isolavel": true
+    }
+  }
+}

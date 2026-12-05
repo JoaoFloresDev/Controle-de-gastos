@@ -1,0 +1,457 @@
+{
+  "ausgaben tracker": {
+    "measured": true,
+    "our_rank": null,
+    "our_rank_state": "absent",
+    "top10": [
+      {
+        "id": "1617877213",
+        "name": "Haushaltsbuch Ausgaben Monee",
+        "subtitle": "Für Singles, Paare & Familien",
+        "ratings": 10893,
+        "avg": 4.9,
+        "rank": 1
+      },
+      {
+        "id": "1621020173",
+        "name": "Ausgaben Budget Planner Fleur",
+        "subtitle": "Haushaltsbuch & Finanzplaner",
+        "ratings": 2086,
+        "avg": 4.7,
+        "rank": 2
+      },
+      {
+        "id": "1212024409",
+        "name": "Monefy: Ausgaben Manager",
+        "subtitle": "Haushaltsbuch, Geld & Finanzen",
+        "ratings": 4833,
+        "avg": 4.5,
+        "rank": 3
+      },
+      {
+        "id": "6760183749",
+        "name": "Monthly: Budget Planer",
+        "subtitle": "Haushaltsbuch, Fixkosten, Abos",
+        "ratings": 41,
+        "avg": 4.9,
+        "rank": 4
+      },
+      {
+        "id": "1565109843",
+        "name": "Ausgaben Manager Haushaltsbuch",
+        "subtitle": "Kassenbuch und Buchhaltung",
+        "ratings": 2796,
+        "avg": 4.8,
+        "rank": 5
+      },
+      {
+        "id": "6768290042",
+        "name": "Budget Planner - Bloomly",
+        "subtitle": "Haushaltsbuch ohne Abo",
+        "ratings": 22,
+        "avg": 4.5,
+        "rank": 6
+      },
+      {
+        "id": "6478205894",
+        "name": "Ausgaben Tracker－Haushaltsbuch",
+        "subtitle": "Geld Manager. Finanzplaner App",
+        "ratings": 25,
+        "avg": 4.5,
+        "rank": 7
+      },
+      {
+        "id": "1214803607",
+        "name": "Finanzguru - Konten & Verträge",
+        "subtitle": "Dein digitaler Finanzassistent",
+        "ratings": 129504,
+        "avg": 4.7,
+        "rank": 8
+      },
+      {
+        "id": "1249678565",
+        "name": "Haushaltsbuch MoneyStats",
+        "subtitle": "Budget, Einnahmen & Ausgaben",
+        "ratings": 22643,
+        "avg": 4.4,
+        "rank": 9
+      },
+      {
+        "id": "936422955",
+        "name": "Buddy: Ausgaben Budget Planner",
+        "subtitle": "Expense Tracker & Save Money",
+        "ratings": 2379,
+        "avg": 4.5,
+        "rank": 10
+      }
+    ],
+    "pulled_at": "2026-12-04T17:49:47+00:00",
+    "store": "de",
+    "state": "ok",
+    "attempts": 1
+  },
+  "ausgaben": {
+    "measured": true,
+    "our_rank": 185,
+    "our_rank_state": "astro-pull",
+    "top10": [
+      {
+        "id": "1617877213",
+        "name": "Haushaltsbuch Ausgaben Monee",
+        "subtitle": "Für Singles, Paare & Familien",
+        "ratings": 10893,
+        "avg": 4.9,
+        "rank": 1
+      },
+      {
+        "id": "1621020173",
+        "name": "Ausgaben Budget Planner Fleur",
+        "subtitle": "Haushaltsbuch & Finanzplaner",
+        "ratings": 2086,
+        "avg": 4.7,
+        "rank": 2
+      },
+      {
+        "id": "1565109843",
+        "name": "Ausgaben Manager Haushaltsbuch",
+        "subtitle": "Kassenbuch und Buchhaltung",
+        "ratings": 2796,
+        "avg": 4.8,
+        "rank": 3
+      },
+      {
+        "id": "1212024409",
+        "name": "Monefy: Ausgaben Manager",
+        "subtitle": "Haushaltsbuch, Geld & Finanzen",
+        "ratings": 4833,
+        "avg": 4.5,
+        "rank": 4
+      },
+      {
+        "id": "358228999",
+        "name": "Meine Ausgaben",
+        "subtitle": "Sieh, wohin dein Geld geht",
+        "ratings": 71,
+        "avg": 4.2,
+        "rank": 5
+      },
+      {
+        "id": "1249678565",
+        "name": "Haushaltsbuch MoneyStats",
+        "subtitle": "Budget, Einnahmen & Ausgaben",
+        "ratings": 22643,
+        "avg": 4.4,
+        "rank": 6
+      },
+      {
+        "id": "1320730220",
+        "name": "Haushaltsbuch - Budgetplaner",
+        "subtitle": "Geld sparen mit Budget-Planer",
+        "ratings": 4518,
+        "avg": 4.7,
+        "rank": 7
+      },
+      {
+        "id": "1214803607",
+        "name": "Finanzguru - Konten & Verträge",
+        "subtitle": "Dein digitaler Finanzassistent",
+        "ratings": 129504,
+        "avg": 4.7,
+        "rank": 8
+      },
+      {
+        "id": "6499044750",
+        "name": "Agile Budget: Ausgaben Manager",
+        "subtitle": "Haushaltsbuch planer, Sparen",
+        "ratings": 27,
+        "avg": 5,
+        "rank": 9
+      },
+      {
+        "id": "637370726",
+        "name": "mein Budget -Ausgaben im Griff",
+        "subtitle": null,
+        "ratings": 848,
+        "avg": 4.3,
+        "rank": 10
+      }
+    ],
+    "pulled_at": "2026-12-04T17:49:49+00:00",
+    "store": "de",
+    "state": "ok",
+    "attempts": 1
+  },
+  "budget": {
+    "measured": true,
+    "our_rank": null,
+    "our_rank_state": "absent",
+    "top10": [
+      {
+        "id": "1525179720",
+        "name": "Budget Planner - ausgaben plan",
+        "subtitle": "Ausgaben Manager, Finanzplaner",
+        "ratings": 515,
+        "avg": 4.7,
+        "rank": 1
+      },
+      {
+        "id": "1621020173",
+        "name": "Ausgaben Budget Planner Fleur",
+        "subtitle": "Haushaltsbuch & Finanzplaner",
+        "ratings": 2086,
+        "avg": 4.7,
+        "rank": 2
+      },
+      {
+        "id": "1617877213",
+        "name": "Haushaltsbuch Ausgaben Monee",
+        "subtitle": "Für Singles, Paare & Familien",
+        "ratings": 10893,
+        "avg": 4.9,
+        "rank": 3
+      },
+      {
+        "id": "936422955",
+        "name": "Buddy: Ausgaben Budget Planner",
+        "subtitle": "Expense Tracker & Save Money",
+        "ratings": 2379,
+        "avg": 4.5,
+        "rank": 4
+      },
+      {
+        "id": "1249678565",
+        "name": "Haushaltsbuch MoneyStats",
+        "subtitle": "Budget, Einnahmen & Ausgaben",
+        "ratings": 22643,
+        "avg": 4.4,
+        "rank": 5
+      },
+      {
+        "id": "6460258044",
+        "name": "Budget Bestie",
+        "subtitle": "Budget & Expense Tracker",
+        "ratings": 17,
+        "avg": 3.4,
+        "rank": 6
+      },
+      {
+        "id": "1214803607",
+        "name": "Finanzguru - Konten & Verträge",
+        "subtitle": "Dein digitaler Finanzassistent",
+        "ratings": 129504,
+        "avg": 4.7,
+        "rank": 7
+      },
+      {
+        "id": "637370726",
+        "name": "mein Budget -Ausgaben im Griff",
+        "subtitle": null,
+        "ratings": 848,
+        "avg": 4.3,
+        "rank": 8
+      },
+      {
+        "id": "560481810",
+        "name": "Haushaltsbuch : Money Manager",
+        "subtitle": "20M+DN,Budget&Expense Tracker",
+        "ratings": 9042,
+        "avg": 4.6,
+        "rank": 9
+      },
+      {
+        "id": "488892606",
+        "name": "Mein Haushaltsbuch",
+        "subtitle": "Ein Satz genügt zum Buchen",
+        "ratings": 227,
+        "avg": 4.3,
+        "rank": 10
+      }
+    ],
+    "pulled_at": "2026-12-04T17:49:50+00:00",
+    "store": "de",
+    "state": "ok",
+    "attempts": 1
+  },
+  "finanzen": {
+    "measured": true,
+    "our_rank": null,
+    "our_rank_state": "absent",
+    "top10": [
+      {
+        "id": "1621020173",
+        "name": "Ausgaben Budget Planner Fleur",
+        "subtitle": "Haushaltsbuch & Finanzplaner",
+        "ratings": 2086,
+        "avg": 4.7,
+        "rank": 1
+      },
+      {
+        "id": "1617877213",
+        "name": "Haushaltsbuch Ausgaben Monee",
+        "subtitle": "Für Singles, Paare & Familien",
+        "ratings": 10893,
+        "avg": 4.9,
+        "rank": 2
+      },
+      {
+        "id": "291973577",
+        "name": "Finanzen.net - Börse & Aktien",
+        "subtitle": "Aktienkurse, ETF, Sparpläne",
+        "ratings": 88000,
+        "avg": 4.6,
+        "rank": 3
+      },
+      {
+        "id": "1212024409",
+        "name": "Monefy: Ausgaben Manager",
+        "subtitle": "Haushaltsbuch, Geld & Finanzen",
+        "ratings": 4833,
+        "avg": 4.5,
+        "rank": 4
+      },
+      {
+        "id": "1214803607",
+        "name": "Finanzguru - Konten & Verträge",
+        "subtitle": "Dein digitaler Finanzassistent",
+        "ratings": 129504,
+        "avg": 4.7,
+        "rank": 5
+      },
+      {
+        "id": "1410703839",
+        "name": "Trade Republic: Broker & Bank",
+        "subtitle": "Investieren, zahlen, sparen.",
+        "ratings": 443917,
+        "avg": 4.6,
+        "rank": 6
+      },
+      {
+        "id": "375311971",
+        "name": "Finanzen100 - Börse & Aktien",
+        "subtitle": "Aktien und Börse so einfach.",
+        "ratings": 40772,
+        "avg": 4.5,
+        "rank": 7
+      },
+      {
+        "id": "1249678565",
+        "name": "Haushaltsbuch MoneyStats",
+        "subtitle": "Budget, Einnahmen & Ausgaben",
+        "ratings": 22643,
+        "avg": 4.4,
+        "rank": 8
+      },
+      {
+        "id": "6482296545",
+        "name": "Finanzfluss Copilot",
+        "subtitle": "Portfolio Tracker & Finanzen",
+        "ratings": 3921,
+        "avg": 4.5,
+        "rank": 9
+      },
+      {
+        "id": "560481810",
+        "name": "Haushaltsbuch : Money Manager",
+        "subtitle": "20M+DN,Budget&Expense Tracker",
+        "ratings": 9042,
+        "avg": 4.6,
+        "rank": 10
+      }
+    ],
+    "pulled_at": "2026-12-04T17:49:51+00:00",
+    "store": "de",
+    "state": "ok",
+    "attempts": 1
+  },
+  "haushaltsbuch": {
+    "measured": true,
+    "our_rank": 168,
+    "our_rank_state": "astro-pull",
+    "top10": [
+      {
+        "id": "1617877213",
+        "name": "Haushaltsbuch Ausgaben Monee",
+        "subtitle": "Für Singles, Paare & Familien",
+        "ratings": 10893,
+        "avg": 4.9,
+        "rank": 1
+      },
+      {
+        "id": "1249678565",
+        "name": "Haushaltsbuch MoneyStats",
+        "subtitle": "Budget, Einnahmen & Ausgaben",
+        "ratings": 22643,
+        "avg": 4.4,
+        "rank": 2
+      },
+      {
+        "id": "560481810",
+        "name": "Haushaltsbuch : Money Manager",
+        "subtitle": "20M+DN,Budget&Expense Tracker",
+        "ratings": 9042,
+        "avg": 4.6,
+        "rank": 3
+      },
+      {
+        "id": "1510997753",
+        "name": "Haushaltsbuch, Kosten Mánager",
+        "subtitle": "Haushaltsbuch, Kosten Mánager",
+        "ratings": 2830,
+        "avg": 4.9,
+        "rank": 4
+      },
+      {
+        "id": "6781846083",
+        "name": "Fincend: Haushaltsbuch & Geld",
+        "subtitle": "Ausgaben, Budget & Fixkosten",
+        "ratings": 25,
+        "avg": 4.9,
+        "rank": 5
+      },
+      {
+        "id": "1320730220",
+        "name": "Haushaltsbuch - Budgetplaner",
+        "subtitle": "Geld sparen mit Budget-Planer",
+        "ratings": 4518,
+        "avg": 4.7,
+        "rank": 6
+      },
+      {
+        "id": "1621020173",
+        "name": "Ausgaben Budget Planner Fleur",
+        "subtitle": "Haushaltsbuch & Finanzplaner",
+        "ratings": 2086,
+        "avg": 4.7,
+        "rank": 7
+      },
+      {
+        "id": "465909912",
+        "name": "Haushaltsbuch MoneyControl",
+        "subtitle": "Budget, Ausgaben & Verträge",
+        "ratings": 7003,
+        "avg": 4.6,
+        "rank": 8
+      },
+      {
+        "id": "6795879017",
+        "name": "Haushaltsbuch Saldino",
+        "subtitle": "Ausgaben & Einnahmen, offline",
+        "ratings": 10,
+        "avg": 5,
+        "rank": 9
+      },
+      {
+        "id": "1214803607",
+        "name": "Finanzguru - Konten & Verträge",
+        "subtitle": "Dein digitaler Finanzassistent",
+        "ratings": 129504,
+        "avg": 4.7,
+        "rank": 10
+      }
+    ],
+    "pulled_at": "2026-12-04T17:49:52+00:00",
+    "store": "de",
+    "state": "ok",
+    "attempts": 1
+  }
+}

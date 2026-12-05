@@ -1,0 +1,184 @@
+{
+  "budget": {
+    "measured": true,
+    "our_rank": null,
+    "our_rank_state": "absent",
+    "top10": [
+      {
+        "id": "1525179720",
+        "name": "Budget app - spending tracker",
+        "subtitle": "Budget planner & money tracker",
+        "ratings": 16479,
+        "avg": 4.7,
+        "rank": 1
+      },
+      {
+        "id": "1621020173",
+        "name": "Fleur - Budget Planner App",
+        "subtitle": "Bill Organizer & Money Tracker",
+        "ratings": 13351,
+        "avg": 4.8,
+        "rank": 2
+      },
+      {
+        "id": "1459319842",
+        "name": "Monarch: Budget & Track Money",
+        "subtitle": "Spending, Net Worth, Investing",
+        "ratings": 121350,
+        "avg": 4.9,
+        "rank": 3
+      },
+      {
+        "id": "942571931",
+        "name": "EveryDollar: Budget Management",
+        "subtitle": "Track Income, Bills & Spending",
+        "ratings": 84285,
+        "avg": 4.7,
+        "rank": 4
+      },
+      {
+        "id": "6460258044",
+        "name": "Budget Bestie",
+        "subtitle": "easy envelope based budgeting",
+        "ratings": 3194,
+        "avg": 4.7,
+        "rank": 5
+      },
+      {
+        "id": "1130616675",
+        "name": "Rocket Money - Bills & Budgets",
+        "subtitle": "Subscription & Expense Manager",
+        "ratings": 412962,
+        "avg": 4.5,
+        "rank": 6
+      },
+      {
+        "id": "936422955",
+        "name": "Buddy: Budget Planner App",
+        "subtitle": "Money Tracker & Bill Manager",
+        "ratings": 9695,
+        "avg": 4.7,
+        "rank": 7
+      },
+      {
+        "id": "1010865877",
+        "name": "YNAB: Budget & Money Planner",
+        "subtitle": "Track spending & pay off debt",
+        "ratings": 62387,
+        "avg": 4.8,
+        "rank": 8
+      },
+      {
+        "id": "1447330651",
+        "name": "Copilot: Track & Budget Money",
+        "subtitle": "Spending, investing, net worth",
+        "ratings": 31261,
+        "avg": 4.8,
+        "rank": 9
+      },
+      {
+        "id": "471112395",
+        "name": "Goodbudget Budget Planner",
+        "subtitle": "Money & Expense Tracker",
+        "ratings": 13573,
+        "avg": 4.6,
+        "rank": 10
+      }
+    ],
+    "pulled_at": "2026-12-04T17:50:26+00:00",
+    "store": "us",
+    "state": "ok",
+    "attempts": 1
+  },
+  "expense tracker": {
+    "measured": true,
+    "our_rank": null,
+    "our_rank_state": "absent",
+    "top10": [
+      {
+        "id": "548615579",
+        "name": "Spending Tracker",
+        "subtitle": "Take Control Of Your Money",
+        "ratings": 19574,
+        "avg": 4.8,
+        "rank": 1
+      },
+      {
+        "id": "1525179720",
+        "name": "Budget app - spending tracker",
+        "subtitle": "Budget planner & money tracker",
+        "ratings": 16479,
+        "avg": 4.7,
+        "rank": 2
+      },
+      {
+        "id": "6804068903",
+        "name": "Budget app - GoodMoney",
+        "subtitle": "Budget Planner,Expense Tracker",
+        "ratings": 103,
+        "avg": 4.7,
+        "rank": 3
+      },
+      {
+        "id": "471713959",
+        "name": "Expensify - Travel & Expense",
+        "subtitle": "Track receipts & expenses",
+        "ratings": 158785,
+        "avg": 4.6,
+        "rank": 4
+      },
+      {
+        "id": "1492055171",
+        "name": "Expenses: Spending Tracker",
+        "subtitle": "Bill & Subscription Manager",
+        "ratings": 1856,
+        "avg": 4.8,
+        "rank": 5
+      },
+      {
+        "id": "942571931",
+        "name": "EveryDollar: Budget Management",
+        "subtitle": "Track Income, Bills & Spending",
+        "ratings": 84285,
+        "avg": 4.7,
+        "rank": 6
+      },
+      {
+        "id": "932322041",
+        "name": "Expenses OK - expenses tracker",
+        "subtitle": "Personal finance",
+        "ratings": 5027,
+        "avg": 4.8,
+        "rank": 7
+      },
+      {
+        "id": "560481810",
+        "name": "Money Manager Expense & Budget",
+        "subtitle": "20M+DN,Budget&Expense Tracker",
+        "ratings": 20108,
+        "avg": 4.8,
+        "rank": 8
+      },
+      {
+        "id": "1510760825",
+        "name": "Money+ Cute Expense Tracker",
+        "subtitle": "Simple & No Ad Budget App",
+        "ratings": 4217,
+        "avg": 4.7,
+        "rank": 9
+      },
+      {
+        "id": "1130616675",
+        "name": "Rocket Money - Bills & Budgets",
+        "subtitle": "Subscription & Expense Manager",
+        "ratings": 412962,
+        "avg": 4.5,
+        "rank": 10
+      }
+    ],
+    "pulled_at": "2026-12-04T17:50:45+00:00",
+    "store": "us",
+    "state": "ok",
+    "attempts": 1
+  }
+}

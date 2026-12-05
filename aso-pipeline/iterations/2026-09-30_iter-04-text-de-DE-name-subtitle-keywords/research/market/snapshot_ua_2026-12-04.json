@@ -1,0 +1,262 @@
+{
+  "generator": "market_intel.py",
+  "country": "ua",
+  "date": "2026-12-04",
+  "pulled_at": "2026-12-04T17:59:03+00:00",
+  "apps": [
+    {
+      "id": "1032467659",
+      "state": "ok",
+      "name": "Wallet: Budget & Money Manager",
+      "subtitle": "Personal Expense Tracker",
+      "subtitle_state": "ok",
+      "version": "5.7.7",
+      "released": "2026-11-18T07:41:15Z",
+      "ratingCount": 2480,
+      "averageRating": 4.61653,
+      "screenshotUrls": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/83/9e/1c/839e1c5c-8ccc-4d12-a775-9468b302de53/e5948414-f20d-4568-8fc0-a8be891cd53a_5.5_Iphone6_plus_Img_1.jpg/392x696bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/df/a8/c4/dfa8c428-fdfc-2f24-9ce9-0e55a3dbb70d/24a4ead2-6d64-4097-a8db-5ca3af9cd965_5.5_Iphone6_plus_Img_2.jpg/392x696bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c1/23/0b/c1230ba7-fc2e-9c44-b7f2-41eb90910e03/5.5_Iphone6_plus_Img_3__U00281_U0029.jpg/392x696bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/6a/d4/ce/6ad4ce24-d905-cbb0-82e5-3265cd4459d7/5.5_Iphone6_plus_Img_4.jpg/392x696bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/9b/22/18/9b2218ed-e9ef-5bef-31b1-e15d70f506f2/5ebefd21-da5b-47cc-bd28-0da8a16beec1_5.5_Iphone6_plus_Img_5.jpg/392x696bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e9/67/92/e96792af-bfab-8a0c-d649-c377f768895b/5d455a3e-7592-4586-be2e-267a895e2554_5.5_Iphone6_plus_Img_6.jpg/392x696bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/91/7d/8d/917d8d69-5b5d-df7a-ad92-1e752c3e9600/0c2b1e9d-5574-4b5e-922b-54bc9e08a9e7_5.5_Iphone6_plus_Img_7.jpg/392x696bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/06/8c/1f/068c1f9d-6428-990b-5075-5a048d007061/ebeaf25b-1d27-4a5e-9296-4854017c94a3_5.5_Iphone6_plus_Img_9.jpg/392x696bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e3/6b/57/e36b5760-8f17-5e37-754b-51a3191fcc73/325d413b-fd5e-4546-a4fc-908dd022a0fd_5.5_Iphone6_plus_Img_9-3.jpg/392x696bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/35/7a/b7/357ab74e-5da4-a98c-79fd-43fb30ffa748/649c4b27-abd5-4f33-96d4-d405ae1a08f6_5.5_Iphone6_plus_Img_9-4.jpg/392x696bb.jpg"
+      ],
+      "developer": "BudgetBakers s.r.o.",
+      "genre": "Finance"
+    },
+    {
+      "id": "1510997753",
+      "state": "ok",
+      "name": "Money manager, expense tracker",
+      "subtitle": "Money manager, expense tracker",
+      "subtitle_state": "ok",
+      "version": "1.16.0",
+      "released": "2026-11-11T23:29:35Z",
+      "ratingCount": 18507,
+      "averageRating": 4.9598,
+      "screenshotUrls": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource114/v4/c8/af/0a/c8af0a03-9f70-bd19-ca84-4cfdbedb9ebe/a0fcdb35-7ed3-4060-84ec-483ddb7159ee_Screen_1242x2208px_IPhone8_01_Eng.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource124/v4/86/69/f4/8669f469-5718-c296-d57d-e109da78bf85/585713a0-4bff-4e17-baa4-dc41d7704230_Screen_1242x2208px_IPhone8_02_Eng.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource124/v4/1e/b5/dc/1eb5dca0-e6c4-22fe-454a-909f955319f7/7ece51f6-dbd3-41c0-8793-727971abfec1_Screen_1242x2208px_IPhone8_03_Eng.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource114/v4/f2/c0/9d/f2c09da6-2c12-c581-4ff4-ff282ebd7c71/bfa32a8c-e0fa-4f7c-b36e-44f9086f2b88_Screen_1242x2208px_IPhone8_04_Eng.png/392x696bb.png"
+      ],
+      "developer": "Orange Dog",
+      "genre": "Finance"
+    },
+    {
+      "id": "1584657093",
+      "state": "ok",
+      "name": "Budget: expense tracker, money",
+      "subtitle": "Track, save, organize finances",
+      "subtitle_state": "ok",
+      "version": "0.14.1",
+      "released": "2026-07-17T18:55:20Z",
+      "ratingCount": 1336,
+      "averageRating": 4.97156,
+      "screenshotUrls": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e4/ef/ff/e4efff8b-56c9-8262-9a86-87c52163e3a5/Banner_1.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f0/89/1d/f0891da0-b1ee-adfe-8eda-54bf0dc81cd7/Banner_2.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/52/d0/8b/52d08b80-8455-b81a-6947-70dfb08a8f14/Banner_3.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/0b/14/71/0b147117-ab7d-471d-3292-7b5404358ba6/Banner_4.png/392x696bb.png"
+      ],
+      "developer": "Orange Dog",
+      "genre": "Finance"
+    },
+    {
+      "id": "1593860816",
+      "state": "ok",
+      "name": "Expense tracker & Money flow",
+      "subtitle": "My spending & Budget manager",
+      "subtitle_state": "ok",
+      "version": "2.0.12",
+      "released": "2026-09-08T08:27:47Z",
+      "ratingCount": 4990,
+      "averageRating": 4.70059,
+      "screenshotUrls": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource112/v4/a1/fd/b4/a1fdb4f7-a1ac-33fd-2b1a-782ff3c1dcb6/06f02f5b-7643-492c-8233-bb44a033587b_US_8_1.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/9c/c2/2d/9cc22d9d-972c-55d3-be7e-7d370916694e/02c4d6ab-61b0-4230-a338-45734b28c8bc_US_8_2.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/9e/f3/5d/9ef35dd4-e1ed-e383-24a4-33788a87a96b/b98baaa8-d511-49b9-9e9a-4e8807619f6a_US_8_3.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/db/58/87/db588763-7da0-326f-1d06-10066b62bf52/2ccc1c90-932a-421b-af84-87c7c92b6310_US_8_4.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/c1/c9/3e/c1c93e55-b930-7319-3a27-dfa588b72d7d/3e7602db-9a06-48f8-b5b6-6bb288b3e990_US_8_5.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource112/v4/ae/a5/14/aea51487-2574-7809-b1d6-82b55ad97051/402a05a3-cbc9-4738-83e2-018251a4e823_US_8_6.jpg/392x696bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource122/v4/ab/fe/39/abfe3913-e98f-1a67-ffa3-3ff632c044bb/772c10e8-f8d7-4486-bdb0-6f6bb932ae46_US_8_7.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5f/ef/b9/5fefb92e-2a0d-697c-5153-8ec11a6005e0/cb739de2-a65c-4492-9af3-3759007fef1e_US_8_8.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource112/v4/ef/df/2d/efdf2de9-a0f0-5e79-603c-518c54f90e37/9b4a3333-b3e7-402a-9260-7555d0bce323_US_8_9.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/92/8d/cb/928dcb3f-64fc-897a-7f02-ca6e2564bf49/8de0a22f-2882-4ecb-9588-07469076568d_US_8_8-1.png/392x696bb.png"
+      ],
+      "developer": "Saldo Apps Inc.",
+      "genre": "Finance"
+    },
+    {
+      "id": "6444122615",
+      "state": "ok",
+      "name": "Money Tracker:Expense & Budget",
+      "subtitle": "Expense Tracker,Cash book",
+      "subtitle_state": "ok",
+      "version": "1.1.52",
+      "released": "2026-11-26T16:51:23Z",
+      "ratingCount": 403,
+      "averageRating": 4.93797,
+      "screenshotUrls": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e4/d7/21/e4d72147-752a-e9bc-3ae0-0aa9833b1818/156189ef-602f-4c06-8032-b69ab7077fcf_1.jpg/392x696bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b1/32/7b/b1327b78-4123-bca3-8bd2-34354670049f/19eed2b0-7469-4dd2-a989-1b631f393912_2.jpg/392x696bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c9/60/93/c96093dc-cb2e-9f91-5068-b8b96e536a9d/13ade80e-2d5d-4641-ac1e-3c1d31c98e30_3.jpg/392x696bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f2/b8/d9/f2b8d918-7601-2b73-f669-1fc3ed9253ac/71c76154-7437-458c-ac6b-023757f4b748_4.jpg/392x696bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e0/7c/9f/e07c9f7f-41c1-0e1c-c31e-04551e634762/d2470335-0cf3-443c-9e87-5af300fcb444_5.jpg/392x696bb.jpg"
+      ],
+      "developer": "奎 郑",
+      "genre": "Finance"
+    },
+    {
+      "id": "6547831903",
+      "state": "ok",
+      "name": "Wallet - Expense Journal",
+      "subtitle": "Tracking Expenses",
+      "subtitle_state": "ok",
+      "version": "1.7.7",
+      "released": "2026-10-23T15:25:23Z",
+      "ratingCount": 57,
+      "averageRating": 4.89473,
+      "screenshotUrls": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/76/52/44/76524476-021d-1e60-a450-b825c6e5f7e3/7149ba6d-5dc6-42e6-8cd9-26df60d9e5ab_en.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/6e/1f/be/6e1fbe0b-cb0f-dc5e-2681-9db03074dd60/3462e6e4-8b7f-40be-a5ec-94bd682d80e6_en-1.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/57/bb/91/57bb916e-55d2-e065-9873-bc398b51e49b/6c5f4201-9864-4a69-a60c-b4c5abb72098_en-2.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/7f/0a/e4/7f0ae4be-c681-bb88-1db2-eccb946ff294/fc7d6375-aaf2-4fa8-93cf-2261cb4d3ef2_en-3.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ca/dc/66/cadc6600-6ecf-bc6f-27cc-5b01670604e5/9e38e032-a85f-4c0b-9459-4fd848db138e_en-4.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/77/29/e7/7729e796-4146-d911-061f-85b79b53bb25/6e3ff627-b6e9-4fb2-accb-a05bc3ccb7ba_en-5.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a9/fd/47/a9fd4796-cb3f-6791-5855-7da307f80c44/03de4414-93e5-4d50-a6ad-084148acbcee_en-6.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/2c/7d/ee/2c7dee15-2aef-da23-0a4a-8704768f3219/4e58f682-2d7f-4959-b29d-002f0902e55b_en-7.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/3f/92/f9/3f92f9f8-1b47-484e-edd4-f09739bd5a66/bfe8ccfc-3a6f-49a7-9957-e51a341186eb_en-8.png/392x696bb.png"
+      ],
+      "developer": "Vitalii Vovchok",
+      "genre": "Finance"
+    },
+    {
+      "id": "6795880230",
+      "state": "ok",
+      "name": "Skarbo: Budget Expense Tracker",
+      "subtitle": "Scan Receipts, Track Spending",
+      "subtitle_state": "ok",
+      "version": "2.0.8",
+      "released": "2026-11-27T17:09:22Z",
+      "ratingCount": 136,
+      "averageRating": 4.32353,
+      "screenshotUrls": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/bf/de/91/bfde919c-f789-e6e5-7f3f-6d69d6aecc62/EN-01.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/fd/a0/de/fda0de9f-489f-6826-6f2e-fc9235eba06d/EN-02.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/20/33/75/203375d9-45ad-ad3b-e8c3-8949fa312dc6/EN-03.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/5d/cd/57/5dcd57f1-9282-f620-f806-6fa306d99a5d/EN-04.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/6a/20/92/6a20927e-cbf5-25cb-4b4f-3605f7f3f306/EN-05.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ae/79/97/ae7997d2-15f1-e3e1-65ba-aca83ff4ab93/EN-06.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/57/e1/f8/57e1f8bf-73e4-e463-0868-2027f1bc54ad/EN-07.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/4e/eb/91/4eeb917a-0537-b78d-02ee-8bf8d1cdab1e/EN-08.png/320x480bb.jpg"
+      ],
+      "developer": "Ihor Roma",
+      "genre": "Finance"
+    },
+    {
+      "id": "6810324093",
+      "state": "ok",
+      "name": "Finova+",
+      "subtitle": "Take control of your money.",
+      "subtitle_state": "ok",
+      "version": "1.5",
+      "released": "2026-11-29T16:46:52Z",
+      "ratingCount": 6,
+      "averageRating": 5,
+      "screenshotUrls": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/76/d2/e7/76d2e7f1-5fff-10b7-1167-c263df943db8/01_iPhone_6.7_U2033_Display_en.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ed/f5/58/edf558bb-f8f7-904b-8f53-83cc64cc454b/02_iPhone_6.7_U2033_Display_en.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e8/04/d7/e804d7ca-1b53-91bc-102f-110d9aca5344/03_iPhone_6.7_U2033_Display_en.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b0/ce/04/b0ce043b-c6f8-e53e-9bed-b2ecb5db4448/04_iPhone_6.7_U2033_Display_en.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/87/91/a7/8791a714-5f6c-305b-1ead-0292e8519770/05_iPhone_6.7_U2033_Display_en.png/320x480bb.jpg"
+      ],
+      "developer": "Ruslan Hladchenko",
+      "genre": "Finance"
+    },
+    {
+      "id": "6816365297",
+      "state": "ok",
+      "name": "Trata: учёт расходов и бюджет",
+      "subtitle": "Покупки записываются сами",
+      "subtitle_state": "ok",
+      "version": "1.0.15",
+      "released": "2026-12-03T01:18:01Z",
+      "ratingCount": 0,
+      "averageRating": 0,
+      "screenshotUrls": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/13/16/5b/13165b84-d4d7-1228-a179-4c5fd81fb176/APP_IPHONE_67-01.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/33/da/91/33da917a-039c-5f67-37f3-288f30dbe5a0/APP_IPHONE_67-02.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/87/fa/9c/87fa9c56-8fed-aaeb-fb6d-d519ee7f2994/APP_IPHONE_67-03.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/31/31/b9/3131b95d-f39f-71a5-8e35-4376f2a30a25/APP_IPHONE_67-04.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5c/c1/01/5cc10116-5bea-a286-0ea4-bd6009fcb260/APP_IPHONE_67-05.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e6/bb/8f/e6bb8f1b-48a0-3104-fe48-4740d1cb805d/APP_IPHONE_67-06.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/22/b5/51/22b551c0-7149-5308-d376-78d3038f1f41/APP_IPHONE_67-07.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d8/0d/c6/d80dc665-2012-aa68-2795-b2d5641b5daa/APP_IPHONE_67-08.png/320x480bb.jpg"
+      ],
+      "developer": "Dionisie Gorbuli",
+      "genre": "Finance"
+    },
+    {
+      "id": "900890647",
+      "state": "ok",
+      "name": "Budget Planner - Money Flow",
+      "subtitle": "Expense Tracker & Bill Manager",
+      "subtitle_state": "ok",
+      "version": "1.47.2",
+      "released": "2026-11-21T00:06:05Z",
+      "ratingCount": 2930,
+      "averageRating": 4.79453,
+      "screenshotUrls": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/dc/7e/d2/dc7ed293-a86f-7e75-092a-542f59868e24/1.jpg/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c4/42/f7/c442f71b-2d98-bbfe-37f7-23dc4e174857/2.jpg/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a9/04/7a/a9047a99-097a-f845-b74c-3b4a34bc3134/3.jpg/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/3f/d4/43/3fd443eb-84ef-6daf-8991-9fbf6a6f5a12/4.jpg/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f8/4f/8e/f84f8ecc-87e0-3904-6498-1b7358a604c2/5.jpg/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/7a/ee/13/7aee13e0-5025-b1ef-7bac-d8cd2709983e/6.jpg/320x480bb.jpg"
+      ],
+      "developer": "Hermann Wagenleitner",
+      "genre": "Finance"
+    },
+    {
+      "id": "6502218501",
+      "state": "ok",
+      "name": "My Expenses: Personal Finances",
+      "subtitle": "Where's My Money? Easy Control",
+      "subtitle_state": "ok",
+      "version": "45.3.3",
+      "released": "2026-12-03T23:47:04Z",
+      "ratingCount": 0,
+      "averageRating": 0,
+      "screenshotUrls": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/fb/0e/84/fb0e848d-8877-d973-0725-4999a89189b8/01_budget.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/35/f1/39/35f13938-b983-5177-15e2-3d282219d304/02_add.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/64/0e/5a/640e5ad9-a94c-5eda-b16b-ebedb40437d5/03_insights.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d0/27/66/d02766d5-b6bc-c140-8458-2e1c5a5caccf/04_fixed.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/7b/89/ef/7b89efb5-3617-a2e6-6f7c-ff6af21fd5ce/05_export.png/392x696bb.png"
+      ],
+      "developer": "Joao Victor Flores da Costa LTDA",
+      "genre": "Finance"
+    }
+  ],
+  "unreadable": [],
+  "rankings": {
+    "serp:облік витрат": [
+      "6795880230",
+      "1510997753",
+      "900890647",
+      "1593860816",
+      "6444122615",
+      "1032467659",
+      "6816365297",
+      "6810324093",
+      "6547831903",
+      "1584657093"
+    ]
+  }
+}

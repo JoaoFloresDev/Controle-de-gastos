@@ -1,0 +1,93 @@
+{
+  "uitgaven": {
+    "measured": true,
+    "our_rank": 125,
+    "our_rank_state": "astro-pull",
+    "top10": [
+      {
+        "id": "1438647102",
+        "name": "Dyme: Budget, Geld & Kasboek",
+        "subtitle": "Uitgaven, Grip, Cash & Sparen",
+        "ratings": 11329,
+        "avg": 4.7,
+        "rank": 1
+      },
+      {
+        "id": "1621020173",
+        "name": "Huishoudboekje & Budget Fleur",
+        "subtitle": "Financien Kasboek, Geld Sparen",
+        "ratings": 619,
+        "avg": 4.7,
+        "rank": 2
+      },
+      {
+        "id": "1118912417",
+        "name": "Financieel",
+        "subtitle": "Inzicht in kosten en inkomen",
+        "ratings": 5857,
+        "avg": 4.6,
+        "rank": 3
+      },
+      {
+        "id": "1510997753",
+        "name": "Uitgaven bijhouden, budget",
+        "subtitle": "Uitgaven bijhouden, budget",
+        "ratings": 517,
+        "avg": 4.8,
+        "rank": 4
+      },
+      {
+        "id": "6444122615",
+        "name": "Geldmanager:Uitgaven bijhouden",
+        "subtitle": "onkosten tracker, budget",
+        "ratings": 47,
+        "avg": 4.8,
+        "rank": 5
+      },
+      {
+        "id": "1417253858",
+        "name": "WAKOSTA?!",
+        "subtitle": "Budgetcontrole",
+        "ratings": 1,
+        "avg": 5,
+        "rank": 6
+      },
+      {
+        "id": "900890647",
+        "name": "Budget en Uitgaven: Money Flow",
+        "subtitle": "Kostenbeheer, Financiën, Geld",
+        "ratings": 22,
+        "avg": 4.8,
+        "rank": 7
+      },
+      {
+        "id": "1249678565",
+        "name": "MoneyStats - budget & uitgaven",
+        "subtitle": "Beheer inkomsten en uitgaven",
+        "ratings": 112,
+        "avg": 4.7,
+        "rank": 8
+      },
+      {
+        "id": "1320730220",
+        "name": "Huishoudboekje - Budgetbeheer",
+        "subtitle": "Budgetplanner & uitgavenbeheer",
+        "ratings": 27,
+        "avg": 4.7,
+        "rank": 9
+      },
+      {
+        "id": "1492055171",
+        "name": "Expenses: Uitgaven bijhouden",
+        "subtitle": "Factuur- en abonnementsapp",
+        "ratings": 62,
+        "avg": 4.6,
+        "rank": 10
+      }
+    ],
+    "pulled_at": "2026-12-04T17:50:06+00:00",
+    "store": "nl",
+    "state": "ok",
+    "attempts": 1
+  }
+}

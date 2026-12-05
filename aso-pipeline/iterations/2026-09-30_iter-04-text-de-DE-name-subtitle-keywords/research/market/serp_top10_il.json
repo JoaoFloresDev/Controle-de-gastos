@@ -1,0 +1,93 @@
+{
+  "הוצאות": {
+    "measured": true,
+    "our_rank": null,
+    "our_rank_state": "absent",
+    "top10": [
+      {
+        "id": "6475006592",
+        "name": "סכם לי - ניהול כסף חכם",
+        "subtitle": "הוצאות, תקציב וחסכון במקום אחד",
+        "ratings": 32,
+        "avg": 4.8,
+        "rank": 1
+      },
+      {
+        "id": "1584657093",
+        "name": "Budget: expense tracker, money",
+        "subtitle": "Track, save, organize finances",
+        "ratings": 524,
+        "avg": 4.8,
+        "rank": 2
+      },
+      {
+        "id": "6822303882",
+        "name": "Tail: Spending Tracker",
+        "subtitle": "Know what’s left this month",
+        "ratings": 3,
+        "avg": 4.7,
+        "rank": 3
+      },
+      {
+        "id": "6444122615",
+        "name": "Money Tracker:Expense & Budget",
+        "subtitle": "Expense Tracker,Cash book",
+        "ratings": 45,
+        "avg": 4.7,
+        "rank": 4
+      },
+      {
+        "id": "785487890",
+        "name": "MyFinanda - פשוט לשלוט בכסף",
+        "subtitle": "ניהול תקציב ומעקב הוצאות",
+        "ratings": 509,
+        "avg": 4.5,
+        "rank": 5
+      },
+      {
+        "id": "1178825025",
+        "name": "Fast Budget - Expense Manager",
+        "subtitle": "Expense And Money Tracker",
+        "ratings": 73,
+        "avg": 4.5,
+        "rank": 6
+      },
+      {
+        "id": "6825533702",
+        "name": "Taktsivli: Budget & Expenses",
+        "subtitle": "Receipts, savings & bills",
+        "ratings": 1,
+        "avg": 5,
+        "rank": 7
+      },
+      {
+        "id": "6749148926",
+        "name": "Kama: Budget & Expense Tracker",
+        "subtitle": "Shared money for couples",
+        "ratings": 0,
+        "avg": 0,
+        "rank": 8
+      },
+      {
+        "id": "6758053806",
+        "name": "Kesef: Budget App & Expenses",
+        "subtitle": "Spend Tracker & Bill Splitter",
+        "ratings": 1,
+        "avg": 1,
+        "rank": 9
+      },
+      {
+        "id": "6819068698",
+        "name": "Kisim - Household Budget",
+        "subtitle": "Private, encrypted budget",
+        "ratings": 0,
+        "avg": 0,
+        "rank": 10
+      }
+    ],
+    "pulled_at": "2026-12-04T17:49:59+00:00",
+    "store": "il",
+    "state": "ok",
+    "attempts": 1
+  }
+}

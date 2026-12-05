@@ -1,0 +1,273 @@
+{
+  "generator": "market_intel.py",
+  "country": "th",
+  "date": "2026-12-04",
+  "pulled_at": "2026-12-04T17:58:45+00:00",
+  "apps": [
+    {
+      "id": "1482496559",
+      "state": "ok",
+      "name": "Wallet Story - Expense Manager",
+      "subtitle": "Budget, Bills & Receipt Scan",
+      "subtitle_state": "ok",
+      "version": "18.6.0",
+      "released": "2026-12-03T22:12:53Z",
+      "ratingCount": 28503,
+      "averageRating": 4.83086,
+      "screenshotUrls": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/1e/58/ca/1e58ca08-8d7e-3b5e-8f29-962c4303f514/01_receipt.jpg/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/06/4b/d1/064bd1bf-5163-35b4-ea4e-f6cda42271fc/02_overview.jpg/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/3e/9c/84/3e9c842c-f1da-a632-8219-c29993b787db/03_summary.jpg/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/c0/14/05/c01405db-0fb7-1b24-f3f5-2150f3695567/04_forecast.jpg/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/13/83/90/138390d9-f2d2-699e-1c86-4e037bfa9bb7/05_investments.jpg/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/41/6b/de/416bde10-6ec8-13cc-4107-8a91b320f288/06_widgets.jpg/320x480bb.jpg"
+      ],
+      "developer": "WALLET STORY COMPANY LIMITED",
+      "genre": "Finance"
+    },
+    {
+      "id": "1504374836",
+      "state": "ok",
+      "name": "รายรับ-รายจ่าย : Save Money",
+      "subtitle": "Expense Management",
+      "subtitle_state": "ok",
+      "version": "1.6.8",
+      "released": "2026-06-04T03:00:51Z",
+      "ratingCount": 11738,
+      "averageRating": 4.66442,
+      "screenshotUrls": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d4/a2/cb/d4a2cb70-0069-7c7d-3795-330c0d646dd2/0x0ss-1.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e4/85/df/e485df43-423f-809d-e55c-1b78cedfecde/0x0ss-new.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/2a/a4/67/2aa467be-0005-b5c4-a8e6-80d768b4be50/0x0ss-2.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/7c/0b/7e/7c0b7e10-5293-bf0c-7255-5bfddbe0a1b3/pr_source.jpg/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/03/a1/fb/03a1fb57-2c88-e11e-100f-494deaa4d625/90565935-fe75-46fa-b907-e924f4498f1b_09__U0e2a_U0e23_U0e38_U0e1b_U0e15_U0e32_U0e21_U0e2b_U0e21_U0e27_U0e14_U0e2b_U0e21_U0e39_U0e48.jpg/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a4/34/31/a4343124-a749-686b-1419-f75f9a625538/0x0ss-3.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c3/50/c0/c350c065-2041-71e2-d1c4-495c4542377f/5401d52c-77ef-43fd-ae79-eb4ecb1d8d5e_10_CSV.jpg/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/55/f5/4c/55f54cde-6a26-f0f4-1b1d-565204f95ada/pr_source.jpg/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/30/5e/3e/305e3ef8-8b41-b1eb-4724-87fc772f2cb4/pr_source.jpg/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/89/15/06/89150686-983e-6f6f-4ab1-878efb77111d/pr_source.jpg/320x480bb.jpg"
+      ],
+      "developer": "Gostar Company Limited",
+      "genre": "Finance"
+    },
+    {
+      "id": "1505160194",
+      "state": "ok",
+      "name": "Daak - Budget & Money Tracker",
+      "subtitle": "Expense Manager & Planner App",
+      "subtitle_state": "ok",
+      "version": "16.5",
+      "released": "2026-10-26T00:05:30Z",
+      "ratingCount": 243,
+      "averageRating": 4.77365,
+      "screenshotUrls": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/38/ce/31/38ce314a-978e-e86f-3d19-ad813b679901/af32dccd-b6d6-4b6e-9e70-27e7124f885b_s_1.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/35/39/29/353929f2-c2f2-0280-b756-a33516fbde71/20116095-e6b6-4e04-8a30-3dce9dba46ce_s_2.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5c/6a/a1/5c6aa10b-0979-d590-2d1a-f1bdd9f3784f/d8a596da-5c23-4083-8948-d6690a03cea5_s_3.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e2/ea/e2/e2eae218-50f1-e23f-9ce7-ff153ac42877/b9d769bc-0c3d-4453-ae68-b60e1faa580d_s_4.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/53/90/4e/53904e6c-e76d-1769-217e-5a84f5ff659d/0110208a-e282-4491-a744-a19bdb92453d_s_5.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/38/6d/d1/386dd196-d2a2-9c25-462a-5401b4bf09a9/cac1ee8c-a6ac-4632-af9d-ee2bbfaa5124_s_6.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/6f/40/56/6f4056a7-aa3e-623f-2299-a0584b16dbee/ae9e9dcf-d4dd-44c2-9498-53084c79d610_s_7.png/392x696bb.png"
+      ],
+      "developer": "Lovely Duck, LLC",
+      "genre": "Finance"
+    },
+    {
+      "id": "1510760825",
+      "state": "ok",
+      "name": "Money+ Cute Expense Tracker",
+      "subtitle": "Simple & No Ad Budget App",
+      "subtitle_state": "ok",
+      "version": "7.0.3",
+      "released": "2026-11-30T23:18:01Z",
+      "ratingCount": 57606,
+      "averageRating": 4.85644,
+      "screenshotUrls": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/cb/36/3b/cb363b70-84b5-4da7-7774-b547a462ec40/Simulator_Screenshot_-_iPhone_17_Pro_Max_-_2026-05-23_at_13.19.22.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/7c/51/c5/7c51c56e-46bd-2278-4641-bffc5032d239/Simulator_Screenshot_-_iPhone_17_Pro_Max_-_2026-05-23_at_13.19.26.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/54/a2/9d/54a29d28-747c-678a-b10e-491b20e73857/Simulator_Screenshot_-_iPhone_17_Pro_Max_-_2026-05-23_at_13.19.30.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/9c/74/7f/9c747f63-0eae-9c17-2093-1613854295ce/Simulator_Screenshot_-_iPhone_17_Pro_Max_-_2026-05-23_at_13.19.34.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/2a/9e/1e/2a9e1ecd-2e35-e530-f65d-ea7074f149eb/Simulator_Screenshot_-_iPhone_17_Pro_Max_-_2026-05-23_at_13.19.39.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/11/e9/11/11e911dc-b43f-f809-1089-80637812dd52/Simulator_Screenshot_-_iPhone_17_Pro_Max_-_2026-05-23_at_13.19.45.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/92/08/f8/9208f843-c54b-4d32-7d24-d4a102441fcd/Simulator_Screenshot_-_iPhone_17_Pro_Max_-_2026-05-23_at_13.19.52.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f9/62/09/f962090b-f8c3-c7a8-5d68-d99ba271e809/Simulator_Screenshot_-_iPhone_17_Pro_Max_-_2026-05-23_at_13.19.59.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/de/4c/84/de4c8460-df77-518a-51bb-cca9a570394b/Simulator_Screenshot_-_iPhone_17_Pro_Max_-_2026-05-23_at_13.20.04.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a7/20/bf/a720bf11-b5a6-8909-7089-3c8e17288b88/Simulator_Screenshot_-_iPhone_17_Pro_Max_-_2026-05-23_at_13.20.07.png/320x480bb.jpg"
+      ],
+      "developer": "Chongqing Zhouhu Technology Co.,Ltd",
+      "genre": "Productivity"
+    },
+    {
+      "id": "6444691821",
+      "state": "ok",
+      "name": "Money Note Plus",
+      "subtitle": "Money Tracker & Reports",
+      "subtitle_state": "ok",
+      "version": "3.0.10",
+      "released": "2026-10-26T16:41:07Z",
+      "ratingCount": 3670,
+      "averageRating": 4.80626,
+      "screenshotUrls": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/82/0e/b2/820eb228-752c-406c-fbb7-1888eb549385/iPhones__6.9-01.jpeg/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/6e/99/b6/6e99b6bf-15d4-de65-4523-b7d8bfb15d83/iPhones__6.9-02.jpeg/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/62/76/1f/62761f68-1ca4-5988-759d-5b945a6d5bf6/iPhones__6.9-03.jpeg/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/92/51/21/92512106-961e-e471-6978-54870718a743/iPhones__6.9-04.jpeg/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e5/b8/d2/e5b8d2f7-bbf5-93b8-2657-296a8105fb7a/iPhones__6.9-05.jpeg/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/48/cd/2b/48cd2b91-0adc-6e29-acc0-698e26753259/iPhones__6.9-06.jpeg/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/dc/66/05/dc66054c-e574-1c65-2ec2-1f1dfa8237b7/iPhones__6.9-07.jpeg/320x480bb.jpg"
+      ],
+      "developer": "Chanin Nokpej",
+      "genre": "Finance"
+    },
+    {
+      "id": "6456409633",
+      "state": "ok",
+      "name": "Expense tracker cute: Moneypod",
+      "subtitle": "Scan receipts income, expenses",
+      "subtitle_state": "ok",
+      "version": "v3.38.0-b977624",
+      "released": "2026-12-04T05:09:12Z",
+      "ratingCount": 11013,
+      "averageRating": 4.88968,
+      "screenshotUrls": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/1b/45/05/1b450505-9ae7-1824-94db-0803c04bd19b/Frame_1000002873.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e2/b2/ca/e2b2ca0c-17b8-c305-d977-edd5361d42f5/Frame_1000002874.jpg/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/97/12/fa/9712fa06-3458-e8c3-ac4d-1bc73522796e/Frame_1000002880.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/4e/56/3e/4e563e5d-cb9b-5a0c-e900-14abcded17c3/Frame_1000002879.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d3/d3/09/d3d3090b-3114-0c63-9b23-06357875cc28/Frame_1000002877.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/24/50/ea/2450ea17-f573-4af9-db5c-6e41bed5456b/Frame_1000002878.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/cd/ad/b1/cdadb1c2-d5e6-2021-a7b2-2d40702c0062/Frame_1000002876.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d5/12/fc/d512fc44-cf74-fd3e-5078-64f35a468ca9/Frame_1000002875.png/320x480bb.jpg"
+      ],
+      "developer": "Montree Tathuwan",
+      "genre": "Finance"
+    },
+    {
+      "id": "6457365306",
+      "state": "ok",
+      "name": "MeowJot: Auto-Track Expenses",
+      "subtitle": "via E-receipts & Credit Card",
+      "subtitle_state": "ok",
+      "version": "2.7.1",
+      "released": "2026-12-03T18:46:12Z",
+      "ratingCount": 11482,
+      "averageRating": 4.87215,
+      "screenshotUrls": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b2/8d/65/b28d65bc-64a3-de90-06a8-2bd55ce22ba7/App_store_1242__U00d7_2208_1.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/c2/5a/95/c25a9553-da76-91b4-1e2f-84d1fc6abfc9/App_store_1242__U00d7_2208_2.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5e/76/da/5e76da69-9331-18f2-c55e-e89f90cfe002/App_store_1242__U00d7_2208_3.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c3/8c/01/c38c01af-5f99-bcf7-c094-ad7dd37ac77b/App_store_1242__U00d7_2208_4.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/22/a7/18/22a718fa-5231-9731-02c3-2fc51a32ee6a/App_store_1242__U00d7_2208_5.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e6/8f/11/e68f1154-e2d1-bd96-f0f4-6996ee733913/App_store_1242__U00d7_2208_6.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/7a/e9/56/7ae9568e-5853-18a1-a5ec-4d37af7fa6fa/App_store_1242__U00d7_2208_7.png/392x696bb.png"
+      ],
+      "developer": "Kasikorn X",
+      "genre": "Finance"
+    },
+    {
+      "id": "6784250762",
+      "state": "ok",
+      "name": "Money Meow: Expense Tracker",
+      "subtitle": "Super Cute Money Manager",
+      "subtitle_state": "ok",
+      "version": "1.0.13",
+      "released": "2026-11-21T19:46:11Z",
+      "ratingCount": 279,
+      "averageRating": 4.88171,
+      "screenshotUrls": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ef/89/e9/ef89e9c8-b98e-2faa-91cc-c5a75e54582d/01_report_expense.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/af/a4/a1/afa4a1f6-7ee0-2bd1-d262-175f4c405035/02_assets.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/15/82/04/158204de-a12f-1ec1-25c7-8d52338dc695/03_dashboard.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/c2/c9/85/c2c98589-d17d-6134-29f1-0d2609c54fda/04_report_networth.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/74/84/64/74846498-a8de-76a6-40b4-b9e3ada0e1cb/05_cat_selection.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/86/cd/40/86cd400a-a4ea-8346-8d68-dee77e47cd2e/06_add_transaction.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/cf/d7/51/cfd75104-6320-73b4-c184-aa924bf93868/07_ai_scan.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/82/83/a2/8283a298-3b42-becb-9926-74782a998082/08_transactions.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/92/60/42/92604261-3569-ff7d-dcb1-3d4fd38988f6/09_import_csv.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/54/50/4e/54504e68-d311-e2a5-274d-4dc7ddfc1237/10_report_income.png/320x480bb.jpg"
+      ],
+      "developer": "Daron Tancharoen",
+      "genre": "Finance"
+    },
+    {
+      "id": "6818940531",
+      "state": "ok",
+      "name": "MeeTang - มีตังค์",
+      "subtitle": null,
+      "subtitle_state": "none",
+      "version": "1.11",
+      "released": "2026-12-03T16:58:10Z",
+      "ratingCount": 11,
+      "averageRating": 5,
+      "screenshotUrls": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/14/1a/34/141a3410-b1bb-78f7-636f-702029358ac1/01-home.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/2e/7f/47/2e7f47e2-fc51-5f8c-1d22-084521e26865/02-add.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/66/d3/cd/66d3cd2f-cfdf-1871-ad03-5411f2d2a4af/03-budget.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/7a/22/9c/7a229ce3-b257-4b15-dcbd-c2b2926118a3/04-analysis.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/71/c5/c4/71c5c482-9f7d-5ca8-4904-c193c283b80b/05-chat.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/fd/57/67/fd5767ce-c5bc-5495-c780-aac56975b387/06-wallets.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5d/32/1d/5d321d1a-a8a8-41bc-a365-38fec56a4f4e/07-widgets.png/320x480bb.jpg"
+      ],
+      "developer": "THEERAMET SAENGSIN",
+      "genre": "Finance"
+    },
+    {
+      "id": "6827580433",
+      "state": "ok",
+      "name": "Ebbly รายรับรายจ่าย",
+      "subtitle": null,
+      "subtitle_state": "none",
+      "version": "1.0.3",
+      "released": "2026-11-11T18:52:02Z",
+      "ratingCount": 3,
+      "averageRating": 5,
+      "screenshotUrls": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/21/e1/3f/21e13fa3-b278-de10-e2a2-7866cf2b0b6f/01-home.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c9/69/15/c9691588-de47-b086-e1d1-50ca99e34c97/02-inbox.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d8/86/14/d886145c-2b4c-5fdc-1ba2-7737465ac0e2/03-quickadd.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/7e/49/16/7e491671-0b05-dc09-a5d2-4408848ef299/04-slip.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/23/de/c4/23dec45e-06fd-7c3a-1af6-8f6f4a2db271/05-bills.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/29/74/8b/29748b41-b1ef-255c-0026-765c1a46ccb7/06-wallets.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/12/ae/61/12ae61f0-42f3-358e-473e-0eb1cca30ffb/07-stats.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e5/65/de/e565de0b-e19e-41a1-95ec-a388907e5936/08-split.png/320x480bb.jpg"
+      ],
+      "developer": "Napat Saengrungrueang",
+      "genre": "Finance"
+    },
+    {
+      "id": "6502218501",
+      "state": "ok",
+      "name": "My Expenses: Personal Finances",
+      "subtitle": "Where's My Money? Easy Control",
+      "subtitle_state": "ok",
+      "version": "45.3.3",
+      "released": "2026-12-03T23:47:04Z",
+      "ratingCount": 0,
+      "averageRating": 0,
+      "screenshotUrls": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/fb/0e/84/fb0e848d-8877-d973-0725-4999a89189b8/01_budget.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/35/f1/39/35f13938-b983-5177-15e2-3d282219d304/02_add.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/64/0e/5a/640e5ad9-a94c-5eda-b16b-ebedb40437d5/03_insights.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d0/27/66/d02766d5-b6bc-c140-8458-2e1c5a5caccf/04_fixed.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/7b/89/ef/7b89efb5-3617-a2e6-6f7c-ff6af21fd5ce/05_export.png/392x696bb.png"
+      ],
+      "developer": "Joao Victor Flores da Costa LTDA",
+      "genre": "Finance"
+    }
+  ],
+  "unreadable": [],
+  "rankings": {
+    "serp:รายจ่าย": [
+      "6456409633",
+      "1510760825",
+      "6457365306",
+      "1482496559",
+      "6784250762",
+      "1504374836",
+      "6818940531",
+      "6444691821",
+      "1505160194",
+      "6827580433"
+    ]
+  }
+}

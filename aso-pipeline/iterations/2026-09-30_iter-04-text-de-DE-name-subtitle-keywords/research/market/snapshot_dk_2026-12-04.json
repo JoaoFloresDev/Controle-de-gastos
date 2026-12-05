@@ -1,0 +1,263 @@
+{
+  "generator": "market_intel.py",
+  "country": "dk",
+  "date": "2026-12-04",
+  "pulled_at": "2026-12-04T17:54:16+00:00",
+  "apps": [
+    {
+      "id": "1212024409",
+      "state": "ok",
+      "name": "Monefy: Money Tracker",
+      "subtitle": "Budget & Finance Management",
+      "subtitle_state": "ok",
+      "version": "1.11.4",
+      "released": "2026-12-04T05:33:03Z",
+      "ratingCount": 41,
+      "averageRating": 4.63415,
+      "screenshotUrls": [
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple113/v4/ba/b8/15/bab815e4-530e-626f-63a1-9691f5a8fbcf/pr_source.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple123/v4/56/41/06/56410667-93d5-6eed-8245-5abb4edb2a24/pr_source.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple123/v4/3f/0e/f8/3f0ef811-5c93-cb95-90f0-cba97fd5f827/pr_source.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple123/v4/85/a7/4e/85a74ebe-c812-3ece-caa9-bf098a1b5709/pr_source.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple123/v4/37/f5/c7/37f5c7eb-d729-2b51-b398-3fc3e3e826ef/pr_source.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple113/v4/b0/3e/c6/b03ec6ad-d2a5-44f1-54dd-713cfa07f4a7/pr_source.png/392x696bb.png"
+      ],
+      "developer": "Reflective Technologies ApS",
+      "genre": "Finance"
+    },
+    {
+      "id": "1401126213",
+      "state": "ok",
+      "name": "SpendMon - Expense Tracker",
+      "subtitle": "Simple Daily Spending Log",
+      "subtitle_state": "ok",
+      "version": "4.7.1",
+      "released": "2026-11-30T14:36:40Z",
+      "ratingCount": 3,
+      "averageRating": 4.33333,
+      "screenshotUrls": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/64/a1/30/64a13062-0e4c-1160-139f-10cba39eed5f/0_APP_IPHONE_65_0.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/49/1d/f9/491df92e-d1f3-435e-0df5-fcee36f78995/1_APP_IPHONE_65_1.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a6/76/9b/a6769b49-7136-3b9b-783a-4378d1456963/2_APP_IPHONE_65_2.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/28/e1/e6/28e1e694-e1e1-607c-c970-f8439ffa0715/3_APP_IPHONE_65_3.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/84/7a/13/847a13c2-1b8a-dae2-a6d3-2de359a760ee/4_APP_IPHONE_65_4.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ba/fe/ee/bafeee51-e415-155f-e7f9-63b5e7ec16fa/5_APP_IPHONE_65_5.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/95/96/6f/95966f22-ac11-87c1-79e1-c5c5286235f0/6_APP_IPHONE_65_6.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/8d/12/a8/8d12a8ab-5fdb-e40a-e80d-1eebd7573206/7_APP_IPHONE_65_7.png/320x480bb.jpg"
+      ],
+      "developer": "MBG Studio",
+      "genre": "Finance"
+    },
+    {
+      "id": "1487753318",
+      "state": "ok",
+      "name": "Fuelio: MPG & Mileage Tracker",
+      "subtitle": "Fuel Prices & Car Costs",
+      "subtitle_state": "ok",
+      "version": "2.10.1",
+      "released": "2026-11-25T13:43:11Z",
+      "ratingCount": 5,
+      "averageRating": 4.59999,
+      "screenshotUrls": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/1f/6b/39/1f6b39d9-bb63-62a7-5c30-109b163399e2/en_gb_01_dashboard.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/08/8c/1e/088c1e14-fcc8-2b07-9085-0e7c5ab290dc/en_gb_02_fuel_log.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b3/67/9a/b3679aa1-bd07-f05a-438e-8fc9f2798624/en_gb_03_costs.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/6a/ed/b4/6aedb46e-53d1-1f64-6515-9504c5613c63/en_gb_04_trip_log.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/2c/a6/ee/2ca6eef6-6140-ba77-7892-dc101b3edd8a/en_gb_05_fuel_prices.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/16/00/85/16008535-02be-9b95-239c-75c5f0d33544/en_gb_06_reminders.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/93/00/9c/93009cce-af61-93a6-d79a-b1f8da05d3dd/en_gb_07_analytics.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/24/d2/ed/24d2ed59-3b34-836d-0027-247eeb27e92e/en_gb_08_themes.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/bb/f4/a0/bbf4a036-c8f8-18ea-83d6-6fe84b011a30/en_gb_09_widgets.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/5f/ae/89/5fae8903-6e45-224e-9cab-efb5f20913f2/en_gb_10_carplay.png/320x480bb.jpg"
+      ],
+      "developer": "Sygic a. s.",
+      "genre": "Finance"
+    },
+    {
+      "id": "1501073327",
+      "state": "ok",
+      "name": "My expense monitor",
+      "subtitle": null,
+      "subtitle_state": "none",
+      "version": "1.1.1",
+      "released": "2021-12-17T01:00:52Z",
+      "ratingCount": 0,
+      "averageRating": 0,
+      "screenshotUrls": [
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple114/v4/0a/e4/4e/0ae44e80-2d94-948b-c6fb-8db7137a272c/pr_source.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple114/v4/86/f8/bf/86f8bf59-c7c1-c1c8-a60a-cfba1d7d84ab/pr_source.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple124/v4/b8/fe/b9/b8feb970-6280-c6d2-3919-c46ced5bac2e/pr_source.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple124/v4/1c/d0/a0/1cd0a0ed-61b5-a0bc-5e73-b1620c4f4876/pr_source.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple124/v4/84/ab/e8/84abe8a6-3ef8-bdce-554d-1618da4a1feb/pr_source.png/392x696bb.png"
+      ],
+      "developer": "Pierluigi Solimena",
+      "genre": "Finance"
+    },
+    {
+      "id": "1562877905",
+      "state": "ok",
+      "name": "Budget App: Expense Tracker+",
+      "subtitle": "Money Manager & Bill Planner",
+      "subtitle_state": "ok",
+      "version": "4.3",
+      "released": "2026-06-10T19:07:53Z",
+      "ratingCount": 6,
+      "averageRating": 4.33333,
+      "screenshotUrls": [
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/4d/02/a0/4d02a0bf-98a5-1980-17b5-381d933684d9/52b6a7c5-dc76-4c5d-889b-3f484c2fc87c_1242x2208bb-24.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d9/47/9f/d9479f64-c4a2-e5d8-2a2c-253008e34f89/1eac7464-13a1-4949-8494-4ef11ba57e01_1242x2208bb-24_copy_2.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/19/f2/01/19f201db-bc09-0d82-2bd8-6f47be8b2198/132a52b5-3d4d-41c5-a2ac-6715895e61f8_1242x2208bb-24_copy.png/392x696bb.png"
+      ],
+      "developer": "WALABOK LLC",
+      "genre": "Finance"
+    },
+    {
+      "id": "1584657093",
+      "state": "ok",
+      "name": "Budget: expense tracker, money",
+      "subtitle": "Track, save, organize finances",
+      "subtitle_state": "ok",
+      "version": "0.14.1",
+      "released": "2026-07-17T18:55:20Z",
+      "ratingCount": 3,
+      "averageRating": 5,
+      "screenshotUrls": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e4/ef/ff/e4efff8b-56c9-8262-9a86-87c52163e3a5/Banner_1.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f0/89/1d/f0891da0-b1ee-adfe-8eda-54bf0dc81cd7/Banner_2.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/52/d0/8b/52d08b80-8455-b81a-6947-70dfb08a8f14/Banner_3.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/0b/14/71/0b147117-ab7d-471d-3292-7b5404358ba6/Banner_4.png/392x696bb.png"
+      ],
+      "developer": "Orange Dog",
+      "genre": "Finance"
+    },
+    {
+      "id": "1615436711",
+      "state": "ok",
+      "name": "Min Strøm: Energy Prices",
+      "subtitle": "See costs. Check your bill",
+      "subtitle_state": "ok",
+      "version": "10.2.1",
+      "released": "2026-12-01T10:38:10Z",
+      "ratingCount": 36126,
+      "averageRating": 4.41577,
+      "screenshotUrls": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/fd/88/42/fd8842d4-8a45-d742-9812-acaf25bdc505/EN_-_iPhone_-_01.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/4f/89/a8/4f89a8f8-7c17-7ee8-aab4-0af1f25de236/EN_-_iPhone_-_02.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/78/f6/a0/78f6a0a2-26db-d228-f539-6dd8e73c2212/EN_-_iPhone_-_03.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/2e/83/82/2e838284-1b90-ed8f-6818-88f58147349d/EN_-_iPhone_-_04.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/7c/18/7e/7c187e7a-1daa-4c3d-08e2-81da646bdd67/EN_-_iPhone_-_05.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/27/da/d2/27dad2e2-c453-b3fd-f065-a73a37a70a8a/EN_-_iPhone_-_06.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/dd/91/d3/dd91d37a-0a5c-23d5-2920-533345100634/EN_-_iPhone_-_07.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/c6/ee/87/c6ee8739-c8bb-0dc8-9bbf-6cc834e4da7a/EN_-_iPhone_-_08.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/11/70/d6/1170d642-f80e-acc0-b4cb-372fac072579/EN_-_iPhone_-_09.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/53/66/10/53661079-1adb-fed7-6a94-148bda989bbe/EN_-_iPhone_-_10.png/320x480bb.jpg"
+      ],
+      "developer": "Philip Engberg Nielsen",
+      "genre": "Utilities"
+    },
+    {
+      "id": "1621020173",
+      "state": "ok",
+      "name": "Budget Planner App - Fleur",
+      "subtitle": "Money Finance & Bills Tracker",
+      "subtitle_state": "ok",
+      "version": "3.1.8",
+      "released": "2026-12-02T13:11:30Z",
+      "ratingCount": 41,
+      "averageRating": 4.58537,
+      "screenshotUrls": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ec/a3/95/eca39559-4488-495d-5c1b-6f7ac9b9e098/1.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/06/c6/10/06c6104a-19bb-fd5d-80ed-b2d73c05e29e/2.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d5/57/c8/d557c8a0-9ee7-88eb-17c8-072abc363fc2/5.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/bd/36/ee/bd36ee6a-0724-4ee5-b23e-07994569b3a9/3.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e6/0d/8e/e60d8eee-e490-0b08-55ea-cd9528295323/4.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/7a/ec/42/7aec4216-baeb-6c84-be80-632ca4ba1f4c/7.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f2/b5/46/f2b546db-f1f0-9d7d-d78e-0c094c3d604e/6.png/320x480bb.jpg"
+      ],
+      "developer": "Akash Jain",
+      "genre": "Finance"
+    },
+    {
+      "id": "465909912",
+      "state": "ok",
+      "name": "MoneyControl Spending Tracker",
+      "subtitle": "Budget Planner & Money Manager",
+      "subtitle_state": "ok",
+      "version": "10.1.14",
+      "released": "2026-11-25T15:08:04Z",
+      "ratingCount": 4,
+      "averageRating": 4.75,
+      "screenshotUrls": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/40/ec/16/40ec165a-db6e-5d08-1c55-02544b8226d1/ios-6.9-01-s01.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/46/be/b5/46beb5a2-3099-e7f5-1854-820e72566dd1/ios-6.9-02-s02.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e2/6d/1d/e26d1d75-4abd-7b4a-4b2d-7935f41ed013/ios-6.9-03-s03.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/8b/9a/ae/8b9aaef0-5b14-3241-e9b3-cd05b0f7fc9d/ios-6.9-04-s04.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/76/44/b5/7644b51a-d6e3-2c16-101c-0c55fcced806/ios-6.9-05-s05.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/0c/fa/c0/0cfac039-2cc7-e512-bb45-b2bbb25b182b/ios-6.9-06-s06.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/2f/d2/87/2fd287dc-358e-ac89-a9a2-45877830337b/ios-6.9-07-s07.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/9f/4c/33/9f4c33be-f734-c4a0-7b3a-4571da532c29/ios-6.9-08-s08.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/3e/c0/51/3ec0518f-6d00-89da-a9a7-beddb3f357f4/ios-6.9-09-s09.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d0/51/65/d051657a-a898-b206-1e76-86b383855ed8/ios-6.9-10-s10.png/320x480bb.jpg"
+      ],
+      "developer": "Priotecs IT GmbH",
+      "genre": "Finance"
+    },
+    {
+      "id": "804678749",
+      "state": "ok",
+      "name": "Lommebudget - styr på pengene",
+      "subtitle": null,
+      "subtitle_state": "none",
+      "version": "3.5.0",
+      "released": "2025-03-05T13:29:48Z",
+      "ratingCount": 444,
+      "averageRating": 4.15315,
+      "screenshotUrls": [
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple116/v4/a1/81/dc/a181dc12-68c1-4e2c-72f6-cfb9ece7dd85/d47959cd-0018-4f72-bf12-6e649e8a58ae_01_AS_-_Overblik-1242x2208.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple116/v4/4f/1f/0d/4f1f0d5d-a47b-05f1-d3a8-fa2b3a820fd8/89513088-7b80-496f-9a07-b9369701932c_02_AS_-_Udgifter-1242x2208.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple116/v4/d1/25/d6/d125d622-3f2a-150e-6c15-9f215fe20d28/eda8704e-2d94-41a3-bc06-08ca045c9a19_03_AS_-_Luksus-1242x2208.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple116/v4/28/11/f0/2811f0b2-cfcb-0aae-84ff-0a16dfdb8845/7d919128-4500-4826-91b6-5667e18ba915_04_AS_-_Budgetudregner-1242x2208.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple126/v4/40/77/64/407764b6-423c-f056-f8ca-b4e824ac84c9/01bdbe1c-695e-433e-a00d-a5bbdf0235c2_05_AS_-_Seneste_udgifter-1242x2208.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource116/v4/ac/bd/a8/acbda87f-48cc-04df-c752-558e55550599/84eb341e-24fb-45b8-b5ae-174becb3c6d1_06_AS_-_Notifikationer-1242x2208.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple126/v4/0e/71/9d/0e719d04-8e56-c7a0-f92f-22a5b73221b7/e893fabb-c3d2-424a-858d-c6818ccde5f0_07_GP_-_Visuelt_overblik-1242x2208.png/392x696bb.png"
+      ],
+      "developer": "Forbrugerrådet",
+      "genre": "Finance"
+    },
+    {
+      "id": "6502218501",
+      "state": "ok",
+      "name": "My Expenses: Personal Finances",
+      "subtitle": "Where's My Money? Easy Control",
+      "subtitle_state": "ok",
+      "version": "45.3.3",
+      "released": "2026-12-03T23:47:04Z",
+      "ratingCount": 0,
+      "averageRating": 0,
+      "screenshotUrls": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/fb/0e/84/fb0e848d-8877-d973-0725-4999a89189b8/01_budget.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/35/f1/39/35f13938-b983-5177-15e2-3d282219d304/02_add.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/64/0e/5a/640e5ad9-a94c-5eda-b16b-ebedb40437d5/03_insights.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d0/27/66/d02766d5-b6bc-c140-8458-2e1c5a5caccf/04_fixed.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/7b/89/ef/7b89efb5-3617-a2e6-6f7c-ff6af21fd5ce/05_export.png/392x696bb.png"
+      ],
+      "developer": "Joao Victor Flores da Costa LTDA",
+      "genre": "Finance"
+    }
+  ],
+  "unreadable": [],
+  "rankings": {
+    "serp:udgifter": [
+      "804678749",
+      "1562877905",
+      "1621020173",
+      "1615436711",
+      "1584657093",
+      "465909912",
+      "1487753318",
+      "1212024409",
+      "1401126213",
+      "1501073327"
+    ]
+  }
+}

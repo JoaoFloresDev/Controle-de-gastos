@@ -1,0 +1,257 @@
+{
+  "generator": "market_intel.py",
+  "country": "il",
+  "date": "2026-12-04",
+  "pulled_at": "2026-12-04T17:56:00+00:00",
+  "apps": [
+    {
+      "id": "1178825025",
+      "state": "ok",
+      "name": "Fast Budget - Expense Manager",
+      "subtitle": "Expense And Money Tracker",
+      "subtitle_state": "ok",
+      "version": "4.8.2",
+      "released": "2026-12-03T18:53:35Z",
+      "ratingCount": 73,
+      "averageRating": 4.52055,
+      "screenshotUrls": [
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/59/36/ae/5936ae56-8b20-5598-845a-bf7aa9ad3736/c1ff89b3-c00c-4146-9fd3-aa363a25a472_1_panoramica_src.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/23/4d/37/234d37ad-ca27-3943-2086-2ff7680ed5f2/dffb5d2b-3546-4ea6-ad21-31f135f92366_2_transazioni_src.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/42/8c/1e/428c1ee2-5a5a-aeb9-8748-931b9d9bfc8c/fccbe2ec-ea9c-475e-a4b1-e90cf4a25384_3_budget_src.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/25/c4/63/25c4634d-fb62-56d4-51ff-dd82a13847d5/1261b5a5-c6e2-42bc-b5fc-14e3899a5450_4_sommario_src.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/7a/9e/d4/7a9ed47c-624f-1b04-69bb-1c22d7edf400/08c478e0-dae3-464c-8383-4367c192768c_5_grafici_src.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/40/88/10/408810d0-dc56-0e73-2be6-76ca7c999c60/06e43dcc-beff-482d-9108-436e9ae4edd6_6_conti_src.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/8e/fe/50/8efe50fc-c16a-c643-9975-b27fe32fafd2/20e3d2c3-7f11-4d23-b688-6074deeb2f7d_7_inserimento_src.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/87/35/76/87357632-ab2a-a4c2-4ec5-52ae3f4ea725/bbf62dca-1077-4471-a6ed-37161f5d4ea6_8_calendario_src.png/392x696bb.png"
+      ],
+      "developer": "AppFer S.R.L.",
+      "genre": "Finance"
+    },
+    {
+      "id": "1584657093",
+      "state": "ok",
+      "name": "Budget: expense tracker, money",
+      "subtitle": "Track, save, organize finances",
+      "subtitle_state": "ok",
+      "version": "0.14.1",
+      "released": "2026-07-17T18:55:20Z",
+      "ratingCount": 524,
+      "averageRating": 4.81679,
+      "screenshotUrls": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e4/ef/ff/e4efff8b-56c9-8262-9a86-87c52163e3a5/Banner_1.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f0/89/1d/f0891da0-b1ee-adfe-8eda-54bf0dc81cd7/Banner_2.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/52/d0/8b/52d08b80-8455-b81a-6947-70dfb08a8f14/Banner_3.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/0b/14/71/0b147117-ab7d-471d-3292-7b5404358ba6/Banner_4.png/392x696bb.png"
+      ],
+      "developer": "Orange Dog",
+      "genre": "Finance"
+    },
+    {
+      "id": "6444122615",
+      "state": "ok",
+      "name": "Money Tracker:Expense & Budget",
+      "subtitle": "Expense Tracker,Cash book",
+      "subtitle_state": "ok",
+      "version": "1.1.52",
+      "released": "2026-11-26T16:51:23Z",
+      "ratingCount": 45,
+      "averageRating": 4.68889,
+      "screenshotUrls": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e4/d7/21/e4d72147-752a-e9bc-3ae0-0aa9833b1818/156189ef-602f-4c06-8032-b69ab7077fcf_1.jpg/392x696bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b1/32/7b/b1327b78-4123-bca3-8bd2-34354670049f/19eed2b0-7469-4dd2-a989-1b631f393912_2.jpg/392x696bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c9/60/93/c96093dc-cb2e-9f91-5068-b8b96e536a9d/13ade80e-2d5d-4641-ac1e-3c1d31c98e30_3.jpg/392x696bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f2/b8/d9/f2b8d918-7601-2b73-f669-1fc3ed9253ac/71c76154-7437-458c-ac6b-023757f4b748_4.jpg/392x696bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e0/7c/9f/e07c9f7f-41c1-0e1c-c31e-04551e634762/d2470335-0cf3-443c-9e87-5af300fcb444_5.jpg/392x696bb.jpg"
+      ],
+      "developer": "奎 郑",
+      "genre": "Finance"
+    },
+    {
+      "id": "6475006592",
+      "state": "ok",
+      "name": "סכם לי - ניהול כסף חכם",
+      "subtitle": "הוצאות, תקציב וחסכון במקום אחד",
+      "subtitle_state": "ok",
+      "version": "1.9.3",
+      "released": "2026-10-03T19:13:43Z",
+      "ratingCount": 32,
+      "averageRating": 4.84375,
+      "screenshotUrls": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/86/14/a7/8614a7a8-b829-ced5-3f0c-32c266c13df4/ios-1__U00282_U0029.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b8/28/2a/b8282a6d-1b9c-ff4c-aa2e-e0aa1ec28387/ios-2.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e1/db/84/e1db8494-6829-eb07-01f3-9e2849a522a9/ios-3.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/16/48/01/16480112-e88c-1087-64f2-524ff4b8452f/ios-4.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/92/34/af/9234af60-306f-b264-7b62-0c65bd6abc4b/ios-5.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/83/4d/68/834d68d3-db20-7c12-1a72-5851e28a77e5/ios-6.png/320x480bb.jpg"
+      ],
+      "developer": "Shahar Bador",
+      "genre": "Finance"
+    },
+    {
+      "id": "6749148926",
+      "state": "ok",
+      "name": "Kama: Budget & Expense Tracker",
+      "subtitle": "Shared money for couples",
+      "subtitle_state": "ok",
+      "version": "1.3.9",
+      "released": "2026-11-22T21:05:09Z",
+      "ratingCount": 0,
+      "averageRating": 0,
+      "screenshotUrls": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/da/2d/e1/da2de1d2-5d47-791b-716c-0b2c363af26e/01-home.jpg/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/06/12/2d/06122df1-4d7e-893a-302a-b8659e34e27f/02-insights.jpg/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/de/cb/f0/decbf096-9a39-1a05-d5fb-9751107bf7c2/03-together.jpg/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/8c/da/2c/8cda2cde-a3bf-08de-e6d0-a9ca3f3b36f3/04-near-zero.jpg/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b6/b0/28/b6b02845-8aeb-dc6d-45c2-1678e8019625/05-scorched.jpg/320x480bb.jpg"
+      ],
+      "developer": "Nir Portiansky",
+      "genre": "Finance"
+    },
+    {
+      "id": "6758053806",
+      "state": "ok",
+      "name": "Kesef: Budget App & Expenses",
+      "subtitle": "Spend Tracker & Bill Splitter",
+      "subtitle_state": "ok",
+      "version": "2.8.0",
+      "released": "2026-11-27T17:16:56Z",
+      "ratingCount": 1,
+      "averageRating": 1,
+      "screenshotUrls": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d3/37/00/d33700e0-d8c4-6fe7-6390-d9b5ed3fda2e/Slice_1__U002839_U0029.jpg/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e1/ef/d5/e1efd51d-575a-2dca-8af7-5910c5ed6008/Slice_2__U002828_U0029.jpg/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/93/f9/4e/93f94e81-8b3b-e621-656e-5df5d74a9a1d/Slice_3__U002857_U0029.jpg/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d5/db/03/d5db03e7-e263-ab1a-2b54-3fa946726bb6/Slice_4__U002835_U0029.jpg/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/34/2b/07/342b0727-ac24-29d7-917a-1fe28e0978c7/Slice_5__U002834_U0029.jpg/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ee/82/62/ee826268-2927-c730-6e35-b00a258b2fd4/Slice_6__U002833_U0029.jpg/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/38/7b/0a/387b0a94-a02b-e086-cb7a-7c9138fbb442/Slice_7__U002832_U0029.jpg/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/7c/50/29/7c5029d1-23b7-92c6-af06-b45ff3c58401/Slice_8__U002831_U0029.jpg/320x480bb.jpg"
+      ],
+      "developer": "GONZALO NAHMIAS",
+      "genre": "Finance"
+    },
+    {
+      "id": "6819068698",
+      "state": "ok",
+      "name": "Kisim - Household Budget",
+      "subtitle": "Private, encrypted budget",
+      "subtitle_state": "ok",
+      "version": "1.12.0",
+      "released": "2026-12-03T22:31:38Z",
+      "ratingCount": 0,
+      "averageRating": 0,
+      "screenshotUrls": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e8/89/f5/e889f5cd-187e-0926-8697-54a84972c9bc/01-home-light.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b3/43/39/b34339d7-6672-1d08-0451-ae1054e8e9da/02-transactions-light.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/7e/04/34/7e043481-2267-0750-ae0a-bce4cb711229/03-budget-light.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/07/d9/13/07d91312-af96-fa3e-7ec8-31d852b01ea3/04-report-light.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/4a/dc/80/4adc8081-40fe-8f68-4cd5-20bbf342e0a2/05-capture-light.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b4/85/74/b485745d-6323-154b-19d9-52e2aaad354e/06-forecast-light.png/320x480bb.jpg"
+      ],
+      "developer": "Guy Yardeni",
+      "genre": "Finance"
+    },
+    {
+      "id": "6822303882",
+      "state": "ok",
+      "name": "Tail: Spending Tracker",
+      "subtitle": "Know what’s left this month",
+      "subtitle_state": "ok",
+      "version": "1.0.2",
+      "released": "2026-12-01T16:16:45Z",
+      "ratingCount": 3,
+      "averageRating": 4.66667,
+      "screenshotUrls": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/0b/3c/4a/0b3c4a27-817a-2f9f-2db8-1458ec1c26e9/01-track.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/11/cd/54/11cd5478-4b48-fd52-c827-9d55562e7d73/02-log.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/8d/0e/76/8d0e76e0-0798-1876-e87a-0aed1fafc5a9/03-tap.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/cd/8a/94/cd8a9424-0e74-1be7-a5e9-72cad58edfae/04-see.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d9/3f/02/d93f0276-466a-d685-2d85-d23d0b45da4c/05-save.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/3c/f3/02/3cf302c4-e2ff-ad83-795c-7f29d0ea40d4/06-skip.png/320x480bb.jpg"
+      ],
+      "developer": "ward khleif",
+      "genre": "Finance"
+    },
+    {
+      "id": "6825533702",
+      "state": "ok",
+      "name": "Taktsivli: Budget & Expenses",
+      "subtitle": "Receipts, savings & bills",
+      "subtitle_state": "ok",
+      "version": "1.0.4",
+      "released": "2026-11-23T21:53:40Z",
+      "ratingCount": 1,
+      "averageRating": 5,
+      "screenshotUrls": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/07/e4/17/07e417fa-45b8-ca2b-a58e-df0732aa1c0e/store32-01-home.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/7d/26/3e/7d263edf-f9de-4947-1c2f-a7c779d2b659/store32-02-receipt.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/4f/51/2c/4f512cb3-2804-f094-0885-af066fe6d6cd/store32-03-import.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/43/f3/f4/43f3f4b9-9b47-1df4-1a0b-bff908646e8a/store32-04-history.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/aa/8e/46/aa8e46e2-373e-d70d-2aa6-8173f6690fb3/store32-05-budget.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ad/3e/38/ad3e3839-78bc-ed2e-e286-bc8f1b2f39f2/store32-06-savings.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/92/5b/7f/925b7f39-d491-a505-1368-7c082e524bcc/store32-07-debts.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/18/4f/55/184f55cb-2686-38b8-de21-caf86d40eead/store32-08-split.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/cd/66/d0/cd66d06c-d090-48bb-941d-609f7a3eb44d/store33-09-bills.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/64/85/c8/6485c88b-a6cd-c2fe-df1e-172860537347/store33-10-more.png/320x480bb.jpg"
+      ],
+      "developer": "tomer zioni",
+      "genre": "Finance"
+    },
+    {
+      "id": "785487890",
+      "state": "ok",
+      "name": "MyFinanda - פשוט לשלוט בכסף",
+      "subtitle": "ניהול תקציב ומעקב הוצאות",
+      "subtitle_state": "ok",
+      "version": "11.11",
+      "released": "2026-11-17T22:27:18Z",
+      "ratingCount": 509,
+      "averageRating": 4.45972,
+      "screenshotUrls": [
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple115/v4/a0/e2/1b/a0e21bc2-e24b-09a9-cb4c-b3b2bc293655/a8999a77-973d-41db-83ef-ea83f07ef3f2_01_1242x2208.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple125/v4/3f/d6/94/3fd69483-b115-3245-3808-b95506c19177/c52c7cb6-c424-428d-8e3e-93ad2b4d32b9_02_1242x2208.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple115/v4/43/44/20/434420af-09e4-568c-656e-753121658565/9806d2da-c0c1-4d94-a8cb-fdabdf6efad1_03_1242x2208.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple125/v4/ac/f5/83/acf58340-f021-8868-301c-f87a40de11b2/09f5eec0-3877-4dd9-8dbe-1abf8086535f_04_1242x2208.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple115/v4/66/4e/b6/664eb661-4a97-91e7-0e0f-75202c492eb8/2a27d389-c9bd-4f2a-b13f-cd7ceb059f53_05_1242x2208.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple125/v4/99/21/90/99219054-6ea2-dca1-abdb-f3b799733c62/74db8b75-b83f-4c47-8580-e459dc8357bb_06_1242x2208.png/392x696bb.png"
+      ],
+      "developer": "FinanDa Ltd.",
+      "genre": "Finance"
+    },
+    {
+      "id": "6502218501",
+      "state": "ok",
+      "name": "My Expenses: Personal Finances",
+      "subtitle": "Where's My Money? Easy Control",
+      "subtitle_state": "ok",
+      "version": "45.3.3",
+      "released": "2026-12-03T23:47:04Z",
+      "ratingCount": 0,
+      "averageRating": 0,
+      "screenshotUrls": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/fb/0e/84/fb0e848d-8877-d973-0725-4999a89189b8/01_budget.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/35/f1/39/35f13938-b983-5177-15e2-3d282219d304/02_add.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/64/0e/5a/640e5ad9-a94c-5eda-b16b-ebedb40437d5/03_insights.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d0/27/66/d02766d5-b6bc-c140-8458-2e1c5a5caccf/04_fixed.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/7b/89/ef/7b89efb5-3617-a2e6-6f7c-ff6af21fd5ce/05_export.png/392x696bb.png"
+      ],
+      "developer": "Joao Victor Flores da Costa LTDA",
+      "genre": "Finance"
+    }
+  ],
+  "unreadable": [],
+  "rankings": {
+    "serp:הוצאות": [
+      "6475006592",
+      "1584657093",
+      "6822303882",
+      "6444122615",
+      "785487890",
+      "1178825025",
+      "6825533702",
+      "6749148926",
+      "6758053806",
+      "6819068698"
+    ]
+  }
+}

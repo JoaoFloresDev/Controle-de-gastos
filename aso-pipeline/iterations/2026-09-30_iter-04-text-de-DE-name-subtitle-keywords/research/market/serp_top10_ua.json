@@ -1,0 +1,93 @@
+{
+  "облік витрат": {
+    "measured": true,
+    "our_rank": null,
+    "our_rank_state": "absent",
+    "top10": [
+      {
+        "id": "6795880230",
+        "name": "Skarbo: Budget Expense Tracker",
+        "subtitle": "Scan Receipts, Track Spending",
+        "ratings": 136,
+        "avg": 4.3,
+        "rank": 1
+      },
+      {
+        "id": "1510997753",
+        "name": "Money manager, expense tracker",
+        "subtitle": "Money manager, expense tracker",
+        "ratings": 18507,
+        "avg": 5,
+        "rank": 2
+      },
+      {
+        "id": "900890647",
+        "name": "Budget Planner - Money Flow",
+        "subtitle": "Expense Tracker & Bill Manager",
+        "ratings": 2930,
+        "avg": 4.8,
+        "rank": 3
+      },
+      {
+        "id": "1593860816",
+        "name": "Expense tracker & Money flow",
+        "subtitle": "My spending & Budget manager",
+        "ratings": 4990,
+        "avg": 4.7,
+        "rank": 4
+      },
+      {
+        "id": "6444122615",
+        "name": "Money Tracker:Expense & Budget",
+        "subtitle": "Expense Tracker,Cash book",
+        "ratings": 403,
+        "avg": 4.9,
+        "rank": 5
+      },
+      {
+        "id": "1032467659",
+        "name": "Wallet: Budget & Money Manager",
+        "subtitle": "Personal Expense Tracker",
+        "ratings": 2480,
+        "avg": 4.6,
+        "rank": 6
+      },
+      {
+        "id": "6816365297",
+        "name": "Trata: учёт расходов и бюджет",
+        "subtitle": "Покупки записываются сами",
+        "ratings": 0,
+        "avg": 0,
+        "rank": 7
+      },
+      {
+        "id": "6810324093",
+        "name": "Finova+",
+        "subtitle": "Take control of your money.",
+        "ratings": 6,
+        "avg": 5,
+        "rank": 8
+      },
+      {
+        "id": "6547831903",
+        "name": "Wallet - Expense Journal",
+        "subtitle": "Tracking Expenses",
+        "ratings": 57,
+        "avg": 4.9,
+        "rank": 9
+      },
+      {
+        "id": "1584657093",
+        "name": "Budget: expense tracker, money",
+        "subtitle": "Track, save, organize finances",
+        "ratings": 1336,
+        "avg": 5,
+        "rank": 10
+      }
+    ],
+    "pulled_at": "2026-12-04T17:50:11+00:00",
+    "store": "ua",
+    "state": "ok",
+    "attempts": 1
+  }
+}

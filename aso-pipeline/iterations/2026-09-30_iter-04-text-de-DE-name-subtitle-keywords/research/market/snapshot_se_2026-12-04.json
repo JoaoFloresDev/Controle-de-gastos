@@ -1,0 +1,257 @@
+{
+  "generator": "market_intel.py",
+  "country": "se",
+  "date": "2026-12-04",
+  "pulled_at": "2026-12-04T17:58:28+00:00",
+  "apps": [
+    {
+      "id": "1239432790",
+      "state": "ok",
+      "name": "Zlantar: Hela din ekonomi",
+      "subtitle": "Alla dina banker. Ett ställe.",
+      "subtitle_state": "ok",
+      "version": "5.7.1",
+      "released": "2026-11-26T23:18:09Z",
+      "ratingCount": 1160,
+      "averageRating": 4.23966,
+      "screenshotUrls": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/34/e6/9f/34e69f64-f5fb-a350-e5bf-fb758a15a5e6/7d6f0da8-c450-40c9-a392-c83ba690c9c2_image1.jpeg/392x696bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/7f/5f/d3/7f5fd32f-1b3e-20f4-dadf-db30d4cdf00c/b3064efd-ed23-4736-a295-6287f738f2c5_image2.jpeg/392x696bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/be/27/f1/be27f102-1744-608a-ff8f-fbec4442985a/032fc080-43af-4217-a912-4e5570e7edee_image1.jpeg/392x696bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/0f/9b/64/0f9b6441-4651-4c92-c4b1-2a16c1304c6f/8eb05a05-e009-4ec6-90f9-ab1a3262c6bd_image5_2.jpeg/392x696bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/77/4f/7d/774f7d18-7bfe-de31-4ab9-40a51572c79c/8f567203-dced-4932-948a-2ec1e5b07beb_image3.jpeg/392x696bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/31/6e/47/316e47bd-3867-59e5-8e2b-dbcb7f5ebc39/66e1f6b0-6720-4e83-8f3e-f75865f5835b_image4.jpeg/392x696bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/12/45/eb/1245eb38-dc08-cbde-ef9f-12bf2f17d268/4c879737-9369-41ef-951e-118ae65d59aa_image6.jpeg/392x696bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/0c/f2/19/0cf219dd-5833-14fc-9676-49b6f218b99a/49e8a4d2-1bc0-435d-9961-be82af538aac_image7.jpeg/392x696bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/94/d5/9d/94d59d7f-ceac-e1d2-3d72-d69293c09dc1/bb2b234c-23d3-48fb-afec-82458d453567_image8.jpeg/392x696bb.jpg"
+      ],
+      "developer": "Zlantar",
+      "genre": "Finance"
+    },
+    {
+      "id": "1401126213",
+      "state": "ok",
+      "name": "Utgifter - Hushållsbok",
+      "subtitle": "Kassabok för mina utgifter",
+      "subtitle_state": "ok",
+      "version": "4.7.1",
+      "released": "2026-11-30T14:36:40Z",
+      "ratingCount": 0,
+      "averageRating": 0,
+      "screenshotUrls": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ef/df/9f/efdf9fe6-280c-f01e-db25-015755fc978b/0_APP_IPHONE_65_0.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/0d/29/01/0d290141-f9df-26c1-2e3c-175d14cdcf10/1_APP_IPHONE_65_1.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/49/67/6e/49676ef4-0256-60b9-f821-ffefcad09449/2_APP_IPHONE_65_2.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d0/5e/85/d05e85d0-082c-d7fe-6c10-9c8e3b5a8ab8/3_APP_IPHONE_65_3.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/6b/e0/ed/6be0ed90-4a10-952f-23fe-89ba397817f6/4_APP_IPHONE_65_4.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/1f/e7/2f/1fe72fba-b010-b2c8-f340-62575c4d4439/5_APP_IPHONE_65_5.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/9c/0d/bf/9c0dbfd3-1324-699d-dc9b-a4147be5828f/6_APP_IPHONE_65_6.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b6/84/b1/b684b16d-eb96-1ce1-30a0-a2b505b2e8b4/7_APP_IPHONE_65_7.png/320x480bb.jpg"
+      ],
+      "developer": "MBG Studio",
+      "genre": "Finance"
+    },
+    {
+      "id": "1492055171",
+      "state": "ok",
+      "name": "Expenses: Utgiftsspårare",
+      "subtitle": "Bill&Abonnemangsvy",
+      "subtitle_state": "ok",
+      "version": "4.1.12",
+      "released": "2026-11-21T21:52:28Z",
+      "ratingCount": 27,
+      "averageRating": 4.7037,
+      "screenshotUrls": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/bb/30/2a/bb302ae4-ad75-09de-543a-7099baf803c8/Swedish__U005bsv_U005d_-_iPhone_-_6.9_U0022_Display_-_1.jpeg/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/1d/a5/6a/1da56ac5-dd25-c308-1fef-98304dff0d56/Swedish__U005bsv_U005d_-_iPhone_-_6.9_U0022_Display_-_2.jpeg/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/45/c0/81/45c08154-58c5-cb00-caf7-6412967409f1/Swedish__U005bsv_U005d_-_iPhone_-_6.9_U0022_Display_-_3.jpeg/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/3f/eb/2f/3feb2f3e-7b1d-a6ed-daf4-0ff48c9f2fea/Swedish__U005bsv_U005d_-_iPhone_-_6.9_U0022_Display_-_4.jpeg/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/85/bb/08/85bb08bd-2666-83a4-697a-d7a096eb2438/Swedish__U005bsv_U005d_-_iPhone_-_6.9_U0022_Display_-_5.jpeg/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/96/fb/2d/96fb2dd8-7cfc-ff37-9c78-c52fcd9b3302/Swedish__U005bsv_U005d_-_iPhone_-_6.9_U0022_Display_-_6.jpeg/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/cf/e0/0b/cfe00b7e-eddb-e0ca-0210-5afc30896913/Swedish__U005bsv_U005d_-_iPhone_-_6.9_U0022_Display_-_7.jpeg/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/98/ad/39/98ad3994-566e-3a6b-7092-f709d7772b0d/Swedish__U005bsv_U005d_-_iPhone_-_6.9_U0022_Display_-_8.jpeg/320x480bb.jpg"
+      ],
+      "developer": "BLUE COMET LABS LLC",
+      "genre": "Finance"
+    },
+    {
+      "id": "1562877905",
+      "state": "ok",
+      "name": "Utgifter+",
+      "subtitle": "Budget Kostnader & inkomster",
+      "subtitle_state": "ok",
+      "version": "4.3",
+      "released": "2026-06-10T19:07:53Z",
+      "ratingCount": 33,
+      "averageRating": 3.57576,
+      "screenshotUrls": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/38/e0/6a/38e06a6e-e047-64fa-6f18-619ebd1b7b21/63ee31d0-d600-44db-95d6-30dd672787dc_1242x2208bb-24.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/1e/0f/c2/1e0fc2a2-3e0c-64ac-f945-ee552b15ccf1/69c4056a-ab94-4566-a4d3-dc1cdabf4e18_1242x2208bb-24_copy_2.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c8/95/a1/c895a16b-193c-3390-5fce-eb9d3de5d117/21d9db7e-ef5d-4c6a-9386-b5b60f396230_1242x2208bb-24_copy.png/392x696bb.png"
+      ],
+      "developer": "WALABOK LLC",
+      "genre": "Finance"
+    },
+    {
+      "id": "1584657093",
+      "state": "ok",
+      "name": "Budget: utgiftsspårare, pengar",
+      "subtitle": "Budget: utgiftsspårare, pengar",
+      "subtitle_state": "ok",
+      "version": "0.14.1",
+      "released": "2026-07-17T18:55:20Z",
+      "ratingCount": 39,
+      "averageRating": 4.79487,
+      "screenshotUrls": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource116/v4/22/c9/26/22c926b0-e821-789d-3d90-af81247b86f5/1a1a0a3e-f89a-4535-b949-c632c3892866_Banner_1.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource116/v4/06/da/75/06da75ac-e699-77d3-2042-866b03e31d1d/c1c9ada7-b2f3-4ee5-9c03-f4b52847a61f_Banner_2.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource126/v4/cb/01/bc/cb01bc41-8781-4208-307a-2241db22e1d0/ff5e44ca-aeb2-4d0b-94c7-4b70a5e749db_Banner_3.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource126/v4/5a/65/db/5a65dbc0-9de4-80d7-ad5f-36ae04bd1f7b/addbb333-058f-40a8-a99d-2456dd689ce1_Banner_4.png/320x480bb.jpg"
+      ],
+      "developer": "Orange Dog",
+      "genre": "Finance"
+    },
+    {
+      "id": "1621020173",
+      "state": "ok",
+      "name": "Budget Planner - Fleur",
+      "subtitle": "Spara Pengar & Expense Tracker",
+      "subtitle_state": "ok",
+      "version": "3.1.8",
+      "released": "2026-12-02T13:11:30Z",
+      "ratingCount": 189,
+      "averageRating": 4.70899,
+      "screenshotUrls": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/2c/43/94/2c43942b-7afd-bb02-7cb5-94f2ed1a89cc/1.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/93/ff/25/93ff25f9-f1cd-802f-45be-6636988f3234/2.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b0/39/90/b039906d-50de-bca4-b9e1-326f2405df36/5.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/87/5f/8d/875f8dc9-e20a-257b-f8a2-dc63fa97aa33/3.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/3a/a6/c5/3aa6c508-55eb-6187-5b8a-506b18618332/4.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/2d/62/f9/2d62f9af-cea6-4857-87c8-d7cb7d2c4566/7.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/29/bd/d3/29bdd324-f3aa-280a-de7a-271f0dd21ab9/6.png/320x480bb.jpg"
+      ],
+      "developer": "Akash Jain",
+      "genre": "Finance"
+    },
+    {
+      "id": "358228999",
+      "state": "ok",
+      "name": "Mina utgifter",
+      "subtitle": "Se vart pengarna tar vägen",
+      "subtitle_state": "ok",
+      "version": "2.4",
+      "released": "2026-12-01T20:41:19Z",
+      "ratingCount": 46,
+      "averageRating": 3.26087,
+      "screenshotUrls": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/75/9d/d5/759dd50f-7628-08ae-453e-b6bb412f7e77/01-overview-expenses.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/9e/10/dd/9e10dd24-5907-fe8d-ef46-12563464adfe/02-overview-category.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/44/35/1f/44351f8c-e105-d895-9b10-95c350845be8/04-transactions-list.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/81/5f/34/815f34a6-eb90-7c1a-5352-c2fcaa6a9ee2/05-transaction.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a1/4f/4b/a14f4b3a-8211-3e55-de6b-8d40e0652baa/06-currency.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/12/db/ef/12dbefe1-4487-8e5e-a597-9a50f9940df7/07-themes.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/76/25/3f/76253fce-9d16-9dc3-380d-0aa227f6b83c/08-recurring.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/9a/4c/7e/9a4c7ec2-e269-ff6d-66a9-d1fdd9dc061e/09-categories.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/25/d6/ce/25d6ce1b-f503-273b-13f2-3147edd3985b/10-analyzer-composite.png/320x480bb.jpg"
+      ],
+      "developer": "Block21 AB",
+      "genre": "Finance"
+    },
+    {
+      "id": "6483003786",
+      "state": "ok",
+      "name": "Fasta utgifter",
+      "subtitle": "Många bäckar små - Få koll!",
+      "subtitle_state": "ok",
+      "version": "1.5",
+      "released": "2026-03-30T20:14:48Z",
+      "ratingCount": 6,
+      "averageRating": 5,
+      "screenshotUrls": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/aa/33/f3/aa33f391-eeaf-82e7-baba-b1c8265d2db1/01.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/8f/53/a0/8f53a042-8bb0-9f74-1c52-188b02da3a26/02.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/50/d1/85/50d185ca-eff2-055c-85cc-1d9f170c9e90/03.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/40/1e/83/401e834b-2ce7-6de4-774e-46f8a8d124de/04.png/320x480bb.jpg"
+      ],
+      "developer": "Jonas Varbrand Consulting AB",
+      "genre": "Finance"
+    },
+    {
+      "id": "6499044750",
+      "state": "ok",
+      "name": "Agile Budget: Spara Pengar",
+      "subtitle": "Hushållsbudget, Ekonomi.",
+      "subtitle_state": "ok",
+      "version": "4.4.2",
+      "released": "2026-11-27T06:43:20Z",
+      "ratingCount": 20,
+      "averageRating": 5,
+      "screenshotUrls": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a7/b4/b7/a7b4b774-4cf9-3146-e6e4-9ce5b1a64a2c/Swedish_New01.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ac/12/c6/ac12c6d0-24b7-92ac-d3c4-8fa5022ff56d/Swedish_New02.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/fc/96/e0/fc96e088-e59a-6332-a1b6-794d323d6101/Swedish_New03.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f5/43/be/f543bece-a3e0-1599-c826-2b8341dc068e/Swedish_New04.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/01/cd/26/01cd268b-caae-5044-606a-d22352a0a8e7/Swedish_New05.png/320x480bb.jpg"
+      ],
+      "developer": "Artem Shyshko",
+      "genre": "Finance"
+    },
+    {
+      "id": "936422955",
+      "state": "ok",
+      "name": "Buddy: Budgetera & Spara",
+      "subtitle": "Planera utgifter & Budget",
+      "subtitle_state": "ok",
+      "version": "13.55",
+      "released": "2026-12-01T07:10:10Z",
+      "ratingCount": 2546,
+      "averageRating": 4.44108,
+      "screenshotUrls": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/09/2f/9e/092f9ea3-5c81-6869-1aad-720b96eb400b/buddy_appstore_sv_01.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/db/10/cf/db10cf6a-7a1a-b98b-72d3-ea6ecced515b/buddy_appstore_sv_02.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/2a/9e/bb/2a9ebb87-52dc-39f2-6825-57703f13840e/buddy_appstore_sv_03.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/eb/94/67/eb9467ba-a310-42f3-9781-5e6dc0cba735/buddy_appstore_sv_04.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/da/e0/14/dae014f4-036a-e416-0f2c-c19572eff687/buddy_appstore_sv_05.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/00/8e/aa/008eaa70-10d0-0ef4-8fd7-b6f22bea95e1/buddy_appstore_sv_06.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/74/46/16/74461623-e768-867e-f426-608253a2f93e/buddy_appstore_sv_07.png/320x480bb.jpg"
+      ],
+      "developer": "Buddy Budgeting AB",
+      "genre": "Finance"
+    },
+    {
+      "id": "6502218501",
+      "state": "ok",
+      "name": "Mina Utgifter: Privatekonomi",
+      "subtitle": "Koll på Pengarna: Enkel Budget",
+      "subtitle_state": "ok",
+      "version": "45.3.3",
+      "released": "2026-12-03T23:47:04Z",
+      "ratingCount": 0,
+      "averageRating": 0,
+      "screenshotUrls": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/54/2b/64/542b648e-50e5-2721-b3b2-597cd2a07bd9/01_budget.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ba/a2/c6/baa2c65e-f8c3-b9ec-6774-555d6c68015b/02_add.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/60/d7/4b/60d74be7-1d7d-76b6-c175-e899e9f660df/03_insights.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/62/d5/46/62d5465b-6be8-8b56-f6a4-7d4ce8d5b54a/04_fixed.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e6/a4/97/e6a497a1-e7f6-c16e-67c8-8637e897dd09/05_export.png/320x480bb.jpg"
+      ],
+      "developer": "Joao Victor Flores da Costa LTDA",
+      "genre": "Finance"
+    }
+  ],
+  "unreadable": [],
+  "rankings": {
+    "serp:utgifter": [
+      "1621020173",
+      "1562877905",
+      "936422955",
+      "1401126213",
+      "6483003786",
+      "6499044750",
+      "1239432790",
+      "1492055171",
+      "1584657093",
+      "358228999"
+    ]
+  }
+}

@@ -1,0 +1,93 @@
+{
+  "budsjett": {
+    "measured": true,
+    "our_rank": 191,
+    "our_rank_state": "astro-pull",
+    "top10": [
+      {
+        "id": "1621020173",
+        "name": "Budget Planner App - Fleur",
+        "subtitle": "Money Finance & Bills Tracker",
+        "ratings": 137,
+        "avg": 4.7,
+        "rank": 1
+      },
+      {
+        "id": "6810790736",
+        "name": "Lomma - Budsjett og sparing",
+        "subtitle": null,
+        "ratings": 8,
+        "avg": 5,
+        "rank": 2
+      },
+      {
+        "id": "1639140748",
+        "name": "Balance: Budgeting made easy",
+        "subtitle": "Find economic balance",
+        "ratings": 40,
+        "avg": 4.5,
+        "rank": 3
+      },
+      {
+        "id": "936422955",
+        "name": "Budget Money Planner | Buddy",
+        "subtitle": "Spending Tracker Bills Manager",
+        "ratings": 891,
+        "avg": 4.6,
+        "rank": 4
+      },
+      {
+        "id": "1212024409",
+        "name": "Monefy: Money Tracker",
+        "subtitle": "Budget & Finance Management",
+        "ratings": 301,
+        "avg": 4.5,
+        "rank": 5
+      },
+      {
+        "id": "1562877905",
+        "name": "Budget App: Expense Tracker+",
+        "subtitle": "Money Manager & Bill Planner",
+        "ratings": 24,
+        "avg": 4.1,
+        "rank": 6
+      },
+      {
+        "id": "361304891",
+        "name": "Numbers: Make Spreadsheets",
+        "subtitle": "Plan, organise and visualise",
+        "ratings": 2367,
+        "avg": 4.5,
+        "rank": 7
+      },
+      {
+        "id": "6749039650",
+        "name": "Pengefix",
+        "subtitle": null,
+        "ratings": 3,
+        "avg": 5,
+        "rank": 8
+      },
+      {
+        "id": "6749465250",
+        "name": "Splitt: Couple Finance",
+        "subtitle": "Shared bills and payday plan",
+        "ratings": 3,
+        "avg": 5,
+        "rank": 9
+      },
+      {
+        "id": "1602750979",
+        "name": "Budget Planner – Cirka",
+        "subtitle": "Track Bills, Loans & Savings",
+        "ratings": 12,
+        "avg": 3.8,
+        "rank": 10
+      }
+    ],
+    "pulled_at": "2026-12-04T17:50:10+00:00",
+    "store": "no",
+    "state": "ok",
+    "attempts": 1
+  }
+}

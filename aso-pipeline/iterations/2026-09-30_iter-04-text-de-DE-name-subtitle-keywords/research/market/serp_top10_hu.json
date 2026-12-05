@@ -1,0 +1,93 @@
+{
+  "kiadások": {
+    "measured": true,
+    "our_rank": null,
+    "our_rank_state": "unknown",
+    "top10": [
+      {
+        "id": "1401126213",
+        "name": "SpendMon - Expense Tracker",
+        "subtitle": "Simple Daily Spending Log",
+        "ratings": 8,
+        "avg": 4.9,
+        "rank": 1
+      },
+      {
+        "id": "1032467659",
+        "name": "Wallet: Budget & Money Manager",
+        "subtitle": "Personal Expense Tracker",
+        "ratings": 1678,
+        "avg": 4.5,
+        "rank": 2
+      },
+      {
+        "id": "1178825025",
+        "name": "Fast Budget - Expense Manager",
+        "subtitle": "Expense And Money Tracker",
+        "ratings": 257,
+        "avg": 4.6,
+        "rank": 3
+      },
+      {
+        "id": "635861140",
+        "name": "Money Tracker: Spendee",
+        "subtitle": "Finance & Money Dashboard",
+        "ratings": 1238,
+        "avg": 4.7,
+        "rank": 4
+      },
+      {
+        "id": "1643709686",
+        "name": "Cumo Expense Tracker",
+        "subtitle": "Track you finances with ease",
+        "ratings": 3,
+        "avg": 5,
+        "rank": 5
+      },
+      {
+        "id": "1560944312",
+        "name": "Accounting - No ads",
+        "subtitle": "Accounting App & Bookkeeping",
+        "ratings": 4,
+        "avg": 5,
+        "rank": 6
+      },
+      {
+        "id": "1320730220",
+        "name": "Expense Tracker - Money Note",
+        "subtitle": "Budget Planner & Bills Tracker",
+        "ratings": 12,
+        "avg": 4.9,
+        "rank": 7
+      },
+      {
+        "id": "6802866030",
+        "name": "Expense Tracker & Budget Log",
+        "subtitle": "Log spending, see your month",
+        "ratings": 0,
+        "avg": 0,
+        "rank": 8
+      },
+      {
+        "id": "6463366735",
+        "name": "Money Manager - SpendWave",
+        "subtitle": "Expense Tracker,Budget Planner",
+        "ratings": 2,
+        "avg": 5,
+        "rank": 9
+      },
+      {
+        "id": "6475765758",
+        "name": "Budget Planner & Expense App",
+        "subtitle": "Money Manager, Bill Organizer",
+        "ratings": 0,
+        "avg": 0,
+        "rank": 10
+      }
+    ],
+    "pulled_at": "2026-12-04T17:50:18+00:00",
+    "store": "hu",
+    "state": "ok",
+    "attempts": 1
+  }
+}

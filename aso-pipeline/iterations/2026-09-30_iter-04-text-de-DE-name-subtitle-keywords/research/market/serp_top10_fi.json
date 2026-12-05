@@ -1,0 +1,93 @@
+{
+  "budjetti": {
+    "measured": true,
+    "our_rank": null,
+    "our_rank_state": "absent",
+    "top10": [
+      {
+        "id": "1621020173",
+        "name": "Budget Planner App - Fleur",
+        "subtitle": "Money Finance & Bills Tracker",
+        "ratings": 229,
+        "avg": 4.9,
+        "rank": 1
+      },
+      {
+        "id": "1584657093",
+        "name": "Budget: expense tracker, money",
+        "subtitle": "Track, save, organize finances",
+        "ratings": 49,
+        "avg": 4.9,
+        "rank": 2
+      },
+      {
+        "id": "1212024409",
+        "name": "Monefy: Money Tracker",
+        "subtitle": "Budget & Finance Management",
+        "ratings": 218,
+        "avg": 4.3,
+        "rank": 3
+      },
+      {
+        "id": "635861140",
+        "name": "Money Tracker: Spendee",
+        "subtitle": "Finance & Money Dashboard",
+        "ratings": 298,
+        "avg": 4.3,
+        "rank": 4
+      },
+      {
+        "id": "6757117665",
+        "name": "Budjettikoutsi",
+        "subtitle": null,
+        "ratings": 4,
+        "avg": 4.8,
+        "rank": 5
+      },
+      {
+        "id": "936422955",
+        "name": "Budget Money Planner | Buddy",
+        "subtitle": "Spending Tracker Bills Manager",
+        "ratings": 183,
+        "avg": 4.5,
+        "rank": 6
+      },
+      {
+        "id": "1642319032",
+        "name": "RULEIT - Your Budget App",
+        "subtitle": "Budget with the 50/30/20 rule",
+        "ratings": 7,
+        "avg": 4.7,
+        "rank": 7
+      },
+      {
+        "id": "6770984755",
+        "name": "Purso: Budget & Debt Tracker",
+        "subtitle": "No Bank. No Cloud. Offline.",
+        "ratings": 31,
+        "avg": 4.6,
+        "rank": 8
+      },
+      {
+        "id": "6448874070",
+        "name": "BudgetPad - Savings Goals",
+        "subtitle": "Help save money + tracker",
+        "ratings": 0,
+        "avg": 0,
+        "rank": 9
+      },
+      {
+        "id": "586683407",
+        "name": "Microsoft Excel",
+        "subtitle": "Organize Your Data and Budget",
+        "ratings": 8478,
+        "avg": 4.3,
+        "rank": 10
+      }
+    ],
+    "pulled_at": "2026-12-04T17:50:04+00:00",
+    "store": "fi",
+    "state": "ok",
+    "attempts": 1
+  }
+}

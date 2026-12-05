@@ -1,0 +1,93 @@
+{
+  "control de gastos": {
+    "measured": true,
+    "our_rank": null,
+    "our_rank_state": "absent",
+    "top10": [
+      {
+        "id": "1510997753",
+        "name": "Gestor de gastos, ingresos",
+        "subtitle": "Gestor de gastos, ingresos",
+        "ratings": 5585,
+        "avg": 4.9,
+        "rank": 1
+      },
+      {
+        "id": "6739777905",
+        "name": "Control de Gastos - Soldi",
+        "subtitle": "Finanzas y Ahorro",
+        "ratings": 1257,
+        "avg": 4.8,
+        "rank": 2
+      },
+      {
+        "id": "1621020173",
+        "name": "Gestor de Gastos - Fleur",
+        "subtitle": "Control de Gastos Mes y Budget",
+        "ratings": 394,
+        "avg": 4.7,
+        "rank": 3
+      },
+      {
+        "id": "1212024409",
+        "name": "Monefy: Control de gastos",
+        "subtitle": "Dinero, bancos, presupuestos",
+        "ratings": 3853,
+        "avg": 4.6,
+        "rank": 4
+      },
+      {
+        "id": "1204316311",
+        "name": "Control de gastos y dinero",
+        "subtitle": "Registrar gastos y presupuesto",
+        "ratings": 2345,
+        "avg": 4.5,
+        "rank": 5
+      },
+      {
+        "id": "560481810",
+        "name": "Registro Contable : Gastos",
+        "subtitle": "Rastreador de dinero",
+        "ratings": 2518,
+        "avg": 4.8,
+        "rank": 6
+      },
+      {
+        "id": "6786231780",
+        "name": "mibu: control de gastos",
+        "subtitle": "Finanzas personales y ahorro",
+        "ratings": 5,
+        "avg": 4.8,
+        "rank": 7
+      },
+      {
+        "id": "6787686922",
+        "name": "Rata y Fina: Control de Gastos",
+        "subtitle": "Descubre dónde se va tu dinero",
+        "ratings": 243,
+        "avg": 3.4,
+        "rank": 8
+      },
+      {
+        "id": "1032467659",
+        "name": "Wallet - Finanzas personales",
+        "subtitle": "Dinero, bancos, presupuestos",
+        "ratings": 1008,
+        "avg": 4.4,
+        "rank": 9
+      },
+      {
+        "id": "672220319",
+        "name": "Fintonic | Ahorra y finánciate",
+        "subtitle": "Control de gastos y préstamos",
+        "ratings": 25918,
+        "avg": 4.3,
+        "rank": 10
+      }
+    ],
+    "pulled_at": "2026-12-04T17:50:46+00:00",
+    "store": "es",
+    "state": "ok",
+    "attempts": 1
+  }
+}

@@ -1,0 +1,93 @@
+{
+  "udgifter": {
+    "measured": true,
+    "our_rank": null,
+    "our_rank_state": "absent",
+    "top10": [
+      {
+        "id": "804678749",
+        "name": "Lommebudget - styr på pengene",
+        "subtitle": null,
+        "ratings": 444,
+        "avg": 4.2,
+        "rank": 1
+      },
+      {
+        "id": "1562877905",
+        "name": "Budget App: Expense Tracker+",
+        "subtitle": "Money Manager & Bill Planner",
+        "ratings": 6,
+        "avg": 4.3,
+        "rank": 2
+      },
+      {
+        "id": "1621020173",
+        "name": "Budget Planner App - Fleur",
+        "subtitle": "Money Finance & Bills Tracker",
+        "ratings": 41,
+        "avg": 4.6,
+        "rank": 3
+      },
+      {
+        "id": "1615436711",
+        "name": "Min Strøm: Energy Prices",
+        "subtitle": "See costs. Check your bill",
+        "ratings": 36126,
+        "avg": 4.4,
+        "rank": 4
+      },
+      {
+        "id": "1584657093",
+        "name": "Budget: expense tracker, money",
+        "subtitle": "Track, save, organize finances",
+        "ratings": 3,
+        "avg": 5,
+        "rank": 5
+      },
+      {
+        "id": "465909912",
+        "name": "MoneyControl Spending Tracker",
+        "subtitle": "Budget Planner & Money Manager",
+        "ratings": 4,
+        "avg": 4.8,
+        "rank": 6
+      },
+      {
+        "id": "1487753318",
+        "name": "Fuelio: MPG & Mileage Tracker",
+        "subtitle": "Fuel Prices & Car Costs",
+        "ratings": 5,
+        "avg": 4.6,
+        "rank": 7
+      },
+      {
+        "id": "1212024409",
+        "name": "Monefy: Money Tracker",
+        "subtitle": "Budget & Finance Management",
+        "ratings": 41,
+        "avg": 4.6,
+        "rank": 8
+      },
+      {
+        "id": "1401126213",
+        "name": "SpendMon - Expense Tracker",
+        "subtitle": "Simple Daily Spending Log",
+        "ratings": 3,
+        "avg": 4.3,
+        "rank": 9
+      },
+      {
+        "id": "1501073327",
+        "name": "My expense monitor",
+        "subtitle": null,
+        "ratings": 0,
+        "avg": 0,
+        "rank": 10
+      }
+    ],
+    "pulled_at": "2026-12-04T17:49:57+00:00",
+    "store": "dk",
+    "state": "ok",
+    "attempts": 1
+  }
+}

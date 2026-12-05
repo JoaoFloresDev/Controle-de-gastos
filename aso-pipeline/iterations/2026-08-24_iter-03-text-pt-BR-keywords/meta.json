@@ -86,5 +86,62 @@
     "D14": "2026-09-08",
     "D28": "2026-09-22"
   },
-  "name_reverted_2026-08-25": "João encerrou o teste do angulo \"casal\": name pt-BR voltou de \"Meus Gastos: Casal e Despesas\" para \"Meus Gastos: Contas e Despesas\" (o valor pre-iter-02). O subtitle \"Financas do casal e pessoais\" segue como estava — nao foi pedido. Coerente com o estagio 3, que provou no source que o app nao entrega nada de casal (sem pagador/participante em CardModel, Firestore todo por userId) — \"casal\" era so posicionamento de loja."
+  "name_reverted_2026-08-25": "João encerrou o teste do angulo \"casal\": name pt-BR voltou de \"Meus Gastos: Casal e Despesas\" para \"Meus Gastos: Contas e Despesas\" (o valor pre-iter-02). O subtitle \"Financas do casal e pessoais\" segue como estava — nao foi pedido. Coerente com o estagio 3, que provou no source que o app nao entrega nada de casal (sem pagador/participante em CardModel, Firestore todo por userId) — \"casal\" era so posicionamento de loja.",
+  "live_at": "2026-08-28",
+  "live_basis_note": "READY_FOR_SALE da versao portadora 45.3.1 (iTunes currentVersionReleaseDate 2026-08-28). Conferido na ASC em 01/10/2026 que nenhuma outra versao foi criada entre o deploy (2026-08-25) e essa, logo o texto subiu com ela.",
+  "results": {
+    "final": {
+      "alvo_antes": 64,
+      "alvo_depois": 45,
+      "RR": 0.703,
+      "IC_low": 0.48,
+      "IC_high": 1.03,
+      "controle_mediana": null,
+      "n_alvo": 45,
+      "alvo_paises": [
+        "BR"
+      ],
+      "outros_antes": 79,
+      "outros_depois": 138,
+      "RR_outros": 1.747,
+      "IC_outros": [
+        1.325,
+        2.303
+      ],
+      "controle_apps": [],
+      "n_controles": 0,
+      "janela": {
+        "antes": [
+          "2026-07-29",
+          "2026-08-27"
+        ],
+        "depois": [
+          "2026-08-28",
+          "2026-09-26"
+        ],
+        "dias_antes": 30,
+        "dias_depois": 30,
+        "completa": true
+      },
+      "metodo": "Sales Report 1* apenas; RR depois/antes por dia; IC 95% poisson; controle = mediana de apps sem release/PPO/texto na janela",
+      "veredito": "não é do texto",
+      "motivo": "alvo RR 0.70 [0.48, 1.03] dentro do ruído; ganho só fora do país-alvo (RR 1.75)",
+      "fonte": "pull_analytics.py",
+      "computed_at": "2026-10-01T15:34:08Z",
+      "controle_tipo": "relaxado (sem release nem texto; PPO ignorado) — só 0 app(s) no estrito",
+      "mode": "standard",
+      "confounders": {
+        "algorithm_changes": {
+          "state": "ok",
+          "events": [],
+          "isolavel": true
+        }
+      }
+    },
+    "verdict": "nao_funcionou",
+    "verdict_why": "tirou 4 palavras vivas e pôs termos sem busca · Brasil −41%, Alemanha +8% · Brasil já vinha caindo",
+    "verdict_at": "2026-11-02",
+    "verdict_number": "−27% impressões BR/DE · n 90 → 66/dia",
+    "verdict_live_at": "2026-08-28"
+  }
 }

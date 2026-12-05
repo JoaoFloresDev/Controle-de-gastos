@@ -1,0 +1,261 @@
+{
+  "generator": "market_intel.py",
+  "country": "es",
+  "date": "2026-12-04",
+  "pulled_at": "2026-12-04T17:54:30+00:00",
+  "apps": [
+    {
+      "id": "1032467659",
+      "state": "ok",
+      "name": "Wallet - Finanzas personales",
+      "subtitle": "Dinero, bancos, presupuestos",
+      "subtitle_state": "ok",
+      "version": "5.7.7",
+      "released": "2026-11-18T07:41:15Z",
+      "ratingCount": 1008,
+      "averageRating": 4.38293,
+      "screenshotUrls": [
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e2/e4/9c/e2e49c59-9559-8058-dff7-d8452b02bc75/35a66acf-02fb-4b31-a641-038bd7128421_5.5_Iphone6_plus_Img_1.jpg/392x696bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/09/d2/9d/09d29dad-47c4-a880-966b-e88ab37a59fa/ad58949d-ad42-4057-91b6-bde1dfd6b4a6_5.5_Iphone6_plus_Img_2.jpg/392x696bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e1/9f/91/e19f91c8-457e-ea3f-dda4-406c411b72cc/8d8663ce-f849-403b-a8a6-c199ada5e4fa_5.5_Iphone6_plus_Img_3.jpg/392x696bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/5d/f1/7e/5df17e3f-3a9d-3903-63f6-e751c5333341/ff61bc64-a22c-484a-bb7f-df0a55b612b4_5.5_Iphone6_plus_Img_4.jpg/392x696bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b5/4e/ed/b54eed61-16e9-1eb7-8125-a8ebf5e344ad/6231c063-1cf6-4216-9133-fd1f9efa95cd_5.5_Iphone6_plus_Img_5.jpg/392x696bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ea/da/1a/eada1a0a-6788-5114-e480-c855f4a48892/0b274359-f0e2-48f5-9fdb-bcc24ebbaef7_5.5_Iphone6_plus_Img_6.jpg/392x696bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b6/b4/f8/b6b4f8ea-9204-59cd-dc7d-88a5a20f6424/8800e3f7-e968-4f77-aa02-570da9e08633_5.5_Iphone6_plus_Img_7.jpg/392x696bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/da/e8/ad/dae8ad86-2839-ed92-01c3-e8a55e072d05/46e7d1d5-3e6b-4cc5-8429-f2ebc682beae_5.5_Iphone6_plus_Img_9.jpg/392x696bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c8/88/10/c888101e-e3a3-880d-320b-d6c665b686fc/f77de69f-2205-48b7-9a51-e071d87e3f16_5.5_Iphone6_plus_Img_9-2.jpg/392x696bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/1f/87/2f/1f872fbf-2949-cadf-1b6e-2efbe5fb0078/22e2bcd4-76ea-4217-a351-8ab8208df822_5.5_Iphone6_plus_Img_9-3.jpg/392x696bb.jpg"
+      ],
+      "developer": "BudgetBakers s.r.o.",
+      "genre": "Finance"
+    },
+    {
+      "id": "1204316311",
+      "state": "ok",
+      "name": "Control de gastos y dinero",
+      "subtitle": "Registrar gastos y presupuesto",
+      "subtitle_state": "ok",
+      "version": "1.5.4",
+      "released": "2023-12-09T19:20:22Z",
+      "ratingCount": 2345,
+      "averageRating": 4.49467,
+      "screenshotUrls": [
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple123/v4/05/9b/26/059b26e1-7a80-9d43-f78e-556f6a80fd7b/pr_source.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple123/v4/5a/96/9c/5a969ca0-d25f-b430-400f-b6dfaab13472/pr_source.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple123/v4/97/84/f2/9784f2cd-428c-c3df-2431-a28b8207c368/pr_source.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple113/v4/10/83/16/10831627-311a-fb75-49e3-dfe2e22b11cb/pr_source.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple123/v4/cb/d4/f5/cbd4f5fe-171e-be39-6cca-554ed4d857bb/pr_source.png/392x696bb.png"
+      ],
+      "developer": "Alin Sorin Cuc",
+      "genre": "Finance"
+    },
+    {
+      "id": "1212024409",
+      "state": "ok",
+      "name": "Monefy: Control de gastos",
+      "subtitle": "Dinero, bancos, presupuestos",
+      "subtitle_state": "ok",
+      "version": "1.11.4",
+      "released": "2026-12-04T05:33:03Z",
+      "ratingCount": 3853,
+      "averageRating": 4.59772,
+      "screenshotUrls": [
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple123/v4/3c/b9/ad/3cb9ad6a-420b-e5e4-6d04-8e46b1bbc7cc/pr_source.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple123/v4/97/0b/8b/970b8b6c-8ac2-1461-19d1-e3ce73013cc4/pr_source.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple123/v4/b6/1a/b2/b61ab240-84f3-1275-cf01-f180c8c4b8d2/pr_source.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple123/v4/33/b9/16/33b91638-6d26-f4bd-662b-c3de3983192b/pr_source.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple113/v4/db/54/8c/db548cf3-9a12-c937-33dd-1483525b2514/pr_source.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple113/v4/4c/8e/b5/4c8eb5bb-8239-c0d6-bc3c-56c3053d6769/pr_source.png/392x696bb.png"
+      ],
+      "developer": "Reflective Technologies ApS",
+      "genre": "Finance"
+    },
+    {
+      "id": "1510997753",
+      "state": "ok",
+      "name": "Gestor de gastos, ingresos",
+      "subtitle": "Gestor de gastos, ingresos",
+      "subtitle_state": "ok",
+      "version": "1.16.0",
+      "released": "2026-11-11T23:29:35Z",
+      "ratingCount": 5585,
+      "averageRating": 4.90242,
+      "screenshotUrls": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource124/v4/ab/0b/09/ab0b09c6-f0d8-3708-a462-1c25c4603d2d/642114b6-522d-4581-bf5f-ff82f14ecce7_Screen_1242x2208px_IPhone8_01_ES.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource124/v4/8c/b5/33/8cb533be-8aa0-f58e-4001-6552fa76fcab/3d560794-4921-4d60-8b8f-d1d1b0fd054f_Screen_1242x2208px_IPhone8_02_ES.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource114/v4/d2/e3/ca/d2e3ca70-fc54-3751-7f7d-3906faaa8f9e/ba4f75a7-1c49-4383-8ec9-74515d2700e6_Screen_1242x2208px_IPhone8_03_ES.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource124/v4/a6/32/7a/a6327a97-bfa2-cdea-7247-9f47096a0b5b/057697cb-6bb6-4c99-82fe-c11dc0eb799f_Screen_1242x2208px_IPhone8_04_ES.png/392x696bb.png"
+      ],
+      "developer": "Orange Dog",
+      "genre": "Finance"
+    },
+    {
+      "id": "1621020173",
+      "state": "ok",
+      "name": "Gestor de Gastos - Fleur",
+      "subtitle": "Control de Gastos Mes y Budget",
+      "subtitle_state": "ok",
+      "version": "3.1.8",
+      "released": "2026-12-02T13:11:30Z",
+      "ratingCount": 394,
+      "averageRating": 4.73604,
+      "screenshotUrls": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/24/c9/17/24c9171a-f654-179f-93f2-49011e500993/1.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/07/32/34/073234cf-8662-3043-163e-44b353fb7069/2.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/80/aa/e6/80aae615-ffd7-b9d5-b6bd-cb29213cca44/5.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5d/65/ea/5d65ea21-9e03-7929-13c1-844d12b29978/3.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/7d/7d/60/7d7d60e2-bb80-5b55-e569-16a3f3b105d2/4.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a6/af/ac/a6afac8a-36f2-5e72-c7fe-1c8628569f04/7.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f8/03/f7/f803f707-9f4a-bf9d-c1ba-414ef463e89f/6.png/320x480bb.jpg"
+      ],
+      "developer": "Akash Jain",
+      "genre": "Finance"
+    },
+    {
+      "id": "560481810",
+      "state": "ok",
+      "name": "Registro Contable : Gastos",
+      "subtitle": "Rastreador de dinero",
+      "subtitle_state": "ok",
+      "version": "2.16.2",
+      "released": "2026-11-30T01:49:59Z",
+      "ratingCount": 2518,
+      "averageRating": 4.78275,
+      "screenshotUrls": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource114/v4/d0/5c/a4/d05ca415-fb91-04b1-4485-4a0f7603351e/f2cb8063-1444-4f07-8aac-373e403603c1_iPhonePlus_U0028ENG_U0029_-_1.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource114/v4/6d/c2/9b/6dc29bda-6984-36e1-3db3-ff15da676daf/e43d0a5c-2937-40b1-a2b2-577217aec852_iPhonePlus_U0028ENG_U0029_-_2.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource124/v4/e3/a6/10/e3a610ed-91f7-6f4e-edbd-09e2fc1b7235/04f3f0e3-7656-4d58-9e4a-ff96170c3660_iPhonePlus_U0028ENG_U0029_-_3.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource124/v4/43/7d/41/437d41eb-9246-8a90-7cd5-7442ae02aa6b/3b063284-8050-4209-a960-5119190c92fd_iPhonePlus_U0028ENG_U0029_-_4.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource114/v4/05/6e/66/056e6613-ca47-9888-b81d-99b56ca0f99f/76803027-792b-46f5-b599-1f09e2abe972_iPhonePlus_U0028ENG_U0029_-_5.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource114/v4/02/39/08/02390897-f35d-412d-d1f2-fc31d7dbe441/5ad989ef-236c-4a45-845e-86a9443555b8_iPhonePlus_U0028ENG_U0029_-_6.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource124/v4/68/e6/a7/68e6a7d1-99b1-9ca9-3a75-eb23a1eedba7/4dae8de4-96a5-4e71-aece-9905ed3bec48_iPhonePlus_U0028ENG_U0029_-_7.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource124/v4/4e/66/8e/4e668eec-ada1-7c1a-75d3-9c5d96945ae1/7e0728d0-e007-4af1-b96d-42ae7bcf67ef_iPhonePlus_U0028ENG_U0029_-_8.png/392x696bb.png"
+      ],
+      "developer": "Realbyte Inc.",
+      "genre": "Finance"
+    },
+    {
+      "id": "672220319",
+      "state": "ok",
+      "name": "Fintonic | Ahorra y finánciate",
+      "subtitle": "Control de gastos y préstamos",
+      "subtitle_state": "ok",
+      "version": "10.2.0",
+      "released": "2026-11-26T22:02:59Z",
+      "ratingCount": 25918,
+      "averageRating": 4.30766,
+      "screenshotUrls": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/2a/b2/11/2ab211ca-52f1-b72f-97e7-774b5c5c10c0/1B.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/9d/a4/67/9da467f4-fa45-5b59-f08e-e6e3a6798bc6/2B.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b8/67/ef/b867ef0c-303a-48b5-f1a9-5312db78dfc9/3B.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/97/e7/32/97e7323f-0df2-ad35-f4c1-dcf728272feb/4B.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f3/a1/03/f3a10390-128c-42f5-35ef-789f5e1a68eb/5B.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/8d/8f/da/8d8fda99-e1c6-620e-b33d-8ba837675563/6B.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/46/9e/4f/469e4f2d-1da6-503e-273e-2b915b032ea3/7B.png/392x696bb.png"
+      ],
+      "developer": "Fintonic Servicios Financieros SL",
+      "genre": "Finance"
+    },
+    {
+      "id": "6739777905",
+      "state": "ok",
+      "name": "Control de Gastos - Soldi",
+      "subtitle": "Finanzas y Ahorro",
+      "subtitle_state": "ok",
+      "version": "1.3.0",
+      "released": "2026-10-21T22:05:38Z",
+      "ratingCount": 1257,
+      "averageRating": 4.76293,
+      "screenshotUrls": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/44/55/eb/4455eb5e-41b5-dd32-36cc-f985322ee665/screenshot0.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/58/43/f5/5843f57d-53da-8115-fd16-07e05046c1d8/screenshot0-1.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/57/84/2e/57842eb5-6ebb-2034-259b-da6978cac39c/screenshot0__U00284_U0029.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/72/62/f8/7262f84b-6d3c-4d2a-8154-220af5ba6323/screenshot0-3.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/7e/47/cc/7e47ccda-8563-3d56-2674-622983238724/screenshot0-4.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/4a/57/10/4a5710e9-08e9-69b4-8f06-3bfb2acf5769/screenshot0-5.png/320x480bb.jpg"
+      ],
+      "developer": "Alex Martinez",
+      "genre": "Finance"
+    },
+    {
+      "id": "6786231780",
+      "state": "ok",
+      "name": "mibu: control de gastos",
+      "subtitle": "Finanzas personales y ahorro",
+      "subtitle_state": "ok",
+      "version": "1.2.6",
+      "released": "2026-12-04T08:38:51Z",
+      "ratingCount": 5,
+      "averageRating": 4.8,
+      "screenshotUrls": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/fe/9d/81/fe9d81f1-c375-d033-7d2e-dfd1820d83c6/CAPTURA_22.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/9f/c0/be/9fc0be07-d425-09b2-4117-719baffcc451/CAPTURA_23.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e3/80/25/e38025ae-b8e3-afb7-a1d7-13a78368c955/CAPTURA_24.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/9b/61/91/9b61915c-d88c-4b6d-e018-a7b18acd0a6d/CAPTURA_29.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d8/0e/4d/d80e4dfa-764a-8e70-1d38-b104ddd7904a/CAPTURA_25.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/9b/1e/5f/9b1e5f9c-8817-52ae-edbe-3f6bb3c645c7/CAPTURA_26.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/5c/d6/6f/5cd66fc4-186d-ff26-7cfc-cd7d36f67f71/CAPTURA_27.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d3/79/e1/d379e195-8630-c1b1-bf60-8385a5110b1d/CAPTURA_28.png/320x480bb.jpg"
+      ],
+      "developer": "Marina Nieblas Gallardo",
+      "genre": "Finance"
+    },
+    {
+      "id": "6787686922",
+      "state": "ok",
+      "name": "Rata y Fina: Control de Gastos",
+      "subtitle": "Descubre dónde se va tu dinero",
+      "subtitle_state": "ok",
+      "version": "6.5.3",
+      "released": "2026-11-05T13:37:56Z",
+      "ratingCount": 243,
+      "averageRating": 3.39095,
+      "screenshotUrls": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/71/aa/fb/71aafbd8-1be1-510d-d4a6-25921421b4e3/01.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/40/01/87/400187f1-32db-3bed-7960-1059136bace5/02.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/0c/51/59/0c5159d0-48ef-5b90-3bbd-eebdc4af7e56/03.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/05/b3/77/05b37774-b5e6-6952-31f6-34a8159daba5/04.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/0f/6a/bb/0f6abbc9-de96-6056-05b4-f64a24150f69/05.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/9b/78/55/9b785576-88ae-8fcc-9c77-424356ae6012/06.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/3c/dc/19/3cdc19a1-1ae2-0a2c-ad87-0bd5aa08be60/07.png/320x480bb.jpg"
+      ],
+      "developer": "RATA Y FINA, S.L.",
+      "genre": "Finance"
+    },
+    {
+      "id": "6502218501",
+      "state": "ok",
+      "name": "Mis Gastos: Cuentas y Dinero",
+      "subtitle": "Control financiero de gastos",
+      "subtitle_state": "ok",
+      "version": "45.3.3",
+      "released": "2026-12-03T23:47:04Z",
+      "ratingCount": 0,
+      "averageRating": 0,
+      "screenshotUrls": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/79/df/07/79df0745-b4f1-0ba0-63e2-4192415dc2ed/01_budget.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/7f/34/d0/7f34d013-0093-bfb3-c1e4-416589c02f31/02_add.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d8/51/8e/d8518ef6-17be-7aab-8fab-2d0f938d54e1/03_insights.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/59/d4/1e/59d41e33-4297-cc4d-a805-c151efa8b7d3/04_fixed.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/4d/8c/85/4d8c85d9-5111-c0f0-dcf5-da9b3c781c80/05_export.png/320x480bb.jpg"
+      ],
+      "developer": "Joao Victor Flores da Costa LTDA",
+      "genre": "Finance"
+    }
+  ],
+  "unreadable": [],
+  "rankings": {
+    "serp:control de gastos": [
+      "1510997753",
+      "6739777905",
+      "1621020173",
+      "1212024409",
+      "1204316311",
+      "560481810",
+      "6786231780",
+      "6787686922",
+      "1032467659",
+      "672220319"
+    ]
+  }
+}

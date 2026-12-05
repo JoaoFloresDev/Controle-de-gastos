@@ -3,7 +3,7 @@
   "type": "text",
   "locale": "de-DE (primary target)",
   "field": "name-subtitle-keywords",
-  "status": "staged",
+  "status": "live",
   "started_at": "2026-09-30",
   "planned_close_at": "2026-10-28",
   "actual_closed_at": null,
@@ -88,8 +88,7 @@
         "downloads_per_day": 6.2,
         "downloads_delta_pct": 9,
         "impressions_per_day": 500,
-        "impressions_delta_pct": 11,
-        "probability_pct": 45
+        "impressions_delta_pct": 11
       },
       "bold": {
         "dominate_de_at_target": 8,
@@ -98,7 +97,6 @@
         "downloads_delta_pct": 25,
         "impressions_per_day": 560,
         "impressions_delta_pct": 24,
-        "probability_pct": 25,
         "is_official_target": true
       },
       "aspiracional_90d": {
@@ -114,7 +112,7 @@
     "go_no_go_threshold": "Sucesso = >=6 dos 11 DOMINATE alemaes na posicao-alvo em D28. Abaixo disso, a hipotese de texto esta fraca e a proxima alavanca deste app NAO e mais texto: e ratings (BR/DE) e conversao (prints/PPO)."
   },
   "research_done": true,
-  "deployed": false,
+  "deployed": true,
   "deploy_commit": null,
   "results": {
     "baseline": {
@@ -424,27 +422,23 @@
     "checkpoints": [
       {
         "day": 7,
-        "date": "live_at+7 (estimativa 2026-10-13)",
-        "purpose": "Sinal precoce de INDEXACAO, nao de instalacao. ausgaben kategorien em #1; budget kategorien saiu de #11; widget/offline alemaes aparecendo em qualquer rank; as 26 posicoes alemas protegidas TODAS ainda de pe (se alguma sumiu, um token saiu por acidente). Queda de instalacao em D7 e esperada: o re-index do pt-BR tira as 40 posicoes do cluster antes de as composicoes novas indexarem.",
-        "metrics_file": "metrics/d07.json"
+        "date": "2026-12-10",
+        "phase": "reindex"
       },
       {
         "day": 14,
-        "date": "live_at+14 (estimativa 2026-10-20)",
-        "purpose": "ausgabenkontrolle <= #3; as 47 posicoes do pt-BR de pe e offline indexado em financas pessoais offline; impressoes +10%. Oraculo do peso 7x: se budget kategorien continuar em #11, o upgrade de NAME nao valeu — plano B e devolver Budget ao subtitle.",
-        "metrics_file": "metrics/d14.json"
+        "date": "2026-12-17",
+        "phase": "first_read"
       },
       {
         "day": 21,
-        "date": "live_at+21 (estimativa 2026-10-27)",
-        "purpose": ">=6 dos 11 DOMINATE alemaes na posicao-alvo; instalacoes >=6,0/dia; media e texto das reviews BR em observacao (casal mantido: se a media cair com reviews citando conta compartilhada, e o gatilho 1 da variante B).",
-        "metrics_file": "metrics/d21.json"
+        "date": "2026-12-24",
+        "phase": "first_read"
       },
       {
         "day": 28,
-        "date": "live_at+28 (estimativa 2026-11-03)",
-        "purpose": "Veredito. Sucesso = >=6 DOMINATE na meta (conservador) ou >=8 (bold). results.final SEM intervalo de confianca — declarar isso no texto do veredito.",
-        "metrics_file": "metrics/d28.json"
+        "date": "2026-12-31",
+        "phase": "final"
       }
     ],
     "rollback_triggers": [
@@ -460,7 +454,8 @@
       ">=8 dos 11 DOMINATE alemaes na meta antes de D21 -> reforcar o cluster no promotional_text alemao e reavaliar subir fixkosten para o NAME.",
       "budget kategorien saltar para top-5 antes de D14 (prova do peso 7x) -> aplicar o mesmo movimento de separador/promocao de NAME nos locales cujo NAME tem folga (ko 15/30, ja 14/30, zh-Hans 11/30).",
       "Ratings BR passarem de 25 -> o gate rating-first deixa de reprovar e a proxima iteracao pode ser agressiva de verdade."
-    ]
+    ],
+    "d0_check_at": null
   },
   "confidence_limits": {
     "gates_failed_and_overridden": {
@@ -874,13 +869,16 @@
     "note": "45.4.0 ja existia no macOS (READY_FOR_SALE) mas NAO no iOS — colisao conferida com filter[platform]=IOS antes do POST (LEARNINGS #85b)."
   },
   "carrier_version": {
-    "version": "45.4.0",
+    "version": "45.3.3",
     "id": "61e6fb32-27fc-41d2-aa6f-4cdb75e19a99",
-    "state": "PREPARE_FOR_SUBMISSION"
+    "state": "READY_FOR_SALE",
+    "build": "44",
+    "build_uploaded": "2026-12-03",
+    "version_string_note": "o mesmo id 61e6fb32 foi criado como 45.4.0 em 01/10 e saiu como 45.3.3 (build 44). 45.4.0 nas Sales desde 09/09 e a versao macOS, nao esta."
   },
-  "live_at": null,
-  "reaches_users_when": "O texto NAO esta no ar. Ele so chega ao usuario quando a 45.4.0 for submetida E aprovada E ficar READY_FOR_SALE. O PATCH de 2026-10-01 nao e D0 (aso_efficacy regra 1). Enquanto isso o publico ve a 45.3.1. D7/14/21/28 contam de live_at, nunca deste PATCH; recalcular com pull_analytics.py d0 --live-at <dia> --write-meta.",
-  "metrics_d00_baseline_exists": false,
+  "live_at": "2026-12-03",
+  "reaches_users_when": "NO AR desde 2026-12-03 (provisorio) com a 45.3.3 (build 44, id 61e6fb32) READY_FOR_SALE. D0 gravado em 2026-12-04 pelo aso-d0-recorder.",
+  "metrics_d00_baseline_exists": true,
   "deploy_verification": {
     "read_back": "29/29 locales x 4 campos (name, subtitle, keywords, description) conferidos com len() do Python: 116/116 iguais ao proposto.",
     "deploy_verifier": "rodou independente (GET-only): 232/232 asserts, 0 divergencias, 0 correcoes. Confirmou que a appInfo LIVE 1c8c1360 e a versao LIVE 45.3.1 ficaram intocadas e que os ids das duas arvores nao se cruzam.",
@@ -933,5 +931,16 @@
       "protection": "6 posições ≤#50 (ja #5/#23/#45, zh-Hans #2/#29/#44) cobertas",
       "evidence": "research/rebuild_ja_zh_deploy_2026-10-01.json"
     }
-  ]
+  ],
+  "mode": "standard",
+  "quarantine": {
+    "before_days": 14,
+    "after_days": 30
+  },
+  "metrics": {
+    "d00_baseline": "metrics/d00_baseline.json"
+  },
+  "live_version": "45.3.3",
+  "live_at_source": "PROVISORIO: dia em que a ASC mostrou READY_FOR_SALE (reviewSubmission 8087c9b6 enviada 2026-12-03T20:32Z, historico web 03/12 20:47; GET appStoreVersions 2026-12-04 = READY_FOR_SALE). Sales ainda sem nenhuma linha 7* da 45.3.3 (cache ate 2026-12-03, arquivo de 03/12 parcial). Re-checar: 1o dia de Sales com >=3 updates 7* da 45.3.3; se != 2026-12-03, refazer pull_analytics.py d0 --live-at <dia> --write-meta.",
+  "live_at_provisional": true
 }

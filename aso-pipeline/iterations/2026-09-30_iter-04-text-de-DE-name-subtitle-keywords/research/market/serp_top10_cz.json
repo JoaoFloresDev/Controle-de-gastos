@@ -1,0 +1,93 @@
+{
+  "výdaje": {
+    "measured": true,
+    "our_rank": 68,
+    "our_rank_state": "astro-pull",
+    "top10": [
+      {
+        "id": "1621020173",
+        "name": "Budget Planner App - Fleur",
+        "subtitle": "Money Finance & Bills Tracker",
+        "ratings": 164,
+        "avg": 4.8,
+        "rank": 1
+      },
+      {
+        "id": "1584657093",
+        "name": "Budget: expense tracker, money",
+        "subtitle": "Track, save, organize finances",
+        "ratings": 88,
+        "avg": 4.9,
+        "rank": 2
+      },
+      {
+        "id": "1032467659",
+        "name": "Wallet: Budget & Money Manager",
+        "subtitle": "Personal Expense Tracker",
+        "ratings": 3556,
+        "avg": 4.5,
+        "rank": 3
+      },
+      {
+        "id": "635861140",
+        "name": "Money Tracker: Spendee",
+        "subtitle": "Finance & Money Dashboard",
+        "ratings": 5985,
+        "avg": 4.6,
+        "rank": 4
+      },
+      {
+        "id": "1264730676",
+        "name": "MyExpenses app",
+        "subtitle": "Spendings under your control",
+        "ratings": 34,
+        "avg": 4.6,
+        "rank": 5
+      },
+      {
+        "id": "1617877213",
+        "name": "Monee - Budget Planner App",
+        "subtitle": "Money & Expense Tracker",
+        "ratings": 68,
+        "avg": 5,
+        "rank": 6
+      },
+      {
+        "id": "1178825025",
+        "name": "Fast Budget - Expense Manager",
+        "subtitle": "Expense And Money Tracker",
+        "ratings": 109,
+        "avg": 4.5,
+        "rank": 7
+      },
+      {
+        "id": "1401126213",
+        "name": "SpendMon - Expense Tracker",
+        "subtitle": "Simple Daily Spending Log",
+        "ratings": 4,
+        "avg": 4.5,
+        "rank": 8
+      },
+      {
+        "id": "896515327",
+        "name": "Home Budget Manager Lite",
+        "subtitle": "Manage Account, Bills, Budget",
+        "ratings": 2,
+        "avg": 4.5,
+        "rank": 9
+      },
+      {
+        "id": "1170797647",
+        "name": "Money Manager: Expense Tracker",
+        "subtitle": "Budget & Subscription Planner",
+        "ratings": 285,
+        "avg": 4.7,
+        "rank": 10
+      }
+    ],
+    "pulled_at": "2026-12-04T17:50:17+00:00",
+    "store": "cz",
+    "state": "ok",
+    "attempts": 1
+  }
+}

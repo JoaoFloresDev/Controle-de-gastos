@@ -1,0 +1,93 @@
+{
+  "utgifter": {
+    "measured": true,
+    "our_rank": 112,
+    "our_rank_state": "astro-pull",
+    "top10": [
+      {
+        "id": "1621020173",
+        "name": "Budget Planner - Fleur",
+        "subtitle": "Spara Pengar & Expense Tracker",
+        "ratings": 189,
+        "avg": 4.7,
+        "rank": 1
+      },
+      {
+        "id": "1562877905",
+        "name": "Utgifter+",
+        "subtitle": "Budget Kostnader & inkomster",
+        "ratings": 33,
+        "avg": 3.6,
+        "rank": 2
+      },
+      {
+        "id": "936422955",
+        "name": "Buddy: Budgetera & Spara",
+        "subtitle": "Planera utgifter & Budget",
+        "ratings": 2546,
+        "avg": 4.4,
+        "rank": 3
+      },
+      {
+        "id": "1401126213",
+        "name": "Utgifter - Hushållsbok",
+        "subtitle": "Kassabok för mina utgifter",
+        "ratings": 0,
+        "avg": 0,
+        "rank": 4
+      },
+      {
+        "id": "6483003786",
+        "name": "Fasta utgifter",
+        "subtitle": "Många bäckar små - Få koll!",
+        "ratings": 6,
+        "avg": 5,
+        "rank": 5
+      },
+      {
+        "id": "6499044750",
+        "name": "Agile Budget: Spara Pengar",
+        "subtitle": "Hushållsbudget, Ekonomi.",
+        "ratings": 20,
+        "avg": 5,
+        "rank": 6
+      },
+      {
+        "id": "1239432790",
+        "name": "Zlantar: Hela din ekonomi",
+        "subtitle": "Alla dina banker. Ett ställe.",
+        "ratings": 1160,
+        "avg": 4.2,
+        "rank": 7
+      },
+      {
+        "id": "1492055171",
+        "name": "Expenses: Utgiftsspårare",
+        "subtitle": "Bill&Abonnemangsvy",
+        "ratings": 27,
+        "avg": 4.7,
+        "rank": 8
+      },
+      {
+        "id": "1584657093",
+        "name": "Budget: utgiftsspårare, pengar",
+        "subtitle": "Budget: utgiftsspårare, pengar",
+        "ratings": 39,
+        "avg": 4.8,
+        "rank": 9
+      },
+      {
+        "id": "358228999",
+        "name": "Mina utgifter",
+        "subtitle": "Se vart pengarna tar vägen",
+        "ratings": 46,
+        "avg": 3.3,
+        "rank": 10
+      }
+    ],
+    "pulled_at": "2026-12-04T17:50:02+00:00",
+    "store": "se",
+    "state": "ok",
+    "attempts": 1
+  }
+}

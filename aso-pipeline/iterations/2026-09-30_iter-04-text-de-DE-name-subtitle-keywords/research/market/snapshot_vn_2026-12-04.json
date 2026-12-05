@@ -1,0 +1,267 @@
+{
+  "generator": "market_intel.py",
+  "country": "vn",
+  "date": "2026-12-04",
+  "pulled_at": "2026-12-04T17:59:47+00:00",
+  "apps": [
+    {
+      "id": "1320730220",
+      "state": "ok",
+      "name": "Expense Tracker - Money Note",
+      "subtitle": "Budget Planner & Bills Tracker",
+      "subtitle_state": "ok",
+      "version": "6.0.0",
+      "released": "2026-12-01T01:31:32Z",
+      "ratingCount": 296134,
+      "averageRating": 4.87962,
+      "screenshotUrls": [
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/20/b3/28/20b32828-7711-5dd4-44e4-0dab10b9014c/pr_source.jpg/392x696bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d0/2a/7b/d02a7bbf-0664-cdec-80ad-9a18432845d5/pr_source.jpg/392x696bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/5f/cf/57/5fcf5799-26d6-1d0d-bf16-93656c7793ad/pr_source.jpg/392x696bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/41/e0/e4/41e0e4d1-0887-470d-9bcd-6dae295f3b77/pr_source.jpg/392x696bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/da/a0/47/daa04788-34cc-e0bd-eb4a-6f4e3cc3d0bf/pr_source.jpg/392x696bb.jpg"
+      ],
+      "developer": "Komorebi Inc.",
+      "genre": "Finance"
+    },
+    {
+      "id": "1434859550",
+      "state": "ok",
+      "name": "Quản lý chi tiêu cá nhân",
+      "subtitle": null,
+      "subtitle_state": "none",
+      "version": "Version 4.2.9",
+      "released": "2026-11-17T22:21:16Z",
+      "ratingCount": 6893,
+      "averageRating": 4.75613,
+      "screenshotUrls": [
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/21/64/5e/21645e72-4595-4ea9-ec1c-03de1b3e18cd/pr_source.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/df/fa/20/dffa2093-7ce4-02d3-3ec8-96d8eb401fd7/dcc9eeb2-65a6-403b-a329-27ab6fb7b7b3_account.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/07/be/c3/07bec39e-74c0-4319-8219-e35fd489c87e/mzl.pnmljnqk.jpg/392x696bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/72/7d/af/727daf05-bcb5-97aa-bf83-b72c08a2ce5c/mzl.dogpsetn.jpg/392x696bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a9/ee/13/a9ee134a-61cf-8734-f215-8bab7f5a6fb0/2ab2c3eb-410f-4467-b633-f86f8e028848_his_5.5.png/392x696bb.png"
+      ],
+      "developer": "Minh Ngoc Nguyen",
+      "genre": "Finance"
+    },
+    {
+      "id": "1505160194",
+      "state": "ok",
+      "name": "Daak - Budget & Money Tracker",
+      "subtitle": "Expense Manager & Planner App",
+      "subtitle_state": "ok",
+      "version": "16.5",
+      "released": "2026-10-26T00:05:30Z",
+      "ratingCount": 133,
+      "averageRating": 4.75188,
+      "screenshotUrls": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/38/ce/31/38ce314a-978e-e86f-3d19-ad813b679901/af32dccd-b6d6-4b6e-9e70-27e7124f885b_s_1.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/35/39/29/353929f2-c2f2-0280-b756-a33516fbde71/20116095-e6b6-4e04-8a30-3dce9dba46ce_s_2.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5c/6a/a1/5c6aa10b-0979-d590-2d1a-f1bdd9f3784f/d8a596da-5c23-4083-8948-d6690a03cea5_s_3.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e2/ea/e2/e2eae218-50f1-e23f-9ce7-ff153ac42877/b9d769bc-0c3d-4453-ae68-b60e1faa580d_s_4.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/53/90/4e/53904e6c-e76d-1769-217e-5a84f5ff659d/0110208a-e282-4491-a744-a19bdb92453d_s_5.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/38/6d/d1/386dd196-d2a2-9c25-462a-5401b4bf09a9/cac1ee8c-a6ac-4632-af9d-ee2bbfaa5124_s_6.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/6f/40/56/6f4056a7-aa3e-623f-2299-a0584b16dbee/ae9e9dcf-d4dd-44c2-9498-53084c79d610_s_7.png/392x696bb.png"
+      ],
+      "developer": "Lovely Duck, LLC",
+      "genre": "Finance"
+    },
+    {
+      "id": "1510760825",
+      "state": "ok",
+      "name": "Money+ Cute Expense Tracker",
+      "subtitle": "Simple & No Ad Budget App",
+      "subtitle_state": "ok",
+      "version": "7.0.3",
+      "released": "2026-11-30T23:18:01Z",
+      "ratingCount": 11643,
+      "averageRating": 4.85743,
+      "screenshotUrls": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/cb/36/3b/cb363b70-84b5-4da7-7774-b547a462ec40/Simulator_Screenshot_-_iPhone_17_Pro_Max_-_2026-05-23_at_13.19.22.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/7c/51/c5/7c51c56e-46bd-2278-4641-bffc5032d239/Simulator_Screenshot_-_iPhone_17_Pro_Max_-_2026-05-23_at_13.19.26.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/54/a2/9d/54a29d28-747c-678a-b10e-491b20e73857/Simulator_Screenshot_-_iPhone_17_Pro_Max_-_2026-05-23_at_13.19.30.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/9c/74/7f/9c747f63-0eae-9c17-2093-1613854295ce/Simulator_Screenshot_-_iPhone_17_Pro_Max_-_2026-05-23_at_13.19.34.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/2a/9e/1e/2a9e1ecd-2e35-e530-f65d-ea7074f149eb/Simulator_Screenshot_-_iPhone_17_Pro_Max_-_2026-05-23_at_13.19.39.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/11/e9/11/11e911dc-b43f-f809-1089-80637812dd52/Simulator_Screenshot_-_iPhone_17_Pro_Max_-_2026-05-23_at_13.19.45.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/92/08/f8/9208f843-c54b-4d32-7d24-d4a102441fcd/Simulator_Screenshot_-_iPhone_17_Pro_Max_-_2026-05-23_at_13.19.52.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f9/62/09/f962090b-f8c3-c7a8-5d68-d99ba271e809/Simulator_Screenshot_-_iPhone_17_Pro_Max_-_2026-05-23_at_13.19.59.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/de/4c/84/de4c8460-df77-518a-51bb-cca9a570394b/Simulator_Screenshot_-_iPhone_17_Pro_Max_-_2026-05-23_at_13.20.04.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a7/20/bf/a720bf11-b5a6-8909-7089-3c8e17288b88/Simulator_Screenshot_-_iPhone_17_Pro_Max_-_2026-05-23_at_13.20.07.png/320x480bb.jpg"
+      ],
+      "developer": "Chongqing Zhouhu Technology Co.,Ltd",
+      "genre": "Productivity"
+    },
+    {
+      "id": "1561516009",
+      "state": "ok",
+      "name": "Expense Tracker: EasyBudget",
+      "subtitle": "Wallet, Cash & Bill Organizer",
+      "subtitle_state": "ok",
+      "version": "3.7.2",
+      "released": "2026-11-16T23:02:25Z",
+      "ratingCount": 4732,
+      "averageRating": 4.64201,
+      "screenshotUrls": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/51/22/d2/5122d2a3-acd1-bd39-6f42-60813e877c23/image1.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/5b/96/36/5b963682-665b-17d1-378b-51a51fc8c1be/image2.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a6/68/83/a66883c0-bdcf-97bd-4ead-72bea5a0ffcb/image3.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d4/28/68/d428684f-9906-533e-4a1a-a6a75688cbf5/image4.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/88/73/22/88732206-d894-19bd-669c-cb9c9dc24ce5/image5.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f6/38/6b/f6386b69-6e49-2c4b-4162-4bb7de30d7ef/image6.png/320x480bb.jpg"
+      ],
+      "developer": "茜 韦",
+      "genre": "Productivity"
+    },
+    {
+      "id": "486312413",
+      "state": "ok",
+      "name": "Money Lover: Money Manager",
+      "subtitle": "Money Manager Expense Tracker",
+      "subtitle_state": "ok",
+      "version": "8.97.0",
+      "released": "2026-12-03T18:50:10Z",
+      "ratingCount": 26843,
+      "averageRating": 4.67988,
+      "screenshotUrls": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c8/ca/29/c8ca2923-5baa-8d20-c1b0-80fbe5a05087/1._Hero.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/53/94/95/5394950e-3f2b-52b7-d556-8912a3ea280b/2._Auto.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/89/68/d5/8968d5d4-c123-4f1b-856c-432ff7d540a6/3._AI.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/43/32/e6/4332e6a6-dff6-4e98-720d-9e8de8759332/4._Breakdown.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/8d/85/ee/8d85ee81-de2e-948a-8fe0-e6125358eb76/5._Compare.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/28/cc/60/28cc6039-385e-9ff6-7494-e131c84c596d/6._Budget.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/8b/66/0b/8b660bf4-6994-1dda-2672-c97f7fe9bab3/7._Connect.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/95/5e/0b/955e0b07-6336-ee2e-aa0f-a93f4dae408b/8._Goal.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a4/29/85/a4298554-3ca7-ed8b-096c-2d54e866fe63/9._Widgets.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/8b/3a/b3/8b3ab391-a435-5f65-1cc2-9d7d55ebc520/10._Dark.png/320x480bb.jpg"
+      ],
+      "developer": "Finsify JSC",
+      "genre": "Finance"
+    },
+    {
+      "id": "6444122615",
+      "state": "ok",
+      "name": "Money Tracker:Expense & Budget",
+      "subtitle": "Expense Tracker,Cash book",
+      "subtitle_state": "ok",
+      "version": "1.1.52",
+      "released": "2026-11-26T16:51:23Z",
+      "ratingCount": 4534,
+      "averageRating": 4.84473,
+      "screenshotUrls": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e4/d7/21/e4d72147-752a-e9bc-3ae0-0aa9833b1818/156189ef-602f-4c06-8032-b69ab7077fcf_1.jpg/392x696bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b1/32/7b/b1327b78-4123-bca3-8bd2-34354670049f/19eed2b0-7469-4dd2-a989-1b631f393912_2.jpg/392x696bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c9/60/93/c96093dc-cb2e-9f91-5068-b8b96e536a9d/13ade80e-2d5d-4641-ac1e-3c1d31c98e30_3.jpg/392x696bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f2/b8/d9/f2b8d918-7601-2b73-f669-1fc3ed9253ac/71c76154-7437-458c-ac6b-023757f4b748_4.jpg/392x696bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e0/7c/9f/e07c9f7f-41c1-0e1c-c31e-04551e634762/d2470335-0cf3-443c-9e87-5af300fcb444_5.jpg/392x696bb.jpg"
+      ],
+      "developer": "奎 郑",
+      "genre": "Finance"
+    },
+    {
+      "id": "6636525257",
+      "state": "ok",
+      "name": "Rolly: AI Budget Money Tracker",
+      "subtitle": "Smart Expense & Saving Planner",
+      "subtitle_state": "ok",
+      "version": "15.7.3",
+      "released": "2026-11-14T20:40:24Z",
+      "ratingCount": 13184,
+      "averageRating": 4.8257,
+      "screenshotUrls": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/9b/bb/4d/9bbb4db2-ded0-3455-07b8-800dd0037ee5/frame01.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/81/15/d3/8115d344-7723-cc31-af82-63e0757df1e0/frame02.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/bc/36/e6/bc36e66d-a09e-de8b-fb43-205e8a69b9f9/frame03.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/22/66/0c/22660c66-9e01-d84f-08e2-d4e3a7d9050b/frame04.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/fc/54/00/fc5400c9-1280-fc0b-245e-325301f6d5c4/frame08.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/73/e0/86/73e08679-1672-2759-7e07-2a038ea38c3b/frame05.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/00/bf/18/00bf18f9-24a5-2470-af74-7fb3163ad643/frame09.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/68/96/61/689661af-bf4b-0a9c-8167-755ec7ebfed3/frame07.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/21/80/34/218034bd-9b2f-a3d4-8337-f0e2c91b63fd/frame06.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c9/bb/95/c9bb9592-f7a2-6928-42a7-027c79d82e9b/frame10.png/320x480bb.jpg"
+      ],
+      "developer": "Rolly AI Pty Ltd",
+      "genre": "Finance"
+    },
+    {
+      "id": "6791060034",
+      "state": "ok",
+      "name": "Sổ Thu Chi - Hũ Chi Tiêu",
+      "subtitle": null,
+      "subtitle_state": "none",
+      "version": "1.6",
+      "released": "2026-11-02T22:35:20Z",
+      "ratingCount": 8,
+      "averageRating": 3.5,
+      "screenshotUrls": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ab/0d/31/ab0d3115-caee-3cbe-554d-fe7527d154da/1.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/75/ae/32/75ae326f-de26-fde5-a8d9-be28487472a0/2.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/bd/71/39/bd7139f0-12c7-e8f2-82aa-358a9205a9b6/4.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f3/be/cb/f3becb47-c298-b731-45f4-2a2735c06a5b/3.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f8/34/35/f8343590-0211-29a1-658f-5d0e58f62493/5.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/6c/32/3e/6c323ede-358c-b0d0-707f-42f6cbb617e5/6.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/c3/60/e2/c360e220-d553-8b78-3b01-d2e31abc1fce/8.png/320x480bb.jpg"
+      ],
+      "developer": "KIEU NGUYEN",
+      "genre": "Utilities"
+    },
+    {
+      "id": "865818973",
+      "state": "ok",
+      "name": "Spending Tracker-Money Manager",
+      "subtitle": "Financial & Spending Tracker",
+      "subtitle_state": "ok",
+      "version": "101.2",
+      "released": "2026-12-03T22:14:55Z",
+      "ratingCount": 45717,
+      "averageRating": 4.71319,
+      "screenshotUrls": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/fc/a1/b3/fca1b3be-e3af-fb04-1666-bd7f2ff29186/1_no_alpha.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f9/b3/23/f9b32396-e60c-7f56-cb3f-a60439be67d0/2_no_alpha.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d7/b5/a7/d7b5a7db-2aea-b8bc-eea5-4031297c2529/4_no_alpha.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/59/ba/21/59ba2135-ef80-70f8-0996-5e077691c743/3_no_alpha.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/aa/85/01/aa8501d0-97df-52d0-6592-53717fdf3726/8_no_alpha.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/2c/ae/56/2cae566f-e4c1-8273-bd74-cd97013b7610/5_no_alpha.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/9e/8b/ad/9e8badfd-4614-a83a-d6ff-f8e64b5f7bbc/6_no_alpha.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c9/ff/b0/c9ffb0aa-c902-3ca9-5bce-c363b5e3e11d/7_no_alpha.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/08/3f/f0/083ff053-cc42-d684-fa98-bed58fcdfcf6/1_no_alpha.png/392x696bb.png"
+      ],
+      "developer": "MISA JSC",
+      "genre": "Finance"
+    },
+    {
+      "id": "6502218501",
+      "state": "ok",
+      "name": "My Expenses: Personal Finances",
+      "subtitle": "Where's My Money? Easy Control",
+      "subtitle_state": "ok",
+      "version": "45.3.3",
+      "released": "2026-12-03T23:47:04Z",
+      "ratingCount": 0,
+      "averageRating": 0,
+      "screenshotUrls": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/fb/0e/84/fb0e848d-8877-d973-0725-4999a89189b8/01_budget.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/35/f1/39/35f13938-b983-5177-15e2-3d282219d304/02_add.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/64/0e/5a/640e5ad9-a94c-5eda-b16b-ebedb40437d5/03_insights.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d0/27/66/d02766d5-b6bc-c140-8458-2e1c5a5caccf/04_fixed.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/7b/89/ef/7b89efb5-3617-a2e6-6f7c-ff6af21fd5ce/05_export.png/392x696bb.png"
+      ],
+      "developer": "Joao Victor Flores da Costa LTDA",
+      "genre": "Finance"
+    }
+  ],
+  "unreadable": [],
+  "rankings": {
+    "serp:quản lý chi tiêu": [
+      "1320730220",
+      "1510760825",
+      "1434859550",
+      "486312413",
+      "6444122615",
+      "865818973",
+      "1561516009",
+      "6636525257",
+      "6791060034",
+      "1505160194"
+    ]
+  }
+}

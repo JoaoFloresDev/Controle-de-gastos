@@ -1,0 +1,93 @@
+{
+  "bajet": {
+    "measured": true,
+    "our_rank": null,
+    "our_rank_state": "absent",
+    "top10": [
+      {
+        "id": "1525179720",
+        "name": "Spending Tracker - Budget App",
+        "subtitle": "Finance Planner, Money Manager",
+        "ratings": 2961,
+        "avg": 4.9,
+        "rank": 1
+      },
+      {
+        "id": "1510760825",
+        "name": "Money+ Cute Expense Tracker",
+        "subtitle": "Simple & No Ad Budget App",
+        "ratings": 4855,
+        "avg": 4.8,
+        "rank": 2
+      },
+      {
+        "id": "560481810",
+        "name": "Money Manager Expense & Budget",
+        "subtitle": "20M+DN,Budget&Expense Tracker",
+        "ratings": 8331,
+        "avg": 4.8,
+        "rank": 3
+      },
+      {
+        "id": "635861140",
+        "name": "Money Tracker: Spendee",
+        "subtitle": "Finance & Money Dashboard",
+        "ratings": 8984,
+        "avg": 4.7,
+        "rank": 4
+      },
+      {
+        "id": "6448206280",
+        "name": "Money Manager: Bills & Budgets",
+        "subtitle": "Ad-Free Expense Budget Planner",
+        "ratings": 37,
+        "avg": 5,
+        "rank": 5
+      },
+      {
+        "id": "1127767681",
+        "name": "Expense Tracker & Manager",
+        "subtitle": "Money manager - Budget Tracker",
+        "ratings": 12,
+        "avg": 4.8,
+        "rank": 6
+      },
+      {
+        "id": "6444122615",
+        "name": "Money Tracker:Expense & Budget",
+        "subtitle": "Expense Tracker,Cash book",
+        "ratings": 347,
+        "avg": 4.8,
+        "rank": 7
+      },
+      {
+        "id": "6766147588",
+        "name": "Budget - Expense Tracker",
+        "subtitle": "Money Planner: Bills, Spending",
+        "ratings": 0,
+        "avg": 0,
+        "rank": 8
+      },
+      {
+        "id": "6748604085",
+        "name": "Budget Planner and Tracker",
+        "subtitle": "Income and Expense Manager",
+        "ratings": 0,
+        "avg": 0,
+        "rank": 9
+      },
+      {
+        "id": "6829650041",
+        "name": "MyWallet by Suhoo",
+        "subtitle": "Track Expenses & Save Money",
+        "ratings": 5,
+        "avg": 5,
+        "rank": 10
+      }
+    ],
+    "pulled_at": "2026-12-04T17:49:45+00:00",
+    "store": "my",
+    "state": "ok",
+    "attempts": 1
+  }
+}

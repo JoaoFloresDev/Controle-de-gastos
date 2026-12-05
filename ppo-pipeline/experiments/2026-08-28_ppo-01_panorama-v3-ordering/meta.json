@@ -110,5 +110,5 @@
   "experiment_id": "9570de85-a8a3-4601-a2c6-2a56c6936a0d",
   "review_submission": "a6326fc3-42ad-4289-b24a-64cf3c9dad0f"
  },
- "status": "WAITING_FOR_REVIEW (submetido 2026-08-29 12:06 via API; 180 sets verificados ALL CLEAN no upload+60s e +1h)"
+ "status": "STOPPED (ASC: startDate 2026-08-29T19:59 PDT, endDate 2026-10-13T20:42 PDT, verificado via API 2026-10-14). Números por tratamento do ASC web ainda não copiados pra results/."
 }

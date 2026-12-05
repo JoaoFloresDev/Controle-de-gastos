@@ -1,0 +1,317 @@
+{
+  "generator": "market_intel.py",
+  "country": "br",
+  "date": "2026-12-04",
+  "pulled_at": "2026-12-04T17:51:29+00:00",
+  "apps": [
+    {
+      "id": "1320730220",
+      "state": "ok",
+      "name": "Controle de gastos - MoneyNote",
+      "subtitle": "Finanças pessoais e familiares",
+      "subtitle_state": "ok",
+      "version": "6.0.0",
+      "released": "2026-12-01T01:31:32Z",
+      "ratingCount": 22304,
+      "averageRating": 4.91561,
+      "screenshotUrls": [
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e9/b3/23/e9b32340-f30e-d89a-8468-8350451e3029/pr_source.jpg/392x696bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e0/a0/b9/e0a0b9c4-e865-1631-de78-8e3f470c55e9/pr_source.jpg/392x696bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/13/7d/f2/137df257-de4f-686a-9bc5-59912c7ffeec/pr_source.jpg/392x696bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/2c/a0/2d/2ca02de7-6f63-c5d6-3e70-bfbac10248a7/pr_source.jpg/392x696bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f0/56/4c/f0564ce1-6c87-aed1-3d49-1da15abb8178/pr_source.jpg/392x696bb.jpg"
+      ],
+      "developer": "Komorebi Inc.",
+      "genre": "Finance"
+    },
+    {
+      "id": "1621020173",
+      "state": "ok",
+      "name": "Controle de Gastos - Fleur",
+      "subtitle": "Budget App e Finanças Pessoais",
+      "subtitle_state": "ok",
+      "version": "3.1.8",
+      "released": "2026-12-02T13:11:30Z",
+      "ratingCount": 4955,
+      "averageRating": 4.8555,
+      "screenshotUrls": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e0/41/3a/e0413a2d-bd3a-bb96-01a9-5dbc5fb8739f/1.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/dc/ea/f2/dceaf2d6-a027-f0f0-51a8-eb8dc20cecbd/2.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ee/c1/c6/eec1c67b-ef47-665d-5027-20159d08ac09/5.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b2/a0/0f/b2a00fe0-615c-a319-ba4e-74104ac5d0b3/3.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/72/b3/53/72b35343-5404-b480-2110-b2e1ed00d6f4/4.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/59/87/bd/5987bda2-7c70-cdc3-096d-f8acb1b53e69/7.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e0/03/27/e0032768-cfbf-476d-6858-842400f9f0e3/6.png/320x480bb.jpg"
+      ],
+      "developer": "Akash Jain",
+      "genre": "Finance"
+    },
+    {
+      "id": "1662639047",
+      "state": "ok",
+      "name": "Minhas Finanças: Controle e IA",
+      "subtitle": "Gerenciador financeiro pessoal",
+      "subtitle_state": "ok",
+      "version": "1.2611.479",
+      "released": "2026-11-23T11:54:38Z",
+      "ratingCount": 10964,
+      "averageRating": 4.87422,
+      "screenshotUrls": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/bb/b2/0d/bbb20dc6-d12d-f419-c970-18800b2502ad/d28919e9-1819-40a3-a622-b87d3ba1dd6e_Simulator_Screenshot_-_iPhone_8_Plus_-_2024-04-07_at_10.57.14.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f9/8b/10/f98b1006-01f3-c3f5-2af7-fcf8262e30ca/1bd0c28a-153e-4ac9-8ab3-17dd10fcb218_Simulator_Screenshot_-_iPhone_8_Plus_-_2024-04-07_at_10.57.28.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a5/a3/95/a5a39516-0fa8-1142-9233-ff22e4ac20cb/cdc68405-18d1-4a86-9310-e5493eaedad8_Simulator_Screenshot_-_iPhone_8_Plus_-_2024-04-07_at_10.57.57.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ec/ac/63/ecac6389-a817-b1aa-63d0-33f697aff19b/4d98e2a8-2278-4ea6-a52e-11a2eccc1a9f_Simulator_Screenshot_-_iPhone_8_Plus_-_2024-04-07_at_10.58.03.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b4/ac/8f/b4ac8fba-ee90-9091-eb14-dbe8bab70a37/fa350d84-50b5-4e0f-823e-9273f190dd4a_Simulator_Screenshot_-_iPhone_8_Plus_-_2024-04-07_at_10.57.37.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/df/86/3c/df863c8d-e9a2-415c-3217-2873a2ec1ba6/d3362c61-be6e-49b0-b674-e05ef64751e6_Simulator_Screenshot_-_iPhone_8_Plus_-_2024-04-07_at_10.57.49.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f7/67/ae/f767ae67-92bd-9b64-ce9d-4673df33cb25/a81f0f0c-33a3-4bb1-9e87-46a0e1ac8142_Simulator_Screenshot_-_iPhone_8_Plus_-_2024-04-07_at_10.58.11.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b8/0b/6c/b80b6ca3-6b9b-f101-cbc7-b3089952a8d8/c76348ae-4005-49b1-860a-8ee4c6b29e08_Simulator_Screenshot_-_iPhone_8_Plus_-_2024-04-07_at_10.58.18.png/392x696bb.png"
+      ],
+      "developer": "Nimtech Tecnologia da Informacao LTDA",
+      "genre": "Finance"
+    },
+    {
+      "id": "6451324058",
+      "state": "ok",
+      "name": "Controle Financeiro Facil",
+      "subtitle": null,
+      "subtitle_state": "none",
+      "version": "0.0.462",
+      "released": "2026-10-22T15:44:24Z",
+      "ratingCount": 1260,
+      "averageRating": 4.85635,
+      "screenshotUrls": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource116/v4/11/bb/c5/11bbc5f0-39be-9777-060c-6efeff1273d1/093e78d7-914c-4a2e-9ace-3172e382ed28_screenshot_7.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource126/v4/68/69/01/6869014c-75df-39ba-a540-b1b0efa663ec/eb33317c-b8d5-40b8-af50-93b8b3fc1d03_screenshot_9.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource126/v4/49/6c/40/496c408e-058a-cc15-9296-76d53bfae06b/156df449-38fc-438a-babb-f5c8c8cadbdf_screenshot_2.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource116/v4/94/0b/fa/940bfa89-ebed-dd55-64fc-d99200d712a1/46fd3e9e-cd9e-47cc-9eb3-7ffd444f17a8_screenshot_8.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource116/v4/fd/88/2e/fd882e49-cd0a-bc37-a0e9-3dcb573cbf2e/3c9d0dda-2f83-4a95-b11a-4a3e22b90912_screenshot_3.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource126/v4/40/40/20/404020c3-3959-526b-1f43-b15d11fce4f7/6eb29e99-4b22-47d0-adf3-94b963d26dfd_screenshot_4.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource116/v4/ff/5a/80/ff5a80bd-d9c3-c345-fb42-02198191def7/46536cb0-7f09-46b3-9753-1d32f59e88f4_screenshot_5.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource116/v4/e0/77/d1/e077d1f9-54c8-e191-76ed-bcb6eea59e49/0b59edd9-01e5-46a0-be09-d44d193372b9_screenshot_6.png/392x696bb.png"
+      ],
+      "developer": "Aleff Silva",
+      "genre": "Finance"
+    },
+    {
+      "id": "6749781755",
+      "state": "ok",
+      "name": "Pierre: IA financeira pessoal",
+      "subtitle": "Contas, cartão e investimentos",
+      "subtitle_state": "ok",
+      "version": "4.1.19",
+      "released": "2026-12-03T15:01:13Z",
+      "ratingCount": 11523,
+      "averageRating": 4.80778,
+      "screenshotUrls": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/db/c7/8b/dbc78b55-2eeb-ac4d-4d8d-63bca845d03a/01-iphone_46.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/10/69/3f/10693fb1-91a0-25c2-0059-ff63dd3d9561/02-iphone_49.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/11/e9/b3/11e9b3fa-470d-8887-000b-5da77f00ed85/03-iphone_45.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/4f/a6/bb/4fa6bb6a-d2a2-ee4b-8221-3a76e5528ed7/04-iphone_41.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/13/57/f8/1357f8ed-446b-3f7f-8e45-8680e1c8c93a/05-iphone_47.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/8a/63/ad/8a63ad39-0d0f-bd8e-409c-8ffd4f48c8e8/06-iphone_39.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/1e/7e/b4/1e7eb4d8-56bc-661c-63cc-de67ee6448a9/07-iphone_40.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/0d/83/aa/0d83aab1-97f8-0ec8-2cd0-6d46f543958f/08-iphone_50.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/df/5b/a3/df5ba3ef-16a7-3447-e386-1a85c7df3be9/09-iphone_42.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a2/53/f7/a253f73f-d2a2-9a71-d192-e46f55bf71e4/10-iphone_51.png/320x480bb.jpg"
+      ],
+      "developer": "CloudWalk, Inc.",
+      "genre": "Finance"
+    },
+    {
+      "id": "6757134822",
+      "state": "ok",
+      "name": "Meu Financeiro – Gastos",
+      "subtitle": "Controle financeiro pessoal",
+      "subtitle_state": "ok",
+      "version": "1.0.2",
+      "released": "2026-01-13T16:03:29Z",
+      "ratingCount": 9,
+      "averageRating": 5,
+      "screenshotUrls": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f3/49/2d/f3492d9d-7186-bb66-854f-e7e0941c8255/home-apple.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/4b/64/da/4b64da57-ecda-51b4-69e6-3cb2d7e5adb4/planejamento-financeiro-apple.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ad/e0/4c/ade04c67-813b-63aa-2299-6c7d9e2bbf9b/novo-lancamento-apple.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/65/86/88/658688b4-2283-6e74-e5e3-427546294a20/meus-espacos-apple.png/320x480bb.jpg"
+      ],
+      "developer": "Bruno Silva",
+      "genre": "Finance"
+    },
+    {
+      "id": "677699286",
+      "state": "ok",
+      "name": "Organizze - Finanças pessoais",
+      "subtitle": "Controle financeiro e gastos",
+      "subtitle_state": "ok",
+      "version": "7.4.48",
+      "released": "2026-12-03T23:15:47Z",
+      "ratingCount": 46112,
+      "averageRating": 4.61318,
+      "screenshotUrls": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d6/09/09/d6090995-6342-743d-9ca3-44eac7de2ff2/01-patrimonio.jpg/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/03/5f/cd/035fcda9-6141-4309-2cb7-ffdbc5665274/02-importacao-1-clique.jpg/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f4/cb/9a/f4cb9acb-4050-5b98-6356-7681b811847d/03-investimentos.jpg/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f4/de/73/f4de73c0-f5a3-8aaa-92bd-a5f35ee8c0a6/04-categorias.jpg/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b7/7a/d5/b77ad532-b758-df29-a14c-f776c547b93f/05-conciliacao-previstos.jpg/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/9c/f9/e4/9cf9e4ae-cfda-d5f9-69d6-46dfb385399f/06-cartoes.jpg/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/30/35/f5/3035f5c3-24a5-c48c-be9d-c94cb725dba6/07-limites-de-gastos.jpg/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/32/95/43/329543b7-cc00-7d1b-ec04-eaae04ab3444/08-conexao-segura.jpg/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ac/d6/b6/acd6b676-66d7-18a4-7aca-9335b424c18b/09-casa-e-empresa.jpg/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/6f/c3/dd/6fc3ddb9-28e6-e1eb-ae0b-7196eb4d7663/10-balanco-no-verde.jpg/320x480bb.jpg"
+      ],
+      "developer": "Organizze Tecnologia LTDA",
+      "genre": "Finance"
+    },
+    {
+      "id": "921838244",
+      "state": "ok",
+      "name": "Mobills - Controle de gastos",
+      "subtitle": "Finanças pessoais, cartões e +",
+      "subtitle_state": "ok",
+      "version": "6.25.1",
+      "released": "2026-11-20T21:33:53Z",
+      "ratingCount": 170761,
+      "averageRating": 4.6518,
+      "screenshotUrls": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/73/c0/2d/73c02d6c-a1ce-27b1-131f-ca9b1e9b611e/3da9efbc-3147-47d8-bda1-63e00a634ca1_01_1242x2208_2405_LOJA_ASO_PFM_MULTIPLATAFORMA_TZ.jpg/392x696bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/70/2e/b6/702eb664-e3d6-3083-f523-024e6befff95/f5eaafee-608d-472c-9020-88a0bf26369f_02_1242x2208_2405_LOJA_ASO_PFM_MULTIPLATAFORMA_TZ.jpg/392x696bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b3/4e/f8/b34ef81d-63d9-ac88-b65f-8b92592d7670/0e4b18c4-0291-46f8-9f18-e97018ca4817_03_1242x2208_2405_LOJA_ASO_PFM_MULTIPLATAFORMA_TZ.jpg/392x696bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/5a/8e/2d/5a8e2d57-4c18-e316-3803-ee60c6ea9e85/994cc284-dc51-4ef6-b46a-19c33d3d8b01_04_1242x2208_2405_LOJA_ASO_PFM_MULTIPLATAFORMA_TZ.jpg/392x696bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/18/f7/91/18f79100-1a63-bbf6-c9ef-4815452c83ab/0fa233ef-f056-4669-acdb-5ccf6aba211e_06_1242x2208_2405_LOJA_ASO_PFM_MULTIPLATAFORMA_TZ.jpg/392x696bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5b/0c/55/5b0c555b-1313-4c50-371a-d5124d22ca2c/de172179-d4b7-4633-be7a-16631aeebf3a_05_1242x2208_2405_LOJA_ASO_PFM_MULTIPLATAFORMA_TZ.jpg/392x696bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5d/e3/51/5de351e9-8ef3-2979-a643-d6facc12a7ce/ad72746c-a9cc-46c7-ae4b-5dc61fca2f28_07_1242x2208_2405_LOJA_ASO_PFM_MULTIPLATAFORMA_TZ.jpg/392x696bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/4a/e3/fe/4ae3fecb-2ff7-fa8c-a8ee-0c33dbe247d7/5dfef829-70b6-4076-9df3-fca5fdb123b1_08_1242x2208_2405_LOJA_ASO_PFM_MULTIPLATAFORMA_TZ.jpg/392x696bb.jpg"
+      ],
+      "developer": "3Apps Solutions",
+      "genre": "Finance"
+    },
+    {
+      "id": "1510997753",
+      "state": "ok",
+      "name": "Gestor de Orçamento e Despesas",
+      "subtitle": "Gestor de Orçamento e Despesas",
+      "subtitle_state": "ok",
+      "version": "1.16.0",
+      "released": "2026-11-11T23:29:35Z",
+      "ratingCount": 7925,
+      "averageRating": 4.93628,
+      "screenshotUrls": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource114/v4/16/58/f5/1658f5ed-2dbe-0f33-93d6-e470259cf376/266445f9-ee01-43bc-bc7b-9b65d39eec26_Screen_1242x2208px_IPhone8_01_PT.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource124/v4/33/6c/a6/336ca619-030b-1f73-591a-0aa614d60ed6/b2b52f69-964f-483a-8423-3ffb8d910c27_Screen_1242x2208px_IPhone8_02_PT.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource124/v4/f9/b7/94/f9b794a0-2fe8-7a70-e374-635c3a7a829a/dc689efb-476a-417e-b488-c919d5f3c05d_Screen_1242x2208px_IPhone8_03_PT.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource124/v4/c2/e8/49/c2e84900-93d5-84b2-c75c-f9a169d7a685/027fb469-d0ea-46de-af8c-d87de9bb2de2_Screen_1242x2208px_IPhone8_04_PT.png/392x696bb.png"
+      ],
+      "developer": "Orange Dog",
+      "genre": "Finance"
+    },
+    {
+      "id": "520869873",
+      "state": "ok",
+      "name": "Minhas Economias",
+      "subtitle": "Controle financeiro e gastos",
+      "subtitle_state": "ok",
+      "version": "7.20.1",
+      "released": "2026-11-30T12:57:21Z",
+      "ratingCount": 58697,
+      "averageRating": 4.64613,
+      "screenshotUrls": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/35/2b/1a/352b1aa9-43ae-70b5-6301-caccba80e8c0/a77f1431-4bb8-4a40-8df5-392c49d9ea08_1-_Sincronize_seus_bancos.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/4c/5b/a1/4c5ba121-21c2-f82e-8519-b54f2fe9dbac/22263978-9e5d-4e17-afe4-3c7a591d2596_2-_Conte_com_a_ajuda_de_um_planejador_financeiro.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/47/7a/2e/477a2e14-2436-4151-deff-0194a8520ebb/1c8c5ae8-a964-48b1-a871-643f76fdff56_3-_Controle_seus_gastos.jpg/392x696bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d0/c3/77/d0c37738-8208-e4a5-0fef-ccee5a8bf95d/c72f5449-f4b6-4094-9f12-8122e9f0ce1a_4-_Alcance_seus_objetivos.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/1a/6d/31/1a6d31e4-6407-1191-11fc-0717ffc5ae6b/4eca8219-c379-4287-a5e0-b8065ed367ff_5-_Aprenda_com_especialistas.jpg/392x696bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d9/b1/9e/d9b19e99-46a2-38d6-aebc-7687a2b727fb/03acead1-f72c-4942-88a3-c52141674152_6-_Tenha_beneficios_exclusivos.jpg/392x696bb.jpg"
+      ],
+      "developer": "Minhas Economias: Controle Financeiro e Gastos",
+      "genre": "Finance"
+    },
+    {
+      "id": "6444122615",
+      "state": "ok",
+      "name": "Gestor de Despesas - Orçamento",
+      "subtitle": "Gestor de Despesas e Orçamento",
+      "subtitle_state": "ok",
+      "version": "1.1.52",
+      "released": "2026-11-26T16:51:23Z",
+      "ratingCount": 2120,
+      "averageRating": 4.9184,
+      "screenshotUrls": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource113/v4/7a/33/7a/7a337aeb-8ac4-ca06-fba7-5293c1ca6907/ebc13a5b-b9de-4254-bca6-8ea97b6d861e_1.jpg/392x696bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource123/v4/72/0e/63/720e634e-5e8e-2b94-fb17-2af999920ee2/2cbfbacf-f940-43a2-a7a9-b7043a8c1825_2.jpg/392x696bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource123/v4/c0/69/20/c0692056-44bd-e144-3aca-21f00e03feb8/f7c09f93-a977-4a07-9fdd-344991c2f752_3.jpg/392x696bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource123/v4/33/a1/a0/33a1a086-f301-8467-e864-2254fdc29d1b/af13f29b-2e81-42e7-ac6d-8d33750d0bdb_4.jpg/392x696bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource113/v4/81/c5/c8/81c5c812-ee90-6748-07fa-fc27816e3e5e/18cfcab7-b223-4c67-8a4b-528ba12cd988_5.jpg/392x696bb.jpg"
+      ],
+      "developer": "奎 郑",
+      "genre": "Finance"
+    },
+    {
+      "id": "6807528869",
+      "state": "ok",
+      "name": "Pennli: Controle de Gastos",
+      "subtitle": "Finanças Pessoais e Despesas",
+      "subtitle_state": "ok",
+      "version": "1.6.0",
+      "released": "2026-12-01T07:37:51Z",
+      "ratingCount": 13,
+      "averageRating": 4.07692,
+      "screenshotUrls": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/94/4b/b1/944bb196-bccd-a20b-2261-b7edab9c7df4/01-home.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/eb/86/78/eb86787a-03b4-62d9-ea09-e33eb3c1ee9f/02-analyze.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/99/d7/3b/99d73b9f-ec4f-8893-235b-fde80b2b8e2b/04-envelopes.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/06/59/94/065994f8-78cc-706c-7205-7889acfb16bf/05-quick-add.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/02/9f/7c/029f7cff-b62b-10b5-b527-b89cbc3bfab2/06-repeating.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/1c/f9/fe/1cf9fea8-06a3-5841-d4e8-f40167991be1/07-goal.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ed/c5/6c/edc56c6c-50be-1597-a7bf-7577fc591d54/08-income.png/320x480bb.jpg"
+      ],
+      "developer": "Piotr Mol",
+      "genre": "Finance"
+    },
+    {
+      "id": "6502218501",
+      "state": "ok",
+      "name": "Meus Gastos: Contas e Despesas",
+      "subtitle": "Finanças do casal e pessoais",
+      "subtitle_state": "ok",
+      "version": "45.3.3",
+      "released": "2026-12-03T23:47:04Z",
+      "ratingCount": 20,
+      "averageRating": 4.95,
+      "screenshotUrls": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/da/19/c7/da19c7a3-29d0-eb64-031b-62b91df09d65/01_budget.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/95/a4/c0/95a4c022-7ad1-9d80-cd70-fbf02d9775e0/02_add.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/90/a3/dc/90a3dca5-87a5-61ce-d1fa-72da00654431/03_insights.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/2b/b3/b3/2bb3b321-e58a-8d63-e33f-59b470e89a0e/04_fixed.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/de/e5/e9/dee5e9fc-14bb-77f7-c75d-4d0d29e12140/05_export.png/392x696bb.png"
+      ],
+      "developer": "Joao Victor Flores da Costa LTDA",
+      "genre": "Finance"
+    }
+  ],
+  "unreadable": [],
+  "rankings": {
+    "serp:controle de gastos": [
+      "921838244",
+      "1320730220",
+      "6451324058",
+      "1621020173",
+      "6757134822",
+      "6749781755",
+      "1662639047",
+      "677699286",
+      "6444122615",
+      "6807528869"
+    ],
+    "serp:financas pessoais": [
+      "921838244",
+      "1662639047",
+      "1621020173",
+      "677699286",
+      "1320730220",
+      "520869873",
+      "6749781755",
+      "6451324058",
+      "6757134822",
+      "1510997753"
+    ]
+  }
+}

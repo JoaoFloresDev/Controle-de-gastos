@@ -1,0 +1,93 @@
+{
+  "खर्च": {
+    "measured": true,
+    "our_rank": null,
+    "our_rank_state": "absent",
+    "top10": [
+      {
+        "id": "6748001842",
+        "name": "FinArt: AI Expense Tracker",
+        "subtitle": "FinArt: AI Expense Tracker",
+        "ratings": 49,
+        "avg": 4,
+        "rank": 1
+      },
+      {
+        "id": "1608360032",
+        "name": "Kharcha Book - Expense Tracker",
+        "subtitle": "Budget Planner & Money Manager",
+        "ratings": 1630,
+        "avg": 4.5,
+        "rank": 2
+      },
+      {
+        "id": "6753577383",
+        "name": "Money Manager: Daily Expenses",
+        "subtitle": "Budget & Expense Tracker",
+        "ratings": 9,
+        "avg": 4.9,
+        "rank": 3
+      },
+      {
+        "id": "6444122615",
+        "name": "Money Tracker:Expense & Budget",
+        "subtitle": "Expense Tracker,Cash book",
+        "ratings": 666,
+        "avg": 4.8,
+        "rank": 4
+      },
+      {
+        "id": "6793582661",
+        "name": "Subcharge Subscription Tracker",
+        "subtitle": "Expense, Card & Budget Manager",
+        "ratings": 11,
+        "avg": 4.8,
+        "rank": 5
+      },
+      {
+        "id": "6742780820",
+        "name": "Loan Manager : Loan tracker",
+        "subtitle": "Understand Loans & EMI",
+        "ratings": 0,
+        "avg": 0,
+        "rank": 6
+      },
+      {
+        "id": "349866256",
+        "name": "tricount: Split & Settle Bills",
+        "subtitle": "Track Group & Shared Expenses",
+        "ratings": 1780,
+        "avg": 4.8,
+        "rank": 7
+      },
+      {
+        "id": "6757503402",
+        "name": "Pocket Clear: Expense Tracker",
+        "subtitle": "Budgeting App, No Bank Linking",
+        "ratings": 78,
+        "avg": 4.7,
+        "rank": 8
+      },
+      {
+        "id": "6743007833",
+        "name": "Offline Cashbook",
+        "subtitle": "Offline expense tracker",
+        "ratings": 26,
+        "avg": 4.5,
+        "rank": 9
+      },
+      {
+        "id": "1320730220",
+        "name": "Expense Tracker - Money Note",
+        "subtitle": "Budget Planner & Bills Tracker",
+        "ratings": 772,
+        "avg": 4.7,
+        "rank": 10
+      }
+    ],
+    "pulled_at": "2026-12-04T17:50:01+00:00",
+    "store": "in",
+    "state": "ok",
+    "attempts": 1
+  }
+}

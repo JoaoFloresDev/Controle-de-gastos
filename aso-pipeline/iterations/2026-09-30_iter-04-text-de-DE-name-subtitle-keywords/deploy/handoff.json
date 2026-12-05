@@ -1,0 +1,388 @@
+{
+  "d0": {
+    "state": "recorded",
+    "checked_at": "2026-12-04",
+    "carrier_state": "READY_FOR_SALE",
+    "carrier": {
+      "id": "61e6fb32-27fc-41d2-aa6f-4cdb75e19a99",
+      "version": "45.3.3",
+      "build": "44",
+      "build_uploaded": "2026-12-03",
+      "review_submission": "8087c9b6 submitted 2026-12-03T20:32Z (COMPLETE)",
+      "appInfo_live": "cbd87354-2689-488b-8ebf-90570f942631"
+    },
+    "live_at": "2026-12-03",
+    "live_at_source": "PROVISIONAL — day ASC showed READY_FOR_SALE for 45.3.3 (scan web history 03/12 20:47; GET appStoreVersions 2026-12-04). Sales 7* >= 3 of 45.3.3: not verified (no 45.3.3 row in the Sales cache through 2026-12-03; the 2026-12-03 file is partial, 581 B)",
+    "live_at_provisional": true,
+    "live_at_recheck": "first Sales day with >= 3 updates 7* of Version 45.3.3 (NOT 45.4.0 = macOS). If it differs from 2026-12-03: pull_analytics.py d0 --live-at <day> --write-meta, re-save impressions series (live_at-28..live_at-1) and re-date the checkpoints.",
+    "files": {
+      "baseline": "metrics/d00_baseline.json",
+      "impressions": "metrics/d00_impressions_r14.json",
+      "positions": [
+        "metrics/2026-12-04_astro_br.json",
+        "metrics/2026-12-04_astro_cn.json",
+        "metrics/2026-12-04_astro_cz.json",
+        "metrics/2026-12-04_astro_de.json",
+        "metrics/2026-12-04_astro_dk.json",
+        "metrics/2026-12-04_astro_es.json",
+        "metrics/2026-12-04_astro_fi.json",
+        "metrics/2026-12-04_astro_fr.json",
+        "metrics/2026-12-04_astro_gr.json",
+        "metrics/2026-12-04_astro_hu.json",
+        "metrics/2026-12-04_astro_id.json",
+        "metrics/2026-12-04_astro_il.json",
+        "metrics/2026-12-04_astro_in.json",
+        "metrics/2026-12-04_astro_it.json",
+        "metrics/2026-12-04_astro_jp.json",
+        "metrics/2026-12-04_astro_kr.json",
+        "metrics/2026-12-04_astro_mx.json",
+        "metrics/2026-12-04_astro_my.json",
+        "metrics/2026-12-04_astro_nl.json",
+        "metrics/2026-12-04_astro_no.json",
+        "metrics/2026-12-04_astro_pl.json",
+        "metrics/2026-12-04_astro_ru.json",
+        "metrics/2026-12-04_astro_sa.json",
+        "metrics/2026-12-04_astro_se.json",
+        "metrics/2026-12-04_astro_th.json",
+        "metrics/2026-12-04_astro_tr.json",
+        "metrics/2026-12-04_astro_ua.json",
+        "metrics/2026-12-04_astro_us.json",
+        "metrics/2026-12-04_astro_vn.json"
+      ],
+      "positions_note": "raw Astro rank snapshots, 29 stores, D0 (2026-12-04). pull_analytics.py positions --day 0 exit 1: meta.targets.positions is empty — the target/control split was not computed",
+      "market": [
+        "research/market/snapshot_at_2026-12-04.json",
+        "research/market/snapshot_br_2026-12-04.json",
+        "research/market/snapshot_ch_2026-12-04.json",
+        "research/market/snapshot_cz_2026-12-04.json",
+        "research/market/snapshot_de_2026-12-04.json",
+        "research/market/snapshot_dk_2026-12-04.json",
+        "research/market/snapshot_es_2026-12-04.json",
+        "research/market/snapshot_fi_2026-12-04.json",
+        "research/market/snapshot_fr_2026-12-04.json",
+        "research/market/snapshot_gr_2026-12-04.json",
+        "research/market/snapshot_hu_2026-12-04.json",
+        "research/market/snapshot_il_2026-12-04.json",
+        "research/market/snapshot_in_2026-12-04.json",
+        "research/market/snapshot_jp_2026-12-04.json",
+        "research/market/snapshot_my_2026-12-04.json",
+        "research/market/snapshot_nl_2026-12-04.json",
+        "research/market/snapshot_no_2026-12-04.json",
+        "research/market/snapshot_pl_2026-12-04.json",
+        "research/market/snapshot_ru_2026-12-04.json",
+        "research/market/snapshot_se_2026-12-04.json",
+        "research/market/snapshot_th_2026-12-04.json",
+        "research/market/snapshot_ua_2026-12-04.json",
+        "research/market/snapshot_us_2026-12-04.json",
+        "research/market/snapshot_vn_2026-12-04.json",
+        "research/market/serp_top10_br.json",
+        "research/market/serp_top10_cz.json",
+        "research/market/serp_top10_de.json",
+        "research/market/serp_top10_dk.json",
+        "research/market/serp_top10_es.json",
+        "research/market/serp_top10_fi.json",
+        "research/market/serp_top10_fr.json",
+        "research/market/serp_top10_gr.json",
+        "research/market/serp_top10_hu.json",
+        "research/market/serp_top10_il.json",
+        "research/market/serp_top10_in.json",
+        "research/market/serp_top10_jp.json",
+        "research/market/serp_top10_my.json",
+        "research/market/serp_top10_nl.json",
+        "research/market/serp_top10_no.json",
+        "research/market/serp_top10_pl.json",
+        "research/market/serp_top10_ru.json",
+        "research/market/serp_top10_se.json",
+        "research/market/serp_top10_th.json",
+        "research/market/serp_top10_ua.json",
+        "research/market/serp_top10_us.json",
+        "research/market/serp_top10_vn.json"
+      ],
+      "live_fields_full": "metrics/d00_live_fields.json"
+    },
+    "gate_exit": 0,
+    "live_fields": {
+      "ar-SA": {
+        "name": "المصروفات - ميزانية وتتبع",
+        "subtitle": "إدارة الأموال والتوفير",
+        "keywords": "شهرية,فئات,يومية,مصاريف,نفقات,تخطيط,مالي,شخصي,توفير,أموال,عائلة",
+        "promotional_text": null,
+        "whats_new": "الاشتراك أصبح أسهل — الزر لم يعد يتوقف عندما يتأخر App Store.\nإغلاق شاشة Pro أثناء التحميل أصبح آمنًا الآن.\nتطبيق أكثر استقرارًا كل يوم — مفاجآت أقل وتحكم أكبر في مصاريفك.",
+        "description_len": 1386,
+        "description_sha256_12": "e29db86ad578"
+      },
+      "cs": {
+        "name": "Moje Výdaje: Správa Financí",
+        "subtitle": "Peníze pod kontrolou, rozpočet",
+        "keywords": "excel,pravidelne,mesicni,widget,offline,kategorie,grafy,přehled,export,sledování,šetření,deník",
+        "promotional_text": "Mějte své výdaje plně pod kontrolou! Rychlé zadávání, přehledné grafy, osobní rozpočty, widget na plochu i offline režim. Zcela zdarma a bez skrytých poplatků.",
+        "whats_new": "Předplatné jde hladčeji — tlačítko se už nezasekne, když je App Store pomalý.\nZavření obrazovky Pro během načítání je teď bezpečné.\nStabilnější aplikace na každý den — méně překvapení, větší přehled o výdajích.",
+        "description_len": 1933,
+        "description_sha256_12": "e29d2a118a97"
+      },
+      "da": {
+        "name": "Mine Udgifter: Privatøkonomi",
+        "subtitle": "Enkel udgiftsstyring & budget",
+        "keywords": "widget,faste,offline,excel,kalender,oversigt,kontrol,forbrug,pdf,dagbog,penge,opsparing",
+        "promotional_text": "Få fuld kontrol over dine udgifter! Registrer nemt dit forbrug, opsæt budgetter og få grafisk overblik over din privatøkonomi.",
+        "whats_new": "Abonnement går nemmere — knappen hænger ikke længere, når App Store er langsom.\nAt lukke Pro-skærmen, mens den indlæser, er nu sikkert.\nMere stabil i hverdagen — færre overraskelser, mere styr på dine udgifter.",
+        "description_len": 1322,
+        "description_sha256_12": "b36d0f63baa0"
+      },
+      "de-DE": {
+        "name": "Ausgaben Haushaltsbuch Budget",
+        "subtitle": "Finanzen & Fixkosten verwalten",
+        "keywords": "monatsbudget,kontrolle,kategorien,kosten,planer,statistik,haushalt,widget,offline,kostenlos,einkauf",
+        "promotional_text": null,
+        "whats_new": "Abonnieren läuft ruhiger — der Button hängt nicht mehr, wenn der App Store langsam ist.\nDen Pro-Bildschirm während des Ladens zu schließen ist jetzt sicher.\nStabiler im Alltag — weniger Überraschungen, mehr Kontrolle über deine Ausgaben.",
+        "description_len": 1909,
+        "description_sha256_12": "e4c333fabae3"
+      },
+      "el": {
+        "name": "Έξοδα: Διαχείριση Χρημάτων",
+        "subtitle": "Προϋπολογισμός & Αποταμίευση",
+        "keywords": "offline,μηνιαια,παγια,κατηγορίες,excel,widget,ημερολόγιο,εξαγωγή,pdf,οικονομία,οικονομικά,αγορές",
+        "promotional_text": "Ανακαλύψτε τα Έξοδά Μου! Καταγράψτε καθημερινές δαπάνες σε δευτερόλεπτα, ορίστε προϋπολογισμούς, δείτε γραφήματα και οργανώστε τα οικονομικά σας εύκολα και δωρεάν.",
+        "whats_new": "Η συνδρομή γίνεται πιο ομαλά — το κουμπί δεν κολλάει πια όταν το App Store αργεί.\nΤο κλείσιμο της οθόνης Pro ενώ φορτώνει είναι πλέον ασφαλές.\nΠιο σταθερή εφαρμογή κάθε μέρα — λιγότερες εκπλήξεις, περισσότερος έλεγχος στα έξοδα.",
+        "description_len": 1613,
+        "description_sha256_12": "f678982fe6eb"
+      },
+      "en-US": {
+        "name": "My Expenses: Personal Finances",
+        "subtitle": "Where's My Money? Easy Control",
+        "keywords": "category,offline,spending,budgeting,costs,finance,financial,manage,planning,save",
+        "promotional_text": null,
+        "whats_new": "Subscribing is smoother — the button no longer gets stuck when the App Store is slow.\nClosing the Pro screen while it loads is now safe.\nA steadier app every day — fewer surprises, more control over your spending.",
+        "description_len": 1954,
+        "description_sha256_12": "1d5f6f49fc2a"
+      },
+      "es-ES": {
+        "name": "Mis Gastos: Cuentas y Dinero",
+        "subtitle": "Control financiero de gastos",
+        "keywords": "categoria,presupuesto,expensas,offline,excel,ahorrar,gestión,familiar,pago,organizador,gasto",
+        "promotional_text": null,
+        "whats_new": "Suscribirte es más sencillo — el botón ya no se queda bloqueado si la App Store tarda.\nCerrar la pantalla Pro mientras carga ahora es seguro.\nUna app más estable cada día — menos sustos, más control de tus gastos.",
+        "description_len": 1465,
+        "description_sha256_12": "09065d177ddc"
+      },
+      "es-MX": {
+        "name": "Mis Gastos: Cuentas y Dinero",
+        "subtitle": "Control financiero de gastos",
+        "keywords": "categoria,recurrentes,mensual,presupuesto,ahorrar,gestión,familiar,pago,organizador,gasto",
+        "promotional_text": null,
+        "whats_new": "Suscribirte es más sencillo — el botón ya no se queda trabado si la App Store tarda.\nCerrar la pantalla Pro mientras carga ahora es seguro.\nUna app más estable cada día — menos sustos, más control de tus gastos.",
+        "description_len": 1477,
+        "description_sha256_12": "621bac602e53"
+      },
+      "fi": {
+        "name": "Omat Menot: Budjetti & Raha",
+        "subtitle": "Helppo kuluseuranta ja säästö",
+        "keywords": "kategoria,kuukausi,kiinteat,excel,kaavio,widget,offline,kalenteri,kustannukset,kirjaus,säästäminen",
+        "promotional_text": "Ota taloutesi haltuun! Kirjaa menot sekunneissa, aseta budjetteja, tarkastele kaavioita ja vie tiedot Exceliin tai PDF:nä. Ilmainen ja toimii myös offline-tilassa.",
+        "whats_new": "Tilaaminen sujuu paremmin — painike ei enää jumiudu, vaikka App Store olisi hidas.\nPro-näkymän sulkeminen latauksen aikana on nyt turvallista.\nVakaampi arjessa — vähemmän yllätyksiä, enemmän hallintaa menoihin.",
+        "description_len": 1495,
+        "description_sha256_12": "18a5742dbd63"
+      },
+      "fr-FR": {
+        "name": "Dépenses - Suivi & Budget",
+        "subtitle": "Finances perso & économie",
+        "keywords": "categorie,excel,widget,depense,finance,gestion,argent,planificateur,famille",
+        "promotional_text": null,
+        "whats_new": "S'abonner est plus fluide — le bouton ne reste plus bloqué si l'App Store tarde.\nFermer l'écran Pro pendant le chargement est désormais sans risque.\nUne app plus stable au quotidien — moins de surprises, plus de contrôle sur vos dépenses.",
+        "description_len": 1850,
+        "description_sha256_12": "8ec10c4b01f6"
+      },
+      "he": {
+        "name": "ההוצאות שלי: מעקב וניהול",
+        "subtitle": "איפה הכסף? שליטה בתקציב",
+        "keywords": "אופליין,קבועות,תקציב,קטגוריות,גרפים,אקסל,דוח,חודשי,יומי,תכנון,חיסכון,אישי,כספים,פיננסים",
+        "promotional_text": "עקבו אחר ההוצאות שלכם בקלות, הגדירו תקציב ויעדים, וראו לאן הולך הכסף עם גרפים ברורים וסנכרון בין מכשירים. חינם וללא פרסומות!",
+        "whats_new": "ההרשמה למינוי חלקה יותר — הכפתור כבר לא נתקע כשה-App Store איטי.\nסגירת מסך ה-Pro בזמן הטעינה בטוחה עכשיו.\nאפליקציה יציבה יותר בכל יום — פחות הפתעות, יותר שליטה בהוצאות.",
+        "description_len": 1169,
+        "description_sha256_12": "13e7a33ae29b"
+      },
+      "hi": {
+        "name": "मेरा खर्च: डेली बजट ट्रैकर",
+        "subtitle": "पैसे का हिसाब रखें आसानी से",
+        "keywords": "मासिक,कैटेगरी,फिक्स्ड,एक्सपेंस,खर्चा,एक्सेल,फाइनेंस,रिपोर्ट,ऑफलाइन,पीडीएफ,कैलेंडर,डायरी,प्लानर,मनी",
+        "promotional_text": "अपने दैनिक खर्चों को सेकंडों में नोट करें। बजट बनाएं, पाई चार्ट देखें, PDF/Excel में डेटा एक्सपोर्ट करें और बिना इंटरनेट के भी अपने पैसे का हिसाब रखें।",
+        "whats_new": "सब्सक्राइब करना अब आसान — App Store धीमा हो तो भी बटन अटकता नहीं।\nलोड होते समय Pro स्क्रीन बंद करना अब सुरक्षित है।\nहर दिन ज़्यादा स्थिर ऐप — कम झटके, खर्चों पर ज़्यादा नियंत्रण।",
+        "description_len": 1503,
+        "description_sha256_12": "d5af86318b8d"
+      },
+      "hu": {
+        "name": "Kiadásaim: Kiadáskövető",
+        "subtitle": "Egyszerű költségvetés",
+        "keywords": "excel,havi,kategoria,widget,offline,statisztika,elemzés,export,költségek,spórolás,napló,pénzügy",
+        "promotional_text": "Tartsa kézben pénzügyeit! Gyors kiadásrögzítés, költségkeretek, grafikonok és offline működés egyetlen ingyenes alkalmazásban.",
+        "whats_new": "Az előfizetés gördülékenyebb — a gomb már nem akad el, ha lassú az App Store.\nA Pro képernyő bezárása betöltés közben már biztonságos.\nStabilabb app minden nap — kevesebb meglepetés, jobb kontroll a kiadások felett.",
+        "description_len": 1729,
+        "description_sha256_12": "22ba149bcc7f"
+      },
+      "id": {
+        "name": "Pengeluaran - Catatan Anggaran",
+        "subtitle": "Atur uang & hemat dengan mudah",
+        "keywords": "kategori,excel,offline,bulanan,keuangan,manajemen",
+        "promotional_text": null,
+        "whats_new": "Berlangganan jadi lebih lancar — tombol tidak macet lagi saat App Store lambat.\nMenutup layar Pro saat sedang memuat kini aman.\nAplikasi lebih stabil setiap hari — lebih sedikit kejutan, pengeluaran lebih terkendali.",
+        "description_len": 1600,
+        "description_sha256_12": "d36bbf7e0162"
+      },
+      "it": {
+        "name": "Spese - Bilancio Personale",
+        "subtitle": "Budget, risparmio e finanze",
+        "keywords": "categoria,widget,fisse,monitoraggio,spesa,gestione,finanza,soldi,famiglia",
+        "promotional_text": null,
+        "whats_new": "Abbonarsi è più semplice — il pulsante non si blocca più se l'App Store è lento.\nChiudere la schermata Pro durante il caricamento ora è sicuro.\nUn'app più stabile ogni giorno — meno sorprese, più controllo sulle tue spese.",
+        "description_len": 1759,
+        "description_sha256_12": "3599db5e9a69"
+      },
+      "ja": {
+        "name": "家計簿(かけいぼ) - シンプル支出管理",
+        "subtitle": "節約・予算・お金の見える化",
+        "keywords": "支出管理,シンプル家計簿,生活費,記録,カテゴリ,支出合計,定期支出,月予算,月の支出,固定費,ウィジェット,グラフ,カレンダー,オフライン,広告なし,出費,支出,家計,簡単,お小遣い,お金,マネー",
+        "promotional_text": null,
+        "whats_new": "サブスク登録がスムーズに — App Storeの応答が遅くてもボタンが止まりません。\n読み込み中にPro画面を閉じても安心です。\n毎日もっと安定 — 予想外の動きを減らし、支出管理に集中できます。",
+        "description_len": 906,
+        "description_sha256_12": "1cfb12dad3fa"
+      },
+      "ko": {
+        "name": "가계부 - 간단한 지출 관리",
+        "subtitle": "예산·절약·생활비 한눈에",
+        "keywords": "카테고리,오프라인,그래프,머니,용돈,가족,장부",
+        "promotional_text": null,
+        "whats_new": "구독이 더 매끄러워졌어요 — App Store가 느려도 버튼이 멈추지 않아요.\n로딩 중에 Pro 화면을 닫아도 이제 안전해요.\n매일 더 안정적인 앱 — 놀랄 일은 줄이고, 지출 관리는 더 확실하게.",
+        "description_len": 917,
+        "description_sha256_12": "34d7bca1558a"
+      },
+      "ms": {
+        "name": "Belanja Saya: Urus Kewangan",
+        "subtitle": "Catat Belanja & Bajet Harian",
+        "keywords": "bulanan,tetap,widget,graf,excel,offline,perekod,penyata,laporan,kategori,kalendar,pdf,duit,jimat",
+        "promotional_text": "Kawal kewangan peribadi anda dengan mudah! Catat perbelanjaan harian, tetapkan bajet, lihat graf bulanan dan eksport laporan PDF/Excel secara percuma.",
+        "whats_new": "Melanggan kini lebih lancar — butang tidak tersekat lagi apabila App Store lambat.\nMenutup skrin Pro semasa memuatkan kini selamat.\nAplikasi lebih stabil setiap hari — kurang kejutan, perbelanjaan lebih terkawal.",
+        "description_len": 1545,
+        "description_sha256_12": "68fc2e605497"
+      },
+      "nl-NL": {
+        "name": "Mijn Uitgaven: Budgetbeheer",
+        "subtitle": "Snel geld & budget bijhouden",
+        "keywords": "widget,overzicht,vaste,grafiek,excel,offline,categorie,kosten,exporteren,pdf,financien,sparen,beheer",
+        "promotional_text": "Ontdek Mijn Uitgaven: de eenvoudige app om je dagelijkse kosten bij te houden. Met duidelijke grafieken, budgetten, exportopties en cloud-synchronisatie.",
+        "whats_new": "Abonneren gaat soepeler — de knop blijft niet meer hangen als de App Store traag is.\nHet Pro-scherm sluiten tijdens het laden is nu veilig.\nStabieler in het dagelijks gebruik — minder verrassingen, meer grip op je uitgaven.",
+        "description_len": 1394,
+        "description_sha256_12": "cbe47f905258"
+      },
+      "no": {
+        "name": "Mine Utgifter: Budsjett",
+        "subtitle": "Enkel oversikt og sparing",
+        "keywords": "offline,manedlig,daglige,kategori,excel,widget,faste,pdf,kontroll,logg,privatøkonomi,dagbok,penger",
+        "promotional_text": "Få full kontroll over dine utgifter! Før regnskap på sekunder, sett opp budsjett, se detaljerte grafer og eksporter til Excel eller PDF. Enkel i bruk.",
+        "whats_new": "Abonnement går lettere — knappen henger ikke lenger når App Store er treg.\nÅ lukke Pro-skjermen mens den laster er nå trygt.\nMer stabil i hverdagen — færre overraskelser, bedre kontroll på utgiftene.",
+        "description_len": 1632,
+        "description_sha256_12": "a29df2659646"
+      },
+      "pl": {
+        "name": "Moje Wydatki: Domowe Finanse",
+        "subtitle": "Kontrola finansów osobistych",
+        "keywords": "stale,miesieczne,widget,excel,offline,kategorie,wykresy,raporty,koszty,zapis,pdf,oszczędzanie",
+        "promotional_text": "Łatwe rejestrowanie wydatków, przejrzyste wykresy i kontrola budżetu. Eksportuj dane do PDF/Excel i synchronizuj między swoimi urządzeniami!",
+        "whats_new": "Subskrypcja działa płynniej — przycisk już się nie zawiesza, gdy App Store zwleka.\nZamknięcie ekranu Pro w trakcie ładowania jest teraz bezpieczne.\nStabilniejsza aplikacja na co dzień — mniej niespodzianek, więcej kontroli nad wydatkami.",
+        "description_len": 1698,
+        "description_sha256_12": "50c3caec5b78"
+      },
+      "pt-BR": {
+        "name": "Meus Gastos: Contas e Despesas",
+        "subtitle": "Finanças do casal e pessoais",
+        "keywords": "diario,mensais,categorias,extrato,fixas,resumo,orcamento,economias,compartilhados,planilha,offline",
+        "promotional_text": null,
+        "whats_new": "Assinar ficou mais tranquilo — o botão não trava mais se a App Store demorar.\nFechar a tela do Pro enquanto ela carrega agora é seguro.\nApp mais estável no dia a dia — menos sustos, mais controle dos gastos.",
+        "description_len": 2054,
+        "description_sha256_12": "dc872d3716de"
+      },
+      "ru": {
+        "name": "Мои расходы: учет финансов",
+        "subtitle": "Контроль трат и личный бюджет",
+        "keywords": "категории,оффлайн,постоянные,календарь,аналитика,экспорт,отчет,экономия,деньги",
+        "promotional_text": "Легкий и удобный учет расходов! Контролируйте бюджет, смотрите графики, ставьте финансовые цели и экспортируйте данные в Excel и PDF. Работает офлайн!",
+        "whats_new": "Оформить подписку стало проще — кнопка больше не зависает, если App Store медлит.\nЗакрывать экран Pro во время загрузки теперь безопасно.\nПриложение стабильнее каждый день — меньше сюрпризов, больше контроля над расходами.",
+        "description_len": 1479,
+        "description_sha256_12": "5d3bd1e6bd76"
+      },
+      "sv": {
+        "name": "Mina Utgifter: Privatekonomi",
+        "subtitle": "Koll på Pengarna: Enkel Budget",
+        "keywords": "kategori,widget,dagliga,excel,offline,fasta,kostnader,kostnad,analys,rapport,månad,dagbok,pdf",
+        "promotional_text": "Ta kontroll över din privatekonomi! Logga utgifter på sekunder, sätt budgetar, se månadsgrafer och exportera till Excel eller PDF. Fungerar offline.",
+        "whats_new": "Att prenumerera går smidigare — knappen fastnar inte längre när App Store är långsam.\nAtt stänga Pro-skärmen medan den laddar är nu säkert.\nStabilare i vardagen — färre överraskningar, mer koll på dina utgifter.",
+        "description_len": 1648,
+        "description_sha256_12": "26a2fc7c3497"
+      },
+      "th": {
+        "name": "My Expenses: บันทึกรายจ่าย",
+        "subtitle": "คุมงบประมาณ จัดการเงินง่ายๆ",
+        "keywords": "หมวดหมู่,รายเดือน,ประจำ,กราฟ,รายวัน,ส่งออก,สมุดบัญชี,การเงิน,วางแผน",
+        "promotional_text": "บันทึกรายจ่ายได้อย่างรวดเร็ว พร้อมระบบคุมงบประมาณ กราฟสรุปรายเดือน ส่งออกข้อมูลเป็น Excel/PDF ใช้งานออฟไลน์ได้",
+        "whats_new": "สมัครสมาชิกได้ราบรื่นขึ้น — ปุ่มไม่ค้างอีกแล้วแม้ App Store จะตอบช้า\nปิดหน้าจอ Pro ระหว่างโหลดได้อย่างปลอดภัยแล้ว\nแอปเสถียรขึ้นทุกวัน — เซอร์ไพรส์น้อยลง คุมรายจ่ายได้มากขึ้น",
+        "description_len": 1319,
+        "description_sha256_12": "77857a5a336c"
+      },
+      "tr": {
+        "name": "Harcamalar - Bütçe & Takip",
+        "subtitle": "Para yönetimi ve tasarruf",
+        "keywords": "aylik,kategori,widget,gider,masraf,defter,finans,kişisel,aile",
+        "promotional_text": null,
+        "whats_new": "Abone olmak daha rahat — App Store yavaş olduğunda düğme artık takılmıyor.\nPro ekranını yüklenirken kapatmak artık güvenli.\nHer gün daha kararlı bir uygulama — daha az sürpriz, harcamalarda daha fazla kontrol.",
+        "description_len": 1604,
+        "description_sha256_12": "5ee5d8885dbb"
+      },
+      "uk": {
+        "name": "Мої витрати: облік фінансів",
+        "subtitle": "Зручний бюджет та аналітика",
+        "keywords": "постійні,щомісячні,excel,категорії,віджет,офлайн,звіт,календар,контроль,експорт,записи,гроші",
+        "promotional_text": "Контролюйте свої витрати легко та швидко! Зручні графіки, бюджети, категорії, офлайн-режим та експорт в PDF/Excel. Завантажуйте безкоштовно!",
+        "whats_new": "Оформити підписку стало простіше — кнопка більше не зависає, якщо App Store повільний.\nЗакривати екран Pro під час завантаження тепер безпечно.\nЗастосунок стабільніший щодня — менше сюрпризів, більше контролю над витратами.",
+        "description_len": 1489,
+        "description_sha256_12": "11ae2b9f1d2e"
+      },
+      "vi": {
+        "name": "Quản Lý Chi Tiêu: Tài Chính",
+        "subtitle": "Theo Dõi Chi Phí & Ngân Sách",
+        "keywords": "danh mục,widget,cố định,tiết kiệm,kế hoạch,sổ nhật ký,cá nhân,thống kê,biểu đồ,excel,pdf,offline",
+        "promotional_text": "Quản lý chi tiêu cá nhân dễ dàng! Ghi chép chi phí nhanh chóng, lập ngân sách, xem biểu đồ trực quan và đồng bộ đám mây an toàn.",
+        "whats_new": "Đăng ký mượt mà hơn — nút không còn bị treo khi App Store phản hồi chậm.\nĐóng màn hình Pro khi đang tải giờ đã an toàn.\nỨng dụng ổn định hơn mỗi ngày — ít bất ngờ, kiểm soát chi tiêu tốt hơn.",
+        "description_len": 1644,
+        "description_sha256_12": "1ee544b407a1"
+      },
+      "zh-Hans": {
+        "name": "记账 - 简单家庭账本",
+        "subtitle": "支出管理｜预算追踪｜理财",
+        "keywords": "日常开销,记录,家庭账本,导出,月度预算,离线,分类,固定支出,支出图表,预算管理,支出统计,小账本,小组件,日历,无广告,简单记账,家庭记账,日常记账,消费记录,账单,个人理财",
+        "promotional_text": null,
+        "whats_new": "订阅更顺畅 — App Store 响应慢时按钮不再卡住。\n加载时关闭 Pro 页面现在也很安全。\n每天都更稳定 — 少些意外，多些对支出的掌控。",
+        "description_len": 782,
+        "description_sha256_12": "d447a9d75f40"
+      }
+    },
+    "live_fields_check": "87/87 name/subtitle/keywords = proposed/ (29 locales)",
+    "live_mismatch": [],
+    "checkpoints": {
+      "d7": "2026-12-10",
+      "d14": "2026-12-17",
+      "d21": "2026-12-24",
+      "d28": "2026-12-31"
+    },
+    "next_check_at": null,
+    "notes": [
+      "deploy/handoff.json did not exist (iteration deployed 01/10, before the deploy split); created with only the d0 key. App id, carrier and locales taken from meta.json (deployed_to/carrier_version/locales_all) + ASC GET.",
+      "Carrier 61e6fb32 was created as 45.4.0 (01/10) and shipped as 45.3.3 (build 44). meta.carrier_version.version corrected to 45.3.3 + live_version 45.3.3 (lab row reads the version's first Sales day; 45.4.0 in Sales since 09/09 is macOS).",
+      "ONGOING App Analytics request a31193ac exists (not created now); d00_baseline has 5 r15 weeks; r14 series 28/28 days (2026-11-05..2026-12-02).",
+      "meta.targets.positions missing: positions D0 recorded as raw Astro snapshots only; the owner must set targets.positions (the 11 DOMINATE de terms of success_criterion) before D14, the baseline ranks are in metrics/2026-12-04_astro_de.json.",
+      "Astro snapshots were taken 2026-12-04 (D1 if live_at stays 2026-12-03); the pre-deploy ranks of 30/09-01/10 remain in research/astro_*.json (d00_baseline.astro_snapshot).",
+      "Astro jp pool has 1 duplicated term (出費…) — astro_mcp.py dedup --fix jp pending (not run here).",
+      "promotionalText empty in 13 live locales: ar-SA, de-DE, en-US, es-ES, es-MX, fr-FR, id, it, ja, ko, pt-BR, tr, zh-Hans (field outside this iteration's change; for the owner).",
+      "cadence also keeps D21 (first_read) — generated by pull_analytics.py cadence_checkpoints.",
+      "Market snapshot = competitors from the SERP top 10 of research/competitors.md head terms (22 stores; de also at/ch); research/market did not exist before. Partial reads: ch 26/27, jp 1 unreadable, my 1 unreadable, us 1 unreadable (market_intel exit 3 = partial, files written)."
+    ]
+  }
+}

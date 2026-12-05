@@ -1,0 +1,93 @@
+{
+  "wydatki": {
+    "measured": true,
+    "our_rank": null,
+    "our_rank_state": "absent",
+    "top10": [
+      {
+        "id": "1510997753",
+        "name": "Money manager, expense tracker",
+        "subtitle": "Money manager, expense tracker",
+        "ratings": 7464,
+        "avg": 4.9,
+        "rank": 1
+      },
+      {
+        "id": "6799760577",
+        "name": "BEEZZ: Home budget & expenses",
+        "subtitle": "Shared finances & savings",
+        "ratings": 203,
+        "avg": 5,
+        "rank": 2
+      },
+      {
+        "id": "1621020173",
+        "name": "Budget Planner App - Fleur",
+        "subtitle": "Money Finance & Bills Tracker",
+        "ratings": 264,
+        "avg": 4.8,
+        "rank": 3
+      },
+      {
+        "id": "1212024409",
+        "name": "Monefy: Money Tracker",
+        "subtitle": "Budget & Finance Management",
+        "ratings": 2189,
+        "avg": 4.7,
+        "rank": 4
+      },
+      {
+        "id": "6444122615",
+        "name": "Money Tracker:Expense & Budget",
+        "subtitle": "Expense Tracker,Cash book",
+        "ratings": 123,
+        "avg": 4.9,
+        "rank": 5
+      },
+      {
+        "id": "1584657093",
+        "name": "Budget: expense tracker, money",
+        "subtitle": "Track, save, organize finances",
+        "ratings": 216,
+        "avg": 5,
+        "rank": 6
+      },
+      {
+        "id": "635861140",
+        "name": "Money Tracker: Spendee",
+        "subtitle": "Finance & Money Dashboard",
+        "ratings": 2346,
+        "avg": 4.6,
+        "rank": 7
+      },
+      {
+        "id": "1389972879",
+        "name": "My treasury",
+        "subtitle": "Expenses, budget, and tags",
+        "ratings": 1544,
+        "avg": 4.7,
+        "rank": 8
+      },
+      {
+        "id": "1032467659",
+        "name": "Wallet: Budget & Money Manager",
+        "subtitle": "Personal Expense Tracker",
+        "ratings": 1167,
+        "avg": 4.4,
+        "rank": 9
+      },
+      {
+        "id": "349866256",
+        "name": "tricount: Split & Settle Bills",
+        "subtitle": "Track Group & Shared Expenses",
+        "ratings": 3181,
+        "avg": 4.9,
+        "rank": 10
+      }
+    ],
+    "pulled_at": "2026-12-04T17:50:15+00:00",
+    "store": "pl",
+    "state": "ok",
+    "attempts": 1
+  }
+}

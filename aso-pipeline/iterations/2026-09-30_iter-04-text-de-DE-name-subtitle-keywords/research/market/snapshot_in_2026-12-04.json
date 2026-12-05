@@ -1,0 +1,267 @@
+{
+  "generator": "market_intel.py",
+  "country": "in",
+  "date": "2026-12-04",
+  "pulled_at": "2026-12-04T17:56:17+00:00",
+  "apps": [
+    {
+      "id": "1320730220",
+      "state": "ok",
+      "name": "Expense Tracker - Money Note",
+      "subtitle": "Budget Planner & Bills Tracker",
+      "subtitle_state": "ok",
+      "version": "6.0.0",
+      "released": "2026-12-01T01:31:32Z",
+      "ratingCount": 772,
+      "averageRating": 4.67617,
+      "screenshotUrls": [
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/20/b3/28/20b32828-7711-5dd4-44e4-0dab10b9014c/pr_source.jpg/392x696bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d0/2a/7b/d02a7bbf-0664-cdec-80ad-9a18432845d5/pr_source.jpg/392x696bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/5f/cf/57/5fcf5799-26d6-1d0d-bf16-93656c7793ad/pr_source.jpg/392x696bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/41/e0/e4/41e0e4d1-0887-470d-9bcd-6dae295f3b77/pr_source.jpg/392x696bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/da/a0/47/daa04788-34cc-e0bd-eb4a-6f4e3cc3d0bf/pr_source.jpg/392x696bb.jpg"
+      ],
+      "developer": "Komorebi Inc.",
+      "genre": "Finance"
+    },
+    {
+      "id": "1608360032",
+      "state": "ok",
+      "name": "Kharcha Book - Expense Tracker",
+      "subtitle": "Budget Planner & Money Manager",
+      "subtitle_state": "ok",
+      "version": "9.14.0",
+      "released": "2026-11-26T10:28:22Z",
+      "ratingCount": 1630,
+      "averageRating": 4.47729,
+      "screenshotUrls": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/c8/ff/94/c8ff948e-d72f-30bc-0c5c-ce0cdeeaebd3/d9003626-cd16-4814-b6dc-53f5157c1e0f_Screen_1__U00283_U0029.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/37/57/11/3757117a-969c-f341-4cd0-a8c7a370a4c9/37c90fa0-24a7-42c6-8bb6-9f96ee333d62_Screen_2__U00282_U0029.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b0/e4/8b/b0e48b6a-095f-df9e-91ee-938d948752ee/89ab854f-2264-4d32-aa7c-b9eb8a5546f2_Screen_3__U00282_U0029.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/bf/0b/ea/bf0bea04-7082-09c6-e3ed-e73bfafb2dec/df33ac8e-f530-4b5e-8951-e7ed7d298c82_Screen_4__U00282_U0029.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/12/e2/b2/12e2b25d-a558-f8c8-9587-e290fb905aad/1595878e-5843-48f1-8630-35a1fac3bba9_Screen_5__U00282_U0029.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/fc/ec/c8/fcecc89c-df6d-531f-4e1a-5ed9b4d4e53d/f8b236ab-afaf-47f9-b279-bda3582d0c7f_Screen_6__U00282_U0029.png/392x696bb.png"
+      ],
+      "developer": "Undivided Media Inc.",
+      "genre": "Finance"
+    },
+    {
+      "id": "349866256",
+      "state": "ok",
+      "name": "tricount: Split & Settle Bills",
+      "subtitle": "Track Group & Shared Expenses",
+      "subtitle_state": "ok",
+      "version": "14.7.0",
+      "released": "2026-11-27T09:06:12Z",
+      "ratingCount": 1780,
+      "averageRating": 4.77079,
+      "screenshotUrls": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/4c/29/8d/4c298d34-8af3-7f17-e6e5-ec392ed6458d/01.jpg/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/94/d8/0e/94d80e38-8101-42f1-0938-6a2bbfdfdaf2/02.jpg/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/c8/04/a7/c804a729-7d4c-5832-5081-356888e75a5b/03.jpg/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/fb/48/4c/fb484c4a-1b0b-0b3f-89af-6f372d8c12bb/04.jpg/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/51/98/09/5198096c-a33a-0645-28db-975dddba9a8a/05.jpg/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/76/ba/6b/76ba6bcb-c691-8622-0e31-08bb57c63f34/06.jpg/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/8d/b1/bc/8db1bcae-4a61-71b4-3704-d47b667e057b/07.jpg/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/08/ad/2e/08ad2ed2-19e2-9117-32bf-b7d1fbe3cda6/08.jpg/320x480bb.jpg"
+      ],
+      "developer": "Tricount",
+      "genre": "Finance"
+    },
+    {
+      "id": "6444122615",
+      "state": "ok",
+      "name": "Money Tracker:Expense & Budget",
+      "subtitle": "Expense Tracker,Cash book",
+      "subtitle_state": "ok",
+      "version": "1.1.52",
+      "released": "2026-11-26T16:51:23Z",
+      "ratingCount": 666,
+      "averageRating": 4.79429,
+      "screenshotUrls": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e4/d7/21/e4d72147-752a-e9bc-3ae0-0aa9833b1818/156189ef-602f-4c06-8032-b69ab7077fcf_1.jpg/392x696bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b1/32/7b/b1327b78-4123-bca3-8bd2-34354670049f/19eed2b0-7469-4dd2-a989-1b631f393912_2.jpg/392x696bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c9/60/93/c96093dc-cb2e-9f91-5068-b8b96e536a9d/13ade80e-2d5d-4641-ac1e-3c1d31c98e30_3.jpg/392x696bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f2/b8/d9/f2b8d918-7601-2b73-f669-1fc3ed9253ac/71c76154-7437-458c-ac6b-023757f4b748_4.jpg/392x696bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e0/7c/9f/e07c9f7f-41c1-0e1c-c31e-04551e634762/d2470335-0cf3-443c-9e87-5af300fcb444_5.jpg/392x696bb.jpg"
+      ],
+      "developer": "奎 郑",
+      "genre": "Finance"
+    },
+    {
+      "id": "6742780820",
+      "state": "ok",
+      "name": "Loan Manager : Loan tracker",
+      "subtitle": "Understand Loans & EMI",
+      "subtitle_state": "ok",
+      "version": "1.4",
+      "released": "2026-11-26T13:21:03Z",
+      "ratingCount": 0,
+      "averageRating": 0,
+      "screenshotUrls": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/9a/af/b6/9aafb623-5a44-ac94-49e7-ebcf458ef0ff/iPhone_SS_1.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e1/89/3a/e1893a8a-f996-5450-e1ea-9f8adc617462/iPhone_SS_2.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/7b/fe/95/7bfe9502-b5b0-39f4-a94e-df70355baab3/iPhone_SS_3.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/63/73/58/63735826-efef-6739-02e1-5262660315c2/iPhone_SS_4.png/320x480bb.jpg"
+      ],
+      "developer": "Ekta Undhad",
+      "genre": "Finance"
+    },
+    {
+      "id": "6743007833",
+      "state": "ok",
+      "name": "Offline Cashbook",
+      "subtitle": "Offline expense tracker",
+      "subtitle_state": "ok",
+      "version": "1.23",
+      "released": "2026-11-23T18:49:27Z",
+      "ratingCount": 26,
+      "averageRating": 4.53846,
+      "screenshotUrls": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/6d/65/89/6d6589c0-4a9a-10fa-660f-6a2c8e494658/01-home.jpg/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/7e/bd/17/7ebd178b-c777-4900-9243-7f88d13fe861/02-cashbook.jpg/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/38/14/b6/3814b6f3-88b8-22c2-aa4a-e88c9f245a96/03-add.jpg/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/84/2d/cb/842dcb3e-6d77-8236-fc11-c0623e5ce6a6/04-trends.jpg/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/29/f0/33/29f03335-842a-9022-2f03-7897be73c216/05-categories.jpg/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/40/db/44/40db44ef-b91c-6eb5-b3e9-80b3d70dc88e/06-books.jpg/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d7/b2/6a/d7b26aed-95cc-ee4f-e736-03150e444e68/07-export.jpg/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/97/0b/80/970b8069-886d-4282-9d45-85dcca1fb86c/08-settings.jpg/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/72/eb/5a/72eb5af8-effa-4f28-7aa0-af28655c150d/09-manage-categories.jpg/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/63/58/ea/6358ea32-505d-4ea2-8011-b4bfceedc21c/10-credits.jpg/320x480bb.jpg"
+      ],
+      "developer": "Binaryscript Private Limited",
+      "genre": "Finance"
+    },
+    {
+      "id": "6748001842",
+      "state": "ok",
+      "name": "FinArt: AI Expense Tracker",
+      "subtitle": "FinArt: AI Expense Tracker",
+      "subtitle_state": "ok",
+      "version": "1.9.6",
+      "released": "2026-11-08T23:17:19Z",
+      "ratingCount": 49,
+      "averageRating": 4.04082,
+      "screenshotUrls": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d4/06/fa/d406fa19-49f3-4874-2450-07c9cc4c7c84/1.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/3a/0f/0d/3a0f0d22-d7f9-c564-5b28-d82489350a32/expense-automation-screenshot.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/76/fb/43/76fb43c4-f876-c1d6-f754-5f8e3715fb9d/private-mode-new.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e2/3a/cd/e23acd28-21b0-b4c7-ec47-f840aeedda7a/2.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/79/ad/fe/79adfedc-35d8-0e9d-2859-248faee6f4c2/4.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/27/be/95/27be95c3-ced9-11c4-8cd8-1fe686c2a996/5.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/fe/74/45/fe7445d5-0ee8-1e5a-610a-c19c7fd8a7b5/6.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/66/ef/75/66ef7549-b653-f354-9de2-c8e78f2bd1e9/Bills-Screen-Final.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c6/7d/2f/c67d2f90-3647-5f73-74b8-ca44d5d7480d/8.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/c8/da/67/c8da67e3-cc5e-d595-a5c0-22684e25480f/9.png/320x480bb.jpg"
+      ],
+      "developer": "Frienteer Software Private Limited",
+      "genre": "Finance"
+    },
+    {
+      "id": "6753577383",
+      "state": "ok",
+      "name": "Money Manager: Daily Expenses",
+      "subtitle": "Budget & Expense Tracker",
+      "subtitle_state": "ok",
+      "version": "2.47.0",
+      "released": "2026-12-03T20:40:03Z",
+      "ratingCount": 9,
+      "averageRating": 4.88889,
+      "screenshotUrls": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/60/a1/50/60a15033-97fb-841d-caa2-ebd4ac790603/01-track.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/67/b3/54/67b35475-21dc-5c59-d6c2-f8f08b510fa7/02-budget.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/11/a5/08/11a5087c-6645-ee2e-df4f-800616846470/03-insights.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/6b/86/9d/6b869d59-5517-24fe-150f-b4b91e12f021/04-bills.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/1a/d1/5e/1ad15eff-0bac-a07a-b7f3-f1c70fb325c3/05-networth.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/83/cb/1d/83cb1dde-5123-354a-2d90-b514954cc4a4/06-goals.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/19/fd/89/19fd893b-65ed-0e5d-4ce1-946f648bd063/07-planner.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/63/6d/c0/636dc045-0a34-3465-ab15-b3626206aeb1/08-add.png/320x480bb.jpg"
+      ],
+      "developer": "Gunawan Santoso",
+      "genre": "Finance"
+    },
+    {
+      "id": "6757503402",
+      "state": "ok",
+      "name": "Pocket Clear: Expense Tracker",
+      "subtitle": "Budgeting App, No Bank Linking",
+      "subtitle_state": "ok",
+      "version": "2.20",
+      "released": "2026-12-01T19:14:34Z",
+      "ratingCount": 78,
+      "averageRating": 4.67949,
+      "screenshotUrls": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/27/6b/f2/276bf2b0-391d-aac9-3feb-aca809f976f3/01-autolog.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d0/22/ab/d022ab05-342e-142f-2d67-ed9d44ea08ae/02-check.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/51/04/2d/51042d0a-8890-25ff-49c5-977dddfefb49/03-private.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/eb/0c/2f/eb0c2f79-9eed-2b32-45f2-99acbb60fadd/04-category.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/6e/63/db/6e63db97-18af-885d-b0ad-9d283bfdfd95/05-partner.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/13/26/de/1326de1d-0f48-2c97-fa84-46ed9366eb45/06-capture.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/22/96/52/22965258-aa14-2bed-739d-5f91c2f6a2a1/04-ask.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/51/17/3c/51173c27-7376-69a2-644f-315791e1166f/05-budgets.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/da/f7/c1/daf7c1f1-9893-3942-249c-5eb8d166e658/09-groups.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/83/22/54/83225460-ed23-372e-b364-35792d9d801e/10-receipt.png/320x480bb.jpg"
+      ],
+      "developer": "Aravind Srinivas C V",
+      "genre": "Finance"
+    },
+    {
+      "id": "6793582661",
+      "state": "ok",
+      "name": "Subcharge Subscription Tracker",
+      "subtitle": "Expense, Card & Budget Manager",
+      "subtitle_state": "ok",
+      "version": "1.10.0",
+      "released": "2026-12-01T22:40:53Z",
+      "ratingCount": 11,
+      "averageRating": 4.81818,
+      "screenshotUrls": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/99/f5/63/99f56369-ea99-d551-549c-cd404acfaf5c/app_store_screen_01.jpg/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a4/68/10/a4681070-45aa-fc8d-cf4d-488c9ef68495/app_store_screen_02.jpg/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/21/d4/9d/21d49dd7-2d4c-e79b-ddf4-040ad832f1c2/app_store_screen_03.jpg/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ec/4a/54/ec4a54ea-4b14-5de2-3bb5-f52802e8ff47/app_store_screen_04.jpg/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/bf/cb/cb/bfcbcb7a-c805-1e45-fdc7-ae47272f849d/app_store_screen_06.jpg/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f4/c0/a1/f4c0a1e3-d218-a3e1-ba5a-0626f5aaaf43/app_store_screen_05.jpg/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/38/8c/0b/388c0b11-927a-262f-0410-90caff1fdc1c/app_store_screen_07.jpg/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/98/08/f0/9808f022-6856-0de4-bd39-f083876794ed/app_store_screen_08.jpg/320x480bb.jpg"
+      ],
+      "developer": "Shahroz Ahmad",
+      "genre": "Finance"
+    },
+    {
+      "id": "6502218501",
+      "state": "ok",
+      "name": "My Expenses: Personal Finances",
+      "subtitle": "Where's My Money? Easy Control",
+      "subtitle_state": "ok",
+      "version": "45.3.3",
+      "released": "2026-12-03T23:47:04Z",
+      "ratingCount": 0,
+      "averageRating": 0,
+      "screenshotUrls": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/fb/0e/84/fb0e848d-8877-d973-0725-4999a89189b8/01_budget.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/35/f1/39/35f13938-b983-5177-15e2-3d282219d304/02_add.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/64/0e/5a/640e5ad9-a94c-5eda-b16b-ebedb40437d5/03_insights.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d0/27/66/d02766d5-b6bc-c140-8458-2e1c5a5caccf/04_fixed.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/7b/89/ef/7b89efb5-3617-a2e6-6f7c-ff6af21fd5ce/05_export.png/392x696bb.png"
+      ],
+      "developer": "Joao Victor Flores da Costa LTDA",
+      "genre": "Finance"
+    }
+  ],
+  "unreadable": [],
+  "rankings": {
+    "serp:खर्च": [
+      "6748001842",
+      "1608360032",
+      "6753577383",
+      "6444122615",
+      "6793582661",
+      "6742780820",
+      "349866256",
+      "6757503402",
+      "6743007833",
+      "1320730220"
+    ]
+  }
+}

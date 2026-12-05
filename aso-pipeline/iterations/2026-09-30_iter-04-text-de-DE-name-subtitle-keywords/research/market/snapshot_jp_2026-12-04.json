@@ -1,0 +1,403 @@
+{
+  "generator": "market_intel.py",
+  "country": "jp",
+  "date": "2026-12-04",
+  "pulled_at": "2026-12-04T17:56:45+00:00",
+  "apps": [
+    {
+      "id": "1059224316",
+      "state": "ok",
+      "name": "家計簿!簡単お小遣い帳　人気の家計簿(かけいぼ)",
+      "subtitle": "カレンダー表示おこづかい帳、支出/貯金/予算をシンプル管理",
+      "subtitle_state": "ok",
+      "version": "10.9",
+      "released": "2026-11-14T00:55:56Z",
+      "ratingCount": 640961,
+      "averageRating": 4.63185,
+      "screenshotUrls": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e1/b0/c3/e1b0c361-b425-f20a-5728-51549f949482/screen01.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d9/0d/38/d90d3847-294e-fdaf-635f-f6be3fe7eea0/screen02.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/bc/5d/a9/bc5da9fc-40d9-e5f5-dc47-af73e835e7c4/screen03.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ce/4a/fc/ce4afc7b-777e-9118-852a-758069fc2a39/screen04.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/bb/3f/2f/bb3f2faa-c73f-88a1-a840-2030bfdef403/screen05.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/29/69/66/2969662b-14ff-6062-c1c8-a7b09a91e20f/screen06.png/320x480bb.jpg"
+      ],
+      "developer": "LAN CHEN",
+      "genre": "Finance"
+    },
+    {
+      "id": "1320730220",
+      "state": "ok",
+      "name": "シンプル家計簿 - 人気の家計簿アプリ（かけいぼ）",
+      "subtitle": "カレンダー表示や予算・支出管理で簡単に続けられる家計簿",
+      "subtitle_state": "ok",
+      "version": "6.0.0",
+      "released": "2026-12-01T01:31:32Z",
+      "ratingCount": 461487,
+      "averageRating": 4.60416,
+      "screenshotUrls": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/0e/f3/40/0ef340b8-6284-919f-6e1b-4dbfce2c8ebb/D-1_1.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/4f/70/cd/4f70cd7e-9ecd-4fb8-057d-f13a485686e7/D-1_2.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/51/27/d8/5127d86b-1692-ff8f-dd10-abbc411dc348/_U4f7f_U3063_U305f_U65e5_U304b_U3099_U308f_U304b_U308b_U30ab_U30ec_U30f3_U30bf_U3099_U30fc.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/08/18/c3/0818c3e0-117e-ca56-0a7d-36a145356948/iOS_6.5_6.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/75/1b/c0/751bc0b0-62c9-385d-ea8e-b88a6b475cfe/759dd1b0-4035-4a42-95d0-642a11f07035_1242x2688bb__U00283_U0029.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/25/e4/68/25e4687b-0ed6-759b-cf1b-ac2e4d36d5aa/8f124cb8-adae-40d8-b6c6-8b9d66cd4167_1242x2688bb__U00285_U0029.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a8/2a/d1/a82ad1c9-0fbf-ee13-6cc5-4ea1e7952c11/ff15c065-84fb-4cc2-b288-5d6020cb2d88_1242x2688bb__U00286_U0029.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/37/3f/63/373f6384-914c-86cd-2ef5-a673883f86f4/d8587bf2-86b8-4f37-b20a-439a4bd63642_1242x2688bb__U00287_U0029.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/83/f3/12/83f3121a-a2c6-7152-f92c-d0d08cfbb5f7/iOS_6.5_8.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/1c/ec/ed/1ceced78-420e-2623-1d5c-4ae654b22aa2/iOS_6.5_9.png/320x480bb.jpg"
+      ],
+      "developer": "Komorebi Inc.",
+      "genre": "Finance"
+    },
+    {
+      "id": "1475581917",
+      "state": "ok",
+      "name": "Caho家計簿(かけいぼ)-かわいい人気の家計簿アプリ",
+      "subtitle": "簡単お小遣い帳(おこづかい帳)収支、お金管理ができるかけいぼ",
+      "subtitle_state": "ok",
+      "version": "6.3",
+      "released": "2026-11-08T09:25:34Z",
+      "ratingCount": 84513,
+      "averageRating": 4.73567,
+      "screenshotUrls": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/dd/f6/d7/ddf6d77f-ca71-239f-8b46-a3c2a44e89d5/screen65_1.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/cf/3d/e1/cf3de101-110a-f131-1115-6a15ba45c129/screen65_2.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/3b/7f/ed/3b7fed04-401d-4451-dc73-925fb8e7480f/screen65_3.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ec/81/0c/ec810c0e-8d94-1448-a9e7-90818d964f51/screen65_4.png/320x480bb.jpg"
+      ],
+      "developer": "LAN CHEN",
+      "genre": "Finance"
+    },
+    {
+      "id": "594145971",
+      "state": "ok",
+      "name": "家計簿マネーフォワード ME - 資産管理もこれ一つで",
+      "subtitle": "銀行やクレジットカードを連携するだけ！収支や貯金も一括自動化",
+      "subtitle_state": "ok",
+      "version": "20.6.0",
+      "released": "2026-11-24T01:26:08Z",
+      "ratingCount": 183472,
+      "averageRating": 4.37768,
+      "screenshotUrls": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/36/93/ef/3693efb9-af1a-7a41-aace-fc8fac28393e/AppStore_1284x2778__U307f_U30fc_U30821_-no-alpha.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/36/d5/ad/36d5ad72-ab3a-8e16-1837-271bab2e934f/AppStore_1284x2778__U307f_U30fc_U30822-no-alpha.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d4/33/c0/d433c0bc-0861-e781-0be5-b9c4023bac9b/AppStore_1284x2778__U307f_U30fc_U30823_copy-no-alpha.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/66/10/29/6610295b-d974-2d71-1485-04ae6c5d0935/AppStore_1284x2778__U8cc7_U75234.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/20/3f/5d/203f5d12-cd09-298d-57a3-ddab860fb6b1/iPhone_Assets.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/5f/e1/72/5fe1724d-9257-3198-80eb-d37f6c65d29f/AppStore_1284x2778__U5bb6_U8a086.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/8e/9f/e0/8e9fe0c7-5590-b549-4853-ecaeaaefb9f9/AppStore_1284x2778__U5bb6_U8a088.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/64/b2/01/64b2016a-b9bd-951e-aeb7-e43e6d548017/AppStore_1284x2778__U30b7_U30a7_U30a2_U30db_U3099.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ef/3b/73/ef3b73ec-fece-520d-e25c-cecaea0c0940/AppStore_1284x2778__U5bb6_U8a087.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/99/b9/41/99b9418a-5d44-37c5-97e0-d5f9dda823d5/AppStore_1284x2778_coupon.png/320x480bb.jpg"
+      ],
+      "developer": "Money Forward Home, Inc.",
+      "genre": "Finance"
+    },
+    {
+      "id": "1339088901",
+      "state": "ok",
+      "name": "超シンプル！！「支出管理」",
+      "subtitle": "とてもシンプルな支出管理アプリ",
+      "subtitle_state": "ok",
+      "version": "2.0.5",
+      "released": "2026-08-06T00:01:57Z",
+      "ratingCount": 1212,
+      "averageRating": 4.43811,
+      "screenshotUrls": [
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/03/3c/be/033cbe81-1e84-afb6-42c9-414ce38ac583/mzl.bjnltaaq.jpg/392x696bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ed/52/f3/ed52f3ab-75d8-1c6e-86b4-c3986a3ec595/mzl.pngjguof.jpg/392x696bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/0f/d4/a9/0fd4a9ec-cc12-5b8e-fd8c-dde7734a56c7/mzl.zeuynawo.jpg/392x696bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/1d/9d/87/1d9d87fc-e1ba-fc23-62bc-6e20f7bf33b3/mzl.ydtvxtnm.jpg/392x696bb.jpg"
+      ],
+      "developer": "株式会社タイニーエフォート",
+      "genre": "Finance"
+    },
+    {
+      "id": "1510760825",
+      "state": "ok",
+      "name": "Money+家計簿: 超かわいいオフライン家計簿",
+      "subtitle": null,
+      "subtitle_state": "unreadable",
+      "version": "7.0.3",
+      "released": "2026-11-30T23:18:01Z",
+      "ratingCount": 1941,
+      "averageRating": 4.67543,
+      "screenshotUrls": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ac/b9/3c/acb93c24-8a4b-a8d3-4e9c-ad054a19037b/Simulator_Screenshot_-_iPhone_17_Pro_Max_-_2026-05-25_at_12.59.59.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/88/2e/a6/882ea6f9-57ad-fa01-2272-38e1ffd7b7e8/Simulator_Screenshot_-_iPhone_17_Pro_Max_-_2026-05-25_at_13.00.01.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/18/14/a8/1814a8c2-b076-cfa1-33ba-96ecf019f789/Simulator_Screenshot_-_iPhone_17_Pro_Max_-_2026-05-25_at_13.00.04.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/45/92/e2/4592e25b-460e-eb30-944d-610da1c53479/Simulator_Screenshot_-_iPhone_17_Pro_Max_-_2026-05-25_at_13.00.09.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d1/29/d3/d129d3ca-f1b7-79fc-929d-6865ab0916a5/Simulator_Screenshot_-_iPhone_17_Pro_Max_-_2026-05-25_at_13.00.17.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/23/58/68/2358681f-d255-f0b8-3a44-36e877edaa64/Simulator_Screenshot_-_iPhone_17_Pro_Max_-_2026-05-25_at_13.00.22.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/df/c6/82/dfc68205-1221-d60b-28ec-8d6911e67c03/Simulator_Screenshot_-_iPhone_17_Pro_Max_-_2026-05-25_at_13.00.27.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/c8/8b/6a/c88b6acc-835c-9acd-fca8-61aee3ab74f6/Simulator_Screenshot_-_iPhone_17_Pro_Max_-_2026-05-25_at_13.00.33.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b8/0a/d2/b80ad21d-afac-e6ae-53c5-11dea39d785e/Simulator_Screenshot_-_iPhone_17_Pro_Max_-_2026-05-25_at_13.00.39.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b3/66/89/b366891a-51af-3ec7-8ef6-272c1266b4f6/Simulator_Screenshot_-_iPhone_17_Pro_Max_-_2026-05-25_at_13.00.42.png/320x480bb.jpg"
+      ],
+      "developer": "Chongqing Zhouhu Technology Co.,Ltd",
+      "genre": "Productivity"
+    },
+    {
+      "id": "1515137279",
+      "state": "ok",
+      "name": "シンプル「支出管理」",
+      "subtitle": "簡単操作で「支出」を管理",
+      "subtitle_state": "ok",
+      "version": "3.4.0",
+      "released": "2026-07-12T17:06:46Z",
+      "ratingCount": 977,
+      "averageRating": 4.27636,
+      "screenshotUrls": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource122/v4/6c/2d/99/6c2d99d5-8a1f-340e-bb1b-d652c2737800/632a971f-1f7f-4679-9329-ed12dd728403_spend_iPhone8Plus.001.png/406x228bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource112/v4/ea/0e/66/ea0e660a-60b6-8111-5296-57dd64429ab6/31b6f0da-f5d4-4d8f-ae50-2f1a58512163_spend_iPhone8Plus.002.png/406x228bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource122/v4/d2/ee/5c/d2ee5c3d-65c0-6724-58ca-ef0223c2b629/0996dc24-b48d-4ff8-8072-9c50eaba1dc1_spend_iPhone8Plus.003.png/406x228bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource122/v4/8b/df/8c/8bdf8cb1-966b-8a80-ed20-f103e3f426fa/5c476921-e66c-48bd-b15b-0c2f1972841d_spend_iPhone8Plus.004.png/406x228bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource122/v4/5f/99/0c/5f990ca3-3a4e-c8a7-ed21-b647a7e662ee/20083ae2-5a33-4dc6-a7b1-c9a373775a56_spend_iPhone8Plus.005.png/406x228bb.png"
+      ],
+      "developer": "tomohiro nakano",
+      "genre": "Finance"
+    },
+    {
+      "id": "1587548217",
+      "state": "ok",
+      "name": "まいなす家計簿",
+      "subtitle": "引き算家計簿で節約しよう",
+      "subtitle_state": "ok",
+      "version": "4.0.3",
+      "released": "2025-02-28T19:57:55Z",
+      "ratingCount": 3182,
+      "averageRating": 4.62696,
+      "screenshotUrls": [
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ca/fd/22/cafd2296-385d-8c5f-45f6-c402de96f92f/76c53d68-1ffa-490a-a06f-2e77d318f4c9_appstore1.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f0/6d/1c/f06d1cea-52ba-25cd-2c5b-c5e300b86205/ea10127d-0ed0-4a3d-868a-7893ab1617e8_kakeibo1.jpg/392x696bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d5/77/01/d577017a-0be7-a6ca-1311-09056aa19502/b8be8a54-769f-411e-ba28-5bce74646030_kakeibo2.jpg/392x696bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/09/ba/74/09ba74f0-9b06-50cb-efed-cc5f23f6c83e/bf453799-5540-45db-a931-1a8633b952ff_kakeibo3.jpg/392x696bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/79/48/5b/79485b06-22ff-a27b-b79d-037a41ff7adc/7f2ee71d-9bc0-460d-9296-0c559bdc745b_kakeibo13.jpg/392x696bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/15/7a/8b/157a8b68-6152-a421-9a09-050fecf7a20b/883f1b13-ab94-4092-8e25-2039166b8254_kakeibo17.jpg/392x696bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/6b/7e/46/6b7e46bd-76e9-089b-9465-69cf49ad3bc2/f7f75d5d-3c7a-4e2a-b1ab-de4fd7b9b1f2_kakeibo6.jpg/392x696bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/57/ea/88/57ea88e0-495b-8022-aa14-8fd21f1a18ec/6d7b243c-402a-4c00-a762-b7f1646228f0_kakeibo5.jpg/392x696bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/49/46/41/4946413f-fe0d-331c-e05c-bacc5130faba/9f406622-981a-4a8a-b4af-014ad57a5ba5_kakeibo4.jpg/392x696bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/de/c5/d9/dec5d908-8225-fcc3-123e-77f0be6501a5/255ae338-0bc6-4ebe-a2bf-628826f2efef_kakeibo15.jpg/392x696bb.jpg"
+      ],
+      "developer": "Taito Iikura",
+      "genre": "Finance"
+    },
+    {
+      "id": "1662950656",
+      "state": "ok",
+      "name": "袋分け家計簿 - 予算と支出が見やすいかけいぼ",
+      "subtitle": "使いすぎがすぐわかるシンプルなかわいい袋分け手帳型の家計簿",
+      "subtitle_state": "ok",
+      "version": "2.18.0",
+      "released": "2026-11-30T18:24:50Z",
+      "ratingCount": 875,
+      "averageRating": 4.63086,
+      "screenshotUrls": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/4a/d6/7b/4ad67b81-628f-66ab-c1ec-e3036f7bd62d/01.jpg/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b8/c1/c0/b8c1c095-997b-c330-69d0-c4e13cb95b5c/02.jpg/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5f/a2/10/5fa2100b-5941-4a7b-4333-de7eabcf10aa/03.jpg/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/bd/ff/0f/bdff0fe5-0767-9bf8-e420-068a73a1b2e8/04.jpg/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/8e/43/29/8e43296e-3e08-013d-b2c5-ca0e24e1f68b/05.jpg/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/2d/68/b0/2d68b01b-de41-d9d2-e07d-ab574095b48e/06.jpg/320x480bb.jpg"
+      ],
+      "developer": "TyabaApp",
+      "genre": "Finance"
+    },
+    {
+      "id": "339986225",
+      "state": "ok",
+      "name": "支出管理",
+      "subtitle": null,
+      "subtitle_state": "none",
+      "version": "1.19.1",
+      "released": "2018-09-24T01:09:20Z",
+      "ratingCount": 381,
+      "averageRating": 4.35696,
+      "screenshotUrls": [
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple22/v4/33/43/8b/33438bd9-da49-574b-b450-c0de20390cb0/mzl.rzpblrqe.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple42/v4/ad/ae/c4/adaec496-c7c8-e9e2-700b-46ee3446d6e6/mzl.bdxykbtl.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple71/v4/8f/57/4d/8f574d9b-d3e1-db17-72ae-14588edede2e/mzl.grdtkdqs.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple71/v4/eb/16/ac/eb16ac88-b584-7939-7652-b61702af173b/mzl.ltoadypl.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple62/v4/79/39/de/7939de27-7fac-c5ad-164c-291b79ee0add/mzl.omolaltp.png/392x696bb.png"
+      ],
+      "developer": "SHIBUYA Masanori",
+      "genre": "Finance"
+    },
+    {
+      "id": "445850671",
+      "state": "ok",
+      "name": "家計簿くふうZaim - 貯金ができる人気家計簿（かけいぼ）",
+      "subtitle": "簡単家計簿アプリでシンプルに支出・予算管理、レシート読取も",
+      "subtitle_state": "ok",
+      "version": "12.71.0",
+      "released": "2026-11-24T04:57:13Z",
+      "ratingCount": 127602,
+      "averageRating": 4.33915,
+      "screenshotUrls": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ea/a9/ba/eaa9babc-f62f-a289-d204-ba888acd0b5a/ja_iPhone_6.9in_01.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/43/46/39/43463919-c3d8-030c-c0c5-d4682d4f3acd/ja_iPhone_6.9in_02.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/da/10/ef/da10eff6-2a63-daad-35c9-b075598b9a57/ja_iPhone_6.9in_03.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/91/19/5b/91195b03-65b0-9342-8d03-888faf458af9/ja_iPhone_6.9in_04.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/1a/0e/cb/1a0ecb47-34ff-a3f6-905e-6859a40a6ea4/ja_iPhone_6.9in_05.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/4b/0c/2d/4b0c2dc0-a44a-6915-fcae-eddbee425419/ja_iPhone_6.9in_06.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/68/e3/49/68e34923-a85e-3637-5903-37dd1818166c/ja_iPhone_6.9in_07.png/320x480bb.jpg"
+      ],
+      "developer": "Kufu Company Inc.",
+      "genre": "Finance"
+    },
+    {
+      "id": "560481810",
+      "state": "ok",
+      "name": "家計簿 - らくな家計簿   簡単!人気の家計簿(かけいぼ)",
+      "subtitle": "2000万ダウンロードの家計簿アプリ",
+      "subtitle_state": "ok",
+      "version": "2.16.2",
+      "released": "2026-11-30T01:49:59Z",
+      "ratingCount": 26397,
+      "averageRating": 4.45706,
+      "screenshotUrls": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource122/v4/c3/9a/a6/c39aa6e3-e967-f822-39c5-d8cfdcb793a9/17d5559f-8af3-443a-a6cc-14c26e691d18_iPhonePlus_-_1.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource112/v4/e4/ce/6c/e4ce6c2a-a0b4-ab38-5707-b6bd7c79099e/a4375539-545d-4e46-8ce4-f52918326b51_iPhonePlus_-_2.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource112/v4/d5/bf/98/d5bf9843-aaae-cf6b-77da-4085dd220d9d/6538fdfd-7bfb-4aab-b6a3-9806d629da50_iPhonePlus_-_3.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource122/v4/10/90/9c/10909c92-e260-b86a-e1bc-20b42b8ce1fe/fe3ec9cd-5663-4dfe-a7c3-401156e39746_iPhonePlus_-_4.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource122/v4/68/2f/93/682f93f2-299b-39d1-8742-d18f3eac5eef/b7c44db9-02c3-4d58-9d7a-6582beab945d_iPhonePlus_-_5.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource112/v4/ff/aa/91/ffaa91a8-eb8f-0c19-3d28-e0d2a9d9ad5b/0d856223-432b-4566-8d7f-e86e4a08f2b8_iPhonePlus_-_6.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource122/v4/e6/81/33/e68133db-f787-6690-3d98-4a3c86f46c3a/e3f50bb8-8fa7-462b-ba00-dfc48d7191fe_iPhonePlus_-_7.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource122/v4/46/ba/52/46ba52f8-269c-e8c9-2341-861873dfe8e1/287375c3-56a8-4216-8ac2-5843512136a4_iPhonePlus_-_8.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource112/v4/5c/b8/3b/5cb83b3c-bd40-b0fd-b08d-2e1fb33d69fd/7195e87f-3010-4983-914b-2c45bbc45e2c_iPhonePlus_-_9.png/392x696bb.png"
+      ],
+      "developer": "Realbyte Inc.",
+      "genre": "Finance"
+    },
+    {
+      "id": "6497714175",
+      "state": "ok",
+      "name": "支出管理 - シンプル家計簿・サブスク固定費も",
+      "subtitle": "これからの出費が見える、簡単お金の記録",
+      "subtitle_state": "ok",
+      "version": "1.0.4",
+      "released": "2026-07-24T07:14:54Z",
+      "ratingCount": 160,
+      "averageRating": 4.54375,
+      "screenshotUrls": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/15/3e/88/153e8847-4c91-2865-9650-56338542bfba/20beee8d-3bf6-4f2c-addc-1552627bc330_01.jpg/392x696bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e3/9f/cb/e39fcb87-6cdc-195f-b575-8ac5a9bdce6e/efdbb66c-03c5-4343-a936-5286872211e2_02.jpg/392x696bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/30/e5/18/30e518f9-8a17-5166-4316-987d643692b9/ae05bff4-f232-4919-a7f1-55f2e990168d_03.jpg/392x696bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/4e/77/9d/4e779d78-536b-70d0-b9d9-0b6c41a69c1a/39ff4279-ead7-465f-bbbc-729e2b01801e_04.jpg/392x696bb.jpg"
+      ],
+      "developer": "Shibapp LLC",
+      "genre": "Finance"
+    },
+    {
+      "id": "6745962954",
+      "state": "ok",
+      "name": "家計簿まめ - シンプル家計簿アプリ・お小遣い帳・支出管理",
+      "subtitle": "広告なし・初心者向け。打つだけで続く節約と予算管理",
+      "subtitle_state": "ok",
+      "version": "2.6.0",
+      "released": "2026-11-29T20:18:54Z",
+      "ratingCount": 28,
+      "averageRating": 4.53571,
+      "screenshotUrls": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/1b/d2/e8/1bd2e811-1070-3b56-a713-a69b931dc7b9/01.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/26/6c/9b/266c9b7f-17ad-5487-b1f1-cdd96971cbd9/02.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/4d/10/ce/4d10ce95-d4cb-c639-6864-9da1db82f7a5/03.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/c0/69/e8/c069e80a-444c-2b2d-12d8-1b78db2fce36/04.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/93/ee/4a/93ee4a60-4359-38c5-7e20-f2df81660ab0/05.png/320x480bb.jpg"
+      ],
+      "developer": "yusuke nishijima",
+      "genre": "Finance"
+    },
+    {
+      "id": "895466496",
+      "state": "ok",
+      "name": "簡単！家計簿（かんたん！かけいぼ）",
+      "subtitle": "シンプルで使いやすい！カレンダーも表示できるノート型家計簿",
+      "subtitle_state": "ok",
+      "version": "15.9.3",
+      "released": "2026-11-12T20:43:51Z",
+      "ratingCount": 25518,
+      "averageRating": 4.34568,
+      "screenshotUrls": [
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple126/v4/b6/1c/15/b61c15f3-6e7a-91fb-7ce9-d8f9b724c6d0/6635b4a5-9a78-46a1-bfb9-ececc225c3b3_00.png/406x228bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple116/v4/9e/7a/66/9e7a66fd-13f2-95e3-ab3e-92a5feab8aad/082855d0-8682-4902-831f-050fa0f65ffd_2208x1242bb.png/406x228bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple126/v4/9d/5a/36/9d5a3613-7916-e31d-9281-6b4655baebcd/12c63902-d198-4205-85e5-00ad0a281166_2208x1242bb-2.png/406x228bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple126/v4/68/2d/2c/682d2c99-c5bf-fc48-cd0b-0690eecd7bda/5a92616d-e611-4fce-900f-74ba24f0bf7f_2208x1242bb-1.png/406x228bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple116/v4/f2/47/94/f24794eb-5b21-265f-fa44-d4bd558cb98b/2dafdd8d-658b-4e21-b16b-49e309ca0617_2208x1242bb-3.png/406x228bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple126/v4/ce/44/18/ce441814-d448-b5d5-b985-332ae06bc60f/7c89ffa1-2c82-4a62-9d47-ae20cc74b3f4_2208x1242bb-4.png/406x228bb.png"
+      ],
+      "developer": "Jun Sutou",
+      "genre": "Finance"
+    },
+    {
+      "id": "933475348",
+      "state": "ok",
+      "name": "家計簿おとなのおこづかい帳",
+      "subtitle": "登録不要で使えるシンプルな家計簿",
+      "subtitle_state": "ok",
+      "version": "4.1.1",
+      "released": "2026-12-02T21:14:25Z",
+      "ratingCount": 9406,
+      "averageRating": 4.48884,
+      "screenshotUrls": [
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/99/83/0f/99830f9d-b7f7-42f3-dca9-6f5a0f45f939/pr_source.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c6/0f/ca/c60fcab8-3e2e-e540-e678-1b623d2b9e5c/pr_source.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e4/f9/44/e4f94497-65d3-2d5d-6be3-f5cf8cb0f44d/pr_source.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/58/5a/24/585a24bb-64a8-a8ce-351e-36771bc977af/pr_source.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/48/79/5b/48795bd1-c1e7-7ccd-661e-6c83489b9f5d/pr_source.png/392x696bb.png"
+      ],
+      "developer": "Masaki Hirano",
+      "genre": "Finance"
+    },
+    {
+      "id": "6502218501",
+      "state": "ok",
+      "name": "家計簿(かけいぼ) - シンプル支出管理",
+      "subtitle": "節約・予算・お金の見える化",
+      "subtitle_state": "ok",
+      "version": "45.3.3",
+      "released": "2026-12-03T23:47:04Z",
+      "ratingCount": 0,
+      "averageRating": 0,
+      "screenshotUrls": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/07/17/f5/0717f505-a805-3c70-cd2b-65503478d831/01_budget.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ad/45/64/ad456492-3f7b-1e27-1206-25e1b2db218d/02_add.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ba/35/38/ba3538b5-997d-2c36-58a0-4758a7d12437/03_insights.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/da/53/50/da535000-7730-3834-78c5-63ef46ac841b/04_fixed.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/20/7b/78/207b78c6-35a7-9ff1-79a1-cf0bdb1cf9c2/05_export.png/320x480bb.jpg"
+      ],
+      "developer": "Joao Victor Flores da Costa LTDA",
+      "genre": "Finance"
+    }
+  ],
+  "unreadable": [
+    "1510760825"
+  ],
+  "rankings": {
+    "serp:家計簿": [
+      "1059224316",
+      "1320730220",
+      "445850671",
+      "594145971",
+      "1475581917",
+      "560481810",
+      "1510760825",
+      "933475348",
+      "1662950656",
+      "895466496"
+    ],
+    "serp:支出管理": [
+      "1320730220",
+      "6497714175",
+      "1059224316",
+      "339986225",
+      "1339088901",
+      "594145971",
+      "1587548217",
+      "1475581917",
+      "1515137279",
+      "6745962954"
+    ]
+  }
+}
