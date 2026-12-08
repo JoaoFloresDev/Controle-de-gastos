@@ -9,6 +9,7 @@ import 'package:in_app_purchase/in_app_purchase.dart';
 import 'package:intl/intl.dart';
 import 'package:meus_gastos/l10n/app_localizations.dart';
 import 'package:meus_gastos/services/AnalyticsService.dart';
+import 'package:meus_gastos/controllers/Purchase/PurchaseEntitlement.dart';
 
 class ProModal extends StatefulWidget {
   final bool isLoading;
@@ -43,6 +44,10 @@ class _ProModalState extends State<ProModal> {
   Set<String> purchasedProductIds = {};
   Set<String> loadingPurchases = {};
 
+  /// Products whose purchase the user started on this screen; only these
+  /// may log `purchase_success` (renewals and replayed transactions may not).
+  final Set<String> _purchasesStartedHere = {};
+
   late InAppPurchase _inAppPurchase;
   StreamSubscription<List<PurchaseDetails>>? _purchaseSubscription;
 
@@ -59,6 +64,7 @@ class _ProModalState extends State<ProModal> {
     );
 
     _fetchProductDetails();
+    PurchaseEntitlement.finishUnfinishedTransactions();
     _restorePurchases();
     updateProStatus();
   }
@@ -78,33 +84,44 @@ class _ProModalState extends State<ProModal> {
     });
   }
 
+  // Grants only: a stored Pro flag is never set back to false here, so users
+  // who already have Pro keep it. Expired or refunded transactions do not
+  // unlock, and every transaction that needs it is finished.
   void _listenToPurchaseUpdated(List<PurchaseDetails> purchaseDetailsList) {
     bool isPurchaseUpdated = false;
+    bool restoredAny = false;
 
     for (var purchaseDetails in purchaseDetailsList) {
-      if (purchaseDetails.status == PurchaseStatus.purchased ||
-          purchaseDetails.status == PurchaseStatus.restored) {
+      final productId = purchaseDetails.productID;
+      if (PurchaseEntitlement.grantsAccess(purchaseDetails)) {
         if (purchaseDetails.status == PurchaseStatus.purchased) {
-          AnalyticsService().purchaseCompleted(purchaseDetails.productID);
+          if (_purchasesStartedHere.remove(productId)) {
+            AnalyticsService().purchaseCompleted(productId);
+          }
         } else {
-          AnalyticsService().purchaseRestored();
+          restoredAny = true;
         }
         _deliverProduct(purchaseDetails);
         isPurchaseUpdated = true;
-        if (purchaseDetails.productID == yearlyProId) {
+        if (productId == yearlyProId) {
           saveIsPremiumyearly();
         }
-        if (purchaseDetails.productID == monthlyProId) {
+        if (productId == monthlyProId) {
           saveIsPremiummonthly();
         }
       } else if (purchaseDetails.status == PurchaseStatus.error) {
-        AnalyticsService().purchaseFailed(purchaseDetails.productID);
+        if (_purchasesStartedHere.remove(productId)) {
+          AnalyticsService().purchaseFailed(productId);
+        }
+      } else if (purchaseDetails.status == PurchaseStatus.canceled) {
+        _purchasesStartedHere.remove(productId);
       }
-      if (purchaseDetails.pendingCompletePurchase) {
-        InAppPurchase.instance.completePurchase(purchaseDetails);
-      }
+      _completeIfPending(purchaseDetails);
     }
 
+    if (restoredAny) {
+      AnalyticsService().purchaseRestored();
+    }
     if (isPurchaseUpdated) {
       widget.onSubscriptionPurchased();
     }
@@ -112,6 +129,16 @@ class _ProModalState extends State<ProModal> {
     setState(() {
       loadingPurchases.clear();
     });
+  }
+
+  /// Finishes the transaction even when it does not unlock (expired, refunded):
+  /// an unfinished one is replayed on every launch and blocks a new purchase.
+  void _completeIfPending(PurchaseDetails purchaseDetails) {
+    if (!purchaseDetails.pendingCompletePurchase) return;
+    if (purchaseDetails.purchaseID == null) return;
+    InAppPurchase.instance
+        .completePurchase(purchaseDetails)
+        .catchError((Object _) {});
   }
 
   Future<void> saveIsPremiummonthly() async {
@@ -186,12 +213,14 @@ class _ProModalState extends State<ProModal> {
 
   Future<void> _buySubscription(String productId) async {
     AnalyticsService().purchaseStarted(productId);
+    _purchasesStartedHere.add(productId);
     setState(() {
       loadingPurchases.add(productId);
     });
 
     final bool available = await InAppPurchase.instance.isAvailable();
     if (!available) {
+      _purchasesStartedHere.remove(productId);
       _stopLoading(productId);
       return;
     }
@@ -205,22 +234,38 @@ class _ProModalState extends State<ProModal> {
       // reaching purchaseStream. Unawaited, it became an uncaught error that
       // Crashlytics recorded as fatal (45.3.1: PlatformException StoreKitError).
       try {
-        await InAppPurchase.instance
-            .buyNonConsumable(purchaseParam: purchaseParam);
+        await _buy(purchaseParam);
       } on PlatformException catch (e) {
+        if (e.code == 'storekit_duplicate_product_object') {
+          // A transaction left unfinished by an older build blocks the
+          // purchase: finish it and try once more.
+          await PurchaseEntitlement.finishUnfinishedTransactions();
+          try {
+            await _buy(purchaseParam);
+            return;
+          } catch (_) {
+            // Falls through to the failure handling below.
+          }
+        }
         if (e.code != 'storekit2_purchase_cancelled' &&
             e.code != 'storekit2_purchase_pending') {
           AnalyticsService().purchaseFailed(productId);
         }
+        _purchasesStartedHere.remove(productId);
         _stopLoading(productId);
       } catch (_) {
         AnalyticsService().purchaseFailed(productId);
+        _purchasesStartedHere.remove(productId);
         _stopLoading(productId);
       }
     } else {
+      _purchasesStartedHere.remove(productId);
       _stopLoading(productId);
     }
   }
+
+  Future<void> _buy(PurchaseParam purchaseParam) =>
+      InAppPurchase.instance.buyNonConsumable(purchaseParam: purchaseParam);
 
   void _stopLoading(String productId) {
     if (!mounted) return;

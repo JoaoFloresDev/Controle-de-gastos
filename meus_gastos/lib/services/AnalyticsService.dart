@@ -18,7 +18,12 @@ class AnalyticsService {
     }
   }
 
+  /// Test seam: sees every event before it is sent.
+  @visibleForTesting
+  static void Function(String name, Map<String, Object>? params)? debugOnEvent;
+
   Future<void> logEvent(String name, [Map<String, Object>? params]) async {
+    debugOnEvent?.call(name, params);
     try {
       await _analytics.logEvent(name: name, parameters: params);
     } catch (e) {
