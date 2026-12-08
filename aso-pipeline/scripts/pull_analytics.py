@@ -35,21 +35,26 @@ Subcommands:
                                IC_low, IC_high, controle_mediana, n_alvo, ...}
   floor --country CC           traffic floor: >= 100 installs 1* / 30d in the
                                target country, else the lever is not keywords
-  quarantine --iter DIR        refuse deploy if a PPO is APPROVED/running, a
-                               version is in review, or a store event sits 14 d
-                               before / 30 d after the live day (override only with
-                               --override, logged)
+  quarantine --iter DIR        list a PPO APPROVED/running, a version in review, or a
+                               store event 14 d before / 30 d after the live day.
+                               --informational (what aso-deploy-gate runs since
+                               21/10/2026: "mudança recente não importa, mas tem que
+                               ver se não perde nada") prints them as warnings for the
+                               measurement note and exits 0; without it, exit 3 on
+                               any finding (strict reading, no caller blocks on it)
   gate --iter DIR              offline consistency of meta.json status vs files
   mode --country CC            standard (>= 100 installs 1*/30d) | small (< 100: the
                                iteration does not stop, it is measured by POSITION and
                                the meta says the reading is directional)
   ratings --countries br,de    iTunes lookup per store → research/ratings_by_store.json;
-                               --gate exit 4 = rating-first (< 25 ratings or avg < 4.0)
+                               (dado puro: contagem e nota por loja, nunca um gate)
   positions --iter DIR --day N small-mode reading: Δ rank of targets.positions vs Δ rank
                                of untouched terms (same app/store) + visibility; reads
                                snapshot FILES (astro_mcp.py pull), never the Astro itself
   baselines --compare          number of record (Sales 1*) vs a 2nd counter; > 10% = exit 1
   cvr                          r15 unique impressions ÷ installs 1* per territory, with n
+  sales-day YYYY-MM-DD         read-only check: that day's Sales report per vendor (installs 1*
+                               of the app + all apps), straight from the ASC; never writes the cache
 Checkpoints: D7 = re-index only (no verdict, no rollback) · D14 first reading · D28 final.
 
 Sales cache: vendor-wide daily TSVs (`YYYY-MM-DD.tsv.gz`) in $ASO_SALES_CACHE
@@ -58,8 +63,9 @@ from /v1/salesReports; every app's pipeline shares it (one request per day per
 lab, not per app — the key's quota is 3600/h, LEARNINGS #57d).
 
 Env vars (defaults match GambitStudio):
-  APP_STORE_CONNECT_KEY_ID / _ISSUER_ID / _KEY_PATH / _VENDOR_NUMBER
-  APP_ID (default: 6502218501)   APP_BUNDLE_ID (default: )
+  APP_STORE_CONNECT_KEY_ID / _ISSUER_ID / _KEY_PATH
+  ASC_VENDOR_NUMBERS="a,b" (default: the lab list in scripts/asc/asc_vendors.py)
+  APP_ID (default: 6502218501)   APP_BUNDLE_ID (default: com.gambit.meusgastos)
   APP_SKU (default: )  ASO_SALES_CACHE  GAMBIT_LAB
 """
 
@@ -86,11 +92,15 @@ ISSUER_ID = os.environ.get("APP_STORE_CONNECT_ISSUER_ID", "98c49316-b223-4d64-95
 KEY_PATH = os.path.expanduser(
     os.environ.get("APP_STORE_CONNECT_KEY_PATH", "~/Documents/GambitStudio/_GambitStudio/keys/asc_api_key.p8")
 )
-VENDOR_NUMBER = os.environ.get("APP_STORE_CONNECT_VENDOR_NUMBER", "88531754")
 APP_ID = os.environ.get("APP_ID", "6502218501")
-BUNDLE_ID = os.environ.get("APP_BUNDLE_ID", "")
+BUNDLE_ID = os.environ.get("APP_BUNDLE_ID", "com.gambit.meusgastos")
 APP_SKU = os.environ.get("APP_SKU", "")  # legacy filter for the baseline report
 LAB = Path(os.environ.get("GAMBIT_LAB", "~/Documents/GambitStudio/_GambitStudio")).expanduser()
+# Every Sales vendor of the account, from the lab's ONE list (scripts/asc/asc_vendors.py): the PF vendor until
+# 02/12/2026, the LTDA vendor after the Organization migration. A Sales day is the SUM of all of them (#154).
+sys.path.insert(0, str(LAB / "scripts" / "asc"))
+from asc_vendors import is_no_report, vendor_numbers  # noqa: E402
+VENDOR_NUMBERS = vendor_numbers()
 SALES_CACHE = Path(os.environ.get("ASO_SALES_CACHE", str(LAB / "cache" / "sales"))).expanduser()
 
 API_BASE = "https://api.appstoreconnect.apple.com"
@@ -108,8 +118,6 @@ RANK_ABSENT = 251          # a term not in the top 250 counts as rank 251
 POSITION_DELTA = 10        # small mode: median Δ(target) − median Δ(untouched) >= 10 positions (provisional)
 MIN_TARGET_TERMS = 3       # small mode: >= 3 targets per target store
 MIN_CONTROL_TERMS = 3      # small mode: >= 3 untouched terms of the same app/store, else "controle insuficiente"
-RATING_MIN_COUNT = 25      # rating-first: < 25 ratings in the target store ...
-RATING_MIN_AVG = 4.0       # ... or average < 4.0 (4★ apps rank 4.4 keywords in the top 10, 3★ only 2.2)
 # CTR by search position (playbook §4: #1 0.28 · #2 0.06 · #3 0.03; 4-10 0.01 provisional; > 10 = 0)
 CTR_BY_RANK = {1: 0.28, 2: 0.06, 3: 0.03}
 CTR_4_TO_10 = 0.01
@@ -185,38 +193,83 @@ def cache_path(d: date) -> Path:
     return SALES_CACHE / f"{d.isoformat()}.tsv.gz"
 
 
-def fetch_sales_day(sess, d: date) -> bytes | None:
-    """Raw gzipped vendor-wide SALES/SUMMARY/DAILY report; None when Apple has none."""
+class SalesReadError(RuntimeError):
+    """A vendor's Sales report could not be read (401/429/5xx/network): the day is NOT read."""
+
+
+def fetch_sales_day(sess, d: date, vendors=None) -> bytes | None:
+    """Gzipped SALES/SUMMARY/DAILY report merged over every vendor; None when no vendor has one.
+    Raises SalesReadError when ANY vendor failed — a partial day is never cached as complete (#80b, #154)."""
+    return _merge_gz_reports([_fetch_vendor_sales_day(sess, d, v) for v in (vendors or VENDOR_NUMBERS)])
+
+
+def _merge_gz_reports(parts):
+    """Gzipped TSV reports (one per vendor) -> one gzipped TSV in the first header's column order; None if all empty."""
+    import gzip as _gz
+    header, lines = None, []
+    for raw in parts:
+        if not raw:
+            continue
+        try:
+            text = _gz.decompress(raw).decode("utf-8")
+        except OSError:
+            text = raw.decode("utf-8", "ignore")
+        rows = [ln for ln in text.split("\n") if ln.strip()]
+        if not rows:
+            continue
+        if header is None:
+            header, cols = rows[0], rows[0].split("\t")
+            lines += rows[1:]
+            continue
+        own = rows[0].split("\t")
+        for ln in rows[1:]:
+            vals = dict(zip(own, ln.split("\t")))
+            lines.append("\t".join(vals.get(c, "") for c in cols))
+    if header is None:
+        return None
+    return _gz.compress(("\n".join([header] + lines) + "\n").encode("utf-8"))
+
+
+def _fetch_vendor_sales_day(sess, d: date, vendor: str) -> bytes | None:
+    """Raw gzipped SALES/SUMMARY/DAILY report of ONE vendor; None when that vendor has none (404 / 400
+    'Invalid vendor number'); SalesReadError on any other failure."""
     sess.headers["Authorization"] = f"Bearer {jwt_token()}"
-    r = sess.get(
-        f"{API_BASE}/v1/salesReports",
-        params={
-            "filter[frequency]": "DAILY", "filter[reportSubType]": "SUMMARY",
-            "filter[reportType]": "SALES", "filter[vendorNumber]": VENDOR_NUMBER,
-            "filter[reportDate]": d.isoformat(),
-        },
-        headers={"Accept": "application/a-gzip"},
-    )
-    if r.status_code == 404:
+    try:
+        r = sess.get(
+            f"{API_BASE}/v1/salesReports",
+            params={
+                "filter[frequency]": "DAILY", "filter[reportSubType]": "SUMMARY",
+                "filter[reportType]": "SALES", "filter[vendorNumber]": vendor,
+                "filter[reportDate]": d.isoformat(),
+            },
+            headers={"Accept": "application/a-gzip"},
+        )
+    except Exception as e:  # network: not read, never "no sales"
+        raise SalesReadError(f"[{d}] vendor {vendor}: {type(e).__name__}: {e}") from e
+    if is_no_report(r.status_code, r.text if r.status_code != 200 else ""):
         return None
     if r.status_code != 200:
-        print(f"  [{d}] HTTP {r.status_code}: {r.text[:200]}", file=sys.stderr)
-        return None
+        raise SalesReadError(f"[{d}] vendor {vendor}: HTTP {r.status_code}: {r.text[:200]}")
     return r.content
 
 
 def ensure_sales_cache(sess, start: date, end: date) -> int:
-    """Fill SALES_CACHE for start..end. A day older than 3d with no report is
-    cached as an EMPTY file (Apple has nothing for it); recent 404s are retried
-    next time. Returns the number of requests made."""
+    """Fill SALES_CACHE for start..end. A day older than 3d with no report on any
+    vendor is cached as an EMPTY file (Apple has nothing for it); recent 404s and
+    days where any vendor failed are retried next time. Returns the number of days fetched."""
     SALES_CACHE.mkdir(parents=True, exist_ok=True)
     n = 0
     d = start
     while d <= end:
         p = cache_path(d)
         if not p.exists():
-            raw = fetch_sales_day(sess, d)
             n += 1
+            try:
+                raw = fetch_sales_day(sess, d)
+            except SalesReadError as e:  # some vendor not read: nothing cached, retried next run
+                print(f"  ! sales {e} — day not cached", file=sys.stderr)
+                d += timedelta(days=1)
+                continue
             if raw is not None:
                 p.write_bytes(raw)
             elif (TODAY - d).days > 3:
@@ -534,22 +587,20 @@ def algorithm_confounders(changes: list[dict] | None, start: date, end: date, co
 
 
 # ─── Mode: standard (RR) or small (positions) ───────────────────────────────
-def decide_mode(installs_30d: int, floor: int = TRAFFIC_FLOOR, rating_first: bool = False) -> dict:
+def decide_mode(installs_30d: int, floor: int = TRAFFIC_FLOOR) -> dict:
     """>= floor installs 1*/30d in the target → standard (RR with CI). Below it the
     iteration does NOT stop any more (F02): it changes metric to position vs
-    untouched terms, and says that the reading is directional. Rating-first
-    (< 25 ratings or average < 4.0) forces small AND keywords field only."""
-    if installs_30d >= floor and not rating_first:
+    untouched terms, and says that the reading is directional."""
+    if installs_30d >= floor:
         return {"mode": "standard", "primary_metric": "rr_installs_1star_30d",
                 "reading": "RR de instalação 1* com IC 95% contra ≥ 3 apps-controle",
                 "fields_allowed": ["name", "subtitle", "keywords"]}
-    fields = ["keywords"] if rating_first else ["name*", "subtitle*", "keywords"]
+    fields = ["name*", "subtitle*", "keywords"]
     return {"mode": "small", "primary_metric": "positions",
             "reading": ("leitura DIRECIONAL — posição nos targets.positions contra termos intocados do mesmo "
                         "app/store; não é instalação (o RR sai impresso com n como secundário)"),
             "fields_allowed": fields,
-            "fields_note": ("rating-first: só keywords field, nada de name/subtitle" if rating_first else
-                            "name*/subtitle* só com termo apple-official")}
+            "fields_note": "name*/subtitle* só com termo apple-official"}
 
 
 # ─── Ratings per store (C14, R13, F03) ──────────────────────────────────────
@@ -565,21 +616,6 @@ def parse_lookup(payload: dict | None, app_id: str) -> dict:
     count = int(r.get("userRatingCount") or 0)
     avg = r.get("averageUserRating")
     return {"state": "ok", "count": count, "avg": round(float(avg), 2) if avg is not None and count else None}
-
-
-def rating_gate(entry: dict, min_count: int = RATING_MIN_COUNT, min_avg: float = RATING_MIN_AVG) -> tuple[str, str]:
-    """('pass'|'rating_first'|'unreadable', reason) for one store."""
-    st = entry.get("state")
-    if st == "unreadable":
-        return "unreadable", "lookup ilegível — não dá pra liberar sem ler (#80b)"
-    if st == "not_found":
-        return "rating_first", "app não encontrado nesse storefront (não vendido ou fora do ar)"
-    count, avg = entry.get("count") or 0, entry.get("avg")
-    if count < min_count:
-        return "rating_first", f"{count} ratings < {min_count}"
-    if avg is not None and avg < min_avg:
-        return "rating_first", f"nota {avg} < {min_avg} (abaixo de 4★ a cobertura de top 10 cai pela metade)"
-    return "pass", f"{count} ratings, nota {avg}"
 
 
 def fetch_lookup(app_id: str, country: str, timeout: int = 20) -> dict | None:
@@ -886,9 +922,9 @@ def gate(meta: dict, iter_dir: Path) -> list[str]:
             problems.append(f"status closed sem results.final completo — faltam {missing} (regra 5)")
         if final and final.get("fonte") != "pull_analytics.py":
             problems.append("results.final não veio do pull_analytics.py — número à mão não fecha iteração (regra 5)")
-    ov = meta.get("quarantine_override")
-    if ov and not (isinstance(ov, dict) and ov.get("by") and ov.get("reason")):
-        problems.append("quarantine_override sem `by`/`reason` — override tem que ser rastreável (regra 3)")
+    # quarantine_override is no longer checked: since 21/10/2026 the quarantine is
+    # informational (João: "mudança recente não importa, mas tem que ver se não perde
+    # nada"), so there is nothing to override and nothing to log.
     return problems
 
 
@@ -1178,17 +1214,16 @@ def cmd_quarantine(args):
     res = quarantine_check(versions, experiments, events, ref,
                            before_days=int(q.get("before_days", QUARANTINE_BEFORE)),
                            after_days=int(q.get("after_days", QUARANTINE_AFTER)))
+    res["informational"] = bool(getattr(args, "informational", False))
     print(json.dumps(res, ensure_ascii=False, indent=2))
     if res["ok"]:
-        print("\nQUARENTENA LIVRE — pode deployar")
+        print("\nQUARENTENA LIVRE — nenhum evento na janela")
         return 0
-    if args.override:
-        meta["quarantine_override"] = {"by": args.override, "reason": args.reason or "(sem motivo)",
-                                       "at": TODAY.isoformat(), "blockers": res["blockers"]}
-        write_meta(iter_dir, meta)
-        print("\nQUARENTENA VIOLADA com override EXPLÍCITO — registrado em meta.json.quarantine_override")
+    if res["informational"]:
+        print("\nQUARENTENA (informativa — não bloqueia o deploy; vai pra nota de medição):\n  "
+              + "\n  ".join(res["blockers"]))
         return 0
-    print("\nQUARENTENA: deploy RECUSADO —\n  " + "\n  ".join(res["blockers"]))
+    print("\nQUARENTENA (leitura estrita) — eventos na janela:\n  " + "\n  ".join(res["blockers"]))
     return 3
 
 
@@ -1220,23 +1255,13 @@ def cmd_mode(args):
         until = min(until, date.fromisoformat(days[-1]))
     floors = [traffic_floor(per, app_id, c, until, floor=args.floor) for c in tc]
     total = sum(f["installs_30d"] for f in floors)
-    rating_first, rf_why = False, []
-    if args.ratings:
-        rb = json.loads(Path(args.ratings).read_text(encoding="utf-8"))
-        for c in tc:
-            g, why = rating_gate(rb.get(c.lower()) or rb.get(c) or {"state": "unreadable"})
-            if g != "pass":
-                rating_first = True
-                rf_why.append(f"{c}: {why}")
     res = {"countries": tc, "installs_30d": total, "by_country": {f["country"]: f["installs_30d"] for f in floors},
-           "floor": args.floor, "window": floors[0]["window"], **decide_mode(total, args.floor, rating_first)}
-    if rating_first:
-        res["rating_first"] = rf_why
+           "floor": args.floor, "window": floors[0]["window"], **decide_mode(total, args.floor)}
     if args.json:
         print(json.dumps(res, ensure_ascii=False, indent=2))
     else:
         print(f"{res['mode']}  ({total} instalações 1*/30d em {','.join(tc)}; piso {args.floor})"
-              + (f" · rating-first: {'; '.join(rf_why)}" if rf_why else ""))
+)
         print(f"  métrica primária: {res['primary_metric']} — {res['reading']}")
         print(f"  campos: {', '.join(res['fields_allowed'])}" + (f" ({res.get('fields_note')})" if res.get("fields_note") else ""))
     if args.write_meta:
@@ -1245,8 +1270,6 @@ def cmd_mode(args):
         meta["mode"] = res["mode"]
         meta["mode_basis"] = {k: res[k] for k in ("countries", "installs_30d", "by_country", "floor", "window",
                                                   "primary_metric", "reading", "fields_allowed")}
-        if rating_first:
-            meta["mode_basis"]["rating_first"] = rf_why
         meta["mode_basis"]["decided_at"] = TODAY.isoformat()
         write_meta(iter_dir, meta)
         print(f"  meta.json: mode={res['mode']} + mode_basis gravados")
@@ -1255,14 +1278,12 @@ def cmd_mode(args):
 
 def cmd_ratings(args):
     """iTunes lookup per storefront → research/ratings_by_store.json ({<cc>: {state, count, avg}}).
-    --gate: exit 4 when any store is rating-first (< 25 ratings, average < 4.0, app absent),
-    exit 3 when a store could not be read (never 0 without reading, #80b)."""
+    Plain data (counts and average per store): it never gates anything."""
     app_id = args.app_id or resolve_app_id(None)
     out = {}
     for c in [x.strip().lower() for x in args.countries.split(",") if x.strip()]:
         entry = parse_lookup(fetch_lookup(app_id, c), app_id)
-        g, why = rating_gate(entry)
-        out[c] = {**entry, "gate": g, "reason": why,
+        out[c] = {**entry,
                   "pulled_at": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")}
     if args.out:
         Path(args.out).parent.mkdir(parents=True, exist_ok=True)
@@ -1271,19 +1292,9 @@ def cmd_ratings(args):
         print(json.dumps(out, ensure_ascii=False, indent=2))
     else:
         for c, e in out.items():
-            print(f"  {c}: {e['state']:<10} count={e['count']} avg={e['avg']} → {e['gate']} ({e['reason']})")
+            print(f"  {c}: {e['state']:<10} count={e['count']} avg={e['avg']}")
         if args.out:
             print(f"  → {args.out}")
-    if not args.gate:
-        return 0
-    if any(e["gate"] == "unreadable" for e in out.values()):
-        print("RATINGS NÃO VERIFICADOS — gate não libera sem ler", file=sys.stderr)
-        return 3
-    if any(e["gate"] == "rating_first" for e in out.values()):
-        print("RATING-FIRST: modo small e só keywords field (nada de name/subtitle) — "
-              + "; ".join(f"{c}: {e['reason']}" for c, e in out.items() if e["gate"] == "rating_first"),
-              file=sys.stderr)
-        return 4
     return 0
 
 
@@ -1512,6 +1523,54 @@ def cmd_cvr(args):
     return 0
 
 
+# ─── Read-only Sales check per vendor ───────────────────────────────────────
+def _installs_of(raw: bytes | None, app_id: str | None) -> tuple[int, int]:
+    """(installs 1* of app_id, installs 1* of every app) in one gzipped Sales TSV."""
+    if not raw:
+        return 0, 0
+    try:
+        text = gzip.decompress(raw).decode("utf-8")
+    except OSError:
+        text = raw.decode("utf-8", "ignore")
+    mine = total = 0
+    for r in csv.DictReader(io.StringIO(text), delimiter="\t"):
+        if (r.get("Parent Identifier") or "").strip() or (r.get("Product Type Identifier") or "").strip() not in INSTALL:
+            continue
+        try:
+            u = int(r.get("Units") or 0)
+        except ValueError:
+            continue
+        total += u
+        if app_id and (r.get("Apple Identifier") or "").strip() == app_id:
+            mine += u
+    return mine, total
+
+
+def cmd_sales_day(args):
+    """One day, every vendor, straight from the ASC — nothing is written to the cache (#154)."""
+    d = date.fromisoformat(args.date)
+    app_id = args.app_id or (APP_ID if not APP_ID.startswith("__") else None)
+    sess = session()
+    sum_mine = sum_total = 0
+    print(f"Sales {d} — app {app_id or '(all)'} — vendors {', '.join(VENDOR_NUMBERS)} (read-only, cache untouched)")
+    for v in VENDOR_NUMBERS:
+        try:
+            raw = _fetch_vendor_sales_day(sess, d, v)
+        except SalesReadError as e:
+            print(f"  vendor {v}: NOT READ — {e}")
+            return 2
+        mine, total = _installs_of(raw, app_id)
+        sum_mine += mine; sum_total += total
+        print(f"  vendor {v}: {'no report' if raw is None else 'ok'} — installs 1* app={mine} all_apps={total}")
+    print(f"  SUM: app={sum_mine} all_apps={sum_total}")
+    cached = Path(args.cache) / f"{d.isoformat()}.tsv.gz"
+    if cached.exists():
+        c_mine, c_total = _installs_of(cached.read_bytes(), app_id)
+        flag = "matches" if (c_mine, c_total) == (sum_mine, sum_total) else "DIFFERS — delete the file to refetch"
+        print(f"  cache {cached.name}: app={c_mine} all_apps={c_total} ({flag})")
+    return 0
+
+
 # ─── Legacy baseline report (kept: extractor + Day 0 human summary) ─────────
 def cmd_baseline(args):
     OUT_DIR.mkdir(parents=True, exist_ok=True)
@@ -1583,18 +1642,16 @@ def main(argv=None):
     p = sub.add_parser("floor"); p.add_argument("--country", required=True); p.add_argument("--until")
     p.add_argument("--floor", type=int, default=TRAFFIC_FLOOR)
     p = sub.add_parser("quarantine"); p.add_argument("--iter", required=True)
-    p.add_argument("--override", help="who authorized (logged in meta.json) — coordinator only")
-    p.add_argument("--reason")
+    p.add_argument("--informational", action="store_true",
+                   help="findings are warnings for the measurement note: always exit 0 (aso-deploy-gate)")
     p.add_argument("--live-at", help="reference day (default today): 14 d before / 30 d after it")
     p = sub.add_parser("gate"); p.add_argument("--iter", required=True)
     p = sub.add_parser("mode", help="standard (>= floor installs 1*/30d) or small (< floor, position metric)")
     p.add_argument("--country", help="target country (or --countries DE,AT — summed)")
     p.add_argument("--countries"); p.add_argument("--until"); p.add_argument("--floor", type=int, default=TRAFFIC_FLOOR)
-    p.add_argument("--ratings", help="research/ratings_by_store.json — rating-first forces small + keywords only")
     p.add_argument("--iter"); p.add_argument("--write-meta", action="store_true"); p.add_argument("--json", action="store_true")
-    p = sub.add_parser("ratings", help="iTunes lookup per store → ratings_by_store.json; --gate exit 4 = rating-first")
+    p = sub.add_parser("ratings", help="iTunes lookup per store → ratings_by_store.json (plain data)")
     p.add_argument("--countries", required=True, help="comma-separated storefronts (br,de)")
-    p.add_argument("--gate", action="store_true", help="exit 4 if < 25 ratings or avg < 4.0 in any store; 3 if unreadable")
     p.add_argument("--out", help="write research/ratings_by_store.json"); p.add_argument("--json", action="store_true")
     p = sub.add_parser("positions", help="small mode: Δ rank of targets vs untouched terms + visibility")
     p.add_argument("--iter", required=True); p.add_argument("--day", type=int, required=True)
@@ -1615,12 +1672,14 @@ def main(argv=None):
     p.add_argument("--weeks", type=int, default=4); p.add_argument("--since"); p.add_argument("--until")
     p.add_argument("--source", help="filter impressions by Source Type (e.g. 'App Store search')")
     p.add_argument("--countries"); p.add_argument("--out"); p.add_argument("--json", action="store_true")
+    p = sub.add_parser("sales-day", help="read-only: one day's Sales per vendor, cache untouched")
+    p.add_argument("date", help="YYYY-MM-DD")
     args = ap.parse_args(argv)
     args.cache = Path(args.cache).expanduser()
     return {"baseline": cmd_baseline, "d0": cmd_d0, "checkpoint": cmd_checkpoint, "final": cmd_final,
             "floor": cmd_floor, "quarantine": cmd_quarantine, "gate": cmd_gate, "mode": cmd_mode,
             "ratings": cmd_ratings, "positions": cmd_positions, "baselines": cmd_baselines,
-            "cvr": cmd_cvr}.get(args.cmd or "baseline")(args)
+            "cvr": cmd_cvr, "sales-day": cmd_sales_day}.get(args.cmd or "baseline")(args)
 
 
 if __name__ == "__main__":
