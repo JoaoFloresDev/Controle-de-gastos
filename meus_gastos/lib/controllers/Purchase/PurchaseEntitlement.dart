@@ -64,9 +64,12 @@ class PurchaseEntitlement {
       final unfinished = await SK2Transaction.unfinishedTransactions();
       for (final transaction in unfinished) {
         final id = int.tryParse(transaction.id);
-        if (id == null || id <= 0) continue;
+        // 0 is valid: StoreKit testing numbers transactions from 0.
+        if (id == null || id < 0) continue;
         try {
-          await SK2Transaction.finish(id);
+          // The plugin never answers when it cannot find the id, so bound
+          // the wait: a stuck finish must not block the purchase button.
+          await SK2Transaction.finish(id).timeout(const Duration(seconds: 5));
         } catch (_) {
           // One transaction that fails to finish must not block the others.
         }
