@@ -761,4 +761,62 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String get planMonthly => 'Monthly';
+
+  @override
+  String get featurePollTitle => 'Önce ne görmek istersin?';
+
+  @override
+  String get featurePollSubtitle =>
+      'Tek dokunuş yeter. Sırada ne olacağına kullananlar karar verir.';
+
+  @override
+  String get featurePollOther => 'Başka bir şey…';
+
+  @override
+  String get featurePollClose => 'Kapat';
+
+  @override
+  String get featurePollThanksTitle => 'Aldık, teşekkürler!';
+
+  @override
+  String get featurePollThanksBody =>
+      'Cevabın bir sonraki sürümde hesaba katılacak.';
+
+  @override
+  String get suggestIdeaRow => 'Fikir öner';
+
+  @override
+  String get suggestIdeaTitle => 'Sırada ne olacağına karar ver';
+
+  @override
+  String get suggestIdeaSubtitle =>
+      'Her öneriyi okuyoruz. En iyileri sonraki sürümlere giriyor.';
+
+  @override
+  String get suggestIdeaPlaceholder => 'Gününde neyin fark yaratacağını anlat';
+
+  @override
+  String get suggestIdeaSend => 'Fikri gönder';
+
+  @override
+  String get suggestIdeaCancel => 'Vazgeç';
+
+  @override
+  String get suggestIdeaSuccessBody =>
+      'Fikrin listede. Bir sürüme girerse bunu burada, uygulamada öğreneceksin.';
+
+  @override
+  String get suggestIdeaError => 'Şu anda gönderilemedi. Metnin hâlâ burada.';
+
+  @override
+  String get featurePollMore => 'Daha fazla';
+
+  @override
+  String get featurePollOptionExportExcelPdf => 'Excel ve PDF’e aktar';
+
+  @override
+  String get featurePollOptionBillReminder => 'Fatura hatırlatıcısı';
+
+  @override
+  String get featurePollOptionSync => 'Senkronizasyon';
 }

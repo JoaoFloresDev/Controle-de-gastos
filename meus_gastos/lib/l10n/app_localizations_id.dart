@@ -762,4 +762,64 @@ class AppLocalizationsId extends AppLocalizations {
 
   @override
   String get planMonthly => 'Monthly';
+
+  @override
+  String get featurePollTitle => 'Apa yang ingin kamu lihat lebih dulu?';
+
+  @override
+  String get featurePollSubtitle =>
+      'Cukup satu ketukan. Pengguna yang menentukan apa yang hadir berikutnya.';
+
+  @override
+  String get featurePollOther => 'Hal lain…';
+
+  @override
+  String get featurePollClose => 'Tutup';
+
+  @override
+  String get featurePollThanksTitle => 'Sudah diterima, terima kasih!';
+
+  @override
+  String get featurePollThanksBody =>
+      'Jawabanmu ikut dihitung untuk versi berikutnya.';
+
+  @override
+  String get suggestIdeaRow => 'Usulkan ide';
+
+  @override
+  String get suggestIdeaTitle => 'Bantu tentukan apa yang hadir berikutnya';
+
+  @override
+  String get suggestIdeaSubtitle =>
+      'Kami membaca setiap saran. Yang terbaik masuk ke versi berikutnya.';
+
+  @override
+  String get suggestIdeaPlaceholder =>
+      'Ceritakan apa yang bisa membuat harimu lebih mudah';
+
+  @override
+  String get suggestIdeaSend => 'Kirim ide';
+
+  @override
+  String get suggestIdeaCancel => 'Batal';
+
+  @override
+  String get suggestIdeaSuccessBody =>
+      'Idemu sudah masuk daftar. Kalau masuk ke sebuah versi, kamu akan tahu di sini, di aplikasi.';
+
+  @override
+  String get suggestIdeaError =>
+      'Belum bisa dikirim sekarang. Teksmu masih ada di sini.';
+
+  @override
+  String get featurePollMore => 'Lainnya';
+
+  @override
+  String get featurePollOptionExportExcelPdf => 'Ekspor ke Excel dan PDF';
+
+  @override
+  String get featurePollOptionBillReminder => 'Pengingat tagihan jatuh tempo';
+
+  @override
+  String get featurePollOptionSync => 'Sinkronisasi';
 }

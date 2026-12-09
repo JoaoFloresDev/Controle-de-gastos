@@ -774,4 +774,64 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String get planMonthly => 'Monthly';
+
+  @override
+  String get featurePollTitle => 'Que voulez-vous voir en premier ?';
+
+  @override
+  String get featurePollSubtitle =>
+      'Un toucher suffit. Ceux qui l’utilisent décident de la suite.';
+
+  @override
+  String get featurePollOther => 'Autre chose…';
+
+  @override
+  String get featurePollClose => 'Fermer';
+
+  @override
+  String get featurePollThanksTitle => 'Bien reçu, merci !';
+
+  @override
+  String get featurePollThanksBody =>
+      'Votre réponse compte pour la prochaine version.';
+
+  @override
+  String get suggestIdeaRow => 'Suggérer une idée';
+
+  @override
+  String get suggestIdeaTitle => 'Aidez-nous à choisir la suite';
+
+  @override
+  String get suggestIdeaSubtitle =>
+      'Nous lisons chaque suggestion. Les meilleures arrivent dans les prochaines versions.';
+
+  @override
+  String get suggestIdeaPlaceholder =>
+      'Dites-nous ce qui changerait votre quotidien';
+
+  @override
+  String get suggestIdeaSend => 'Envoyer l’idée';
+
+  @override
+  String get suggestIdeaCancel => 'Annuler';
+
+  @override
+  String get suggestIdeaSuccessBody =>
+      'Votre idée est sur la liste. Si elle arrive dans une version, vous le saurez ici, dans l’app.';
+
+  @override
+  String get suggestIdeaError =>
+      'Envoi impossible pour le moment. Votre texte est toujours là.';
+
+  @override
+  String get featurePollMore => 'Plus';
+
+  @override
+  String get featurePollOptionExportExcelPdf => 'Export Excel et PDF';
+
+  @override
+  String get featurePollOptionBillReminder => 'Rappel des factures à payer';
+
+  @override
+  String get featurePollOptionSync => 'Synchroniser';
 }

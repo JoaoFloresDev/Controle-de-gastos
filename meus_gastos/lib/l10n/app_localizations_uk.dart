@@ -767,4 +767,63 @@ class AppLocalizationsUk extends AppLocalizations {
 
   @override
   String get planMonthly => 'Місячний';
+
+  @override
+  String get featurePollTitle => 'Що ви хочете побачити першим?';
+
+  @override
+  String get featurePollSubtitle =>
+      'Достатньо одного дотику. Що буде далі, вирішують користувачі.';
+
+  @override
+  String get featurePollOther => 'Інше…';
+
+  @override
+  String get featurePollClose => 'Закрити';
+
+  @override
+  String get featurePollThanksTitle => 'Отримано, дякуємо!';
+
+  @override
+  String get featurePollThanksBody =>
+      'Вашу відповідь врахуємо в наступній версії.';
+
+  @override
+  String get suggestIdeaRow => 'Запропонувати ідею';
+
+  @override
+  String get suggestIdeaTitle => 'Допоможіть вирішити, що буде далі';
+
+  @override
+  String get suggestIdeaSubtitle =>
+      'Ми читаємо кожну пропозицію. Найкращі потрапляють у наступні версії.';
+
+  @override
+  String get suggestIdeaPlaceholder => 'Розкажіть, що спростило б ваше життя';
+
+  @override
+  String get suggestIdeaSend => 'Надіслати ідею';
+
+  @override
+  String get suggestIdeaCancel => 'Скасувати';
+
+  @override
+  String get suggestIdeaSuccessBody =>
+      'Ваша ідея в списку. Якщо вона потрапить у версію, ви дізнаєтеся про це тут, у застосунку.';
+
+  @override
+  String get suggestIdeaError =>
+      'Зараз не вдалося надіслати. Ваш текст збережено.';
+
+  @override
+  String get featurePollMore => 'Більше';
+
+  @override
+  String get featurePollOptionExportExcelPdf => 'Експорт в Excel і PDF';
+
+  @override
+  String get featurePollOptionBillReminder => 'Нагадування про рахунки';
+
+  @override
+  String get featurePollOptionSync => 'Синхронізація';
 }

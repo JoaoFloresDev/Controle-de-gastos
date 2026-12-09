@@ -770,4 +770,63 @@ class AppLocalizationsHr extends AppLocalizations {
 
   @override
   String get planMonthly => 'Mjesečno';
+
+  @override
+  String get featurePollTitle => 'Što želiš vidjeti prvo?';
+
+  @override
+  String get featurePollSubtitle =>
+      'Jedan dodir je dovoljan. Korisnici odlučuju što dolazi sljedeće.';
+
+  @override
+  String get featurePollOther => 'Nešto drugo…';
+
+  @override
+  String get featurePollClose => 'Zatvori';
+
+  @override
+  String get featurePollThanksTitle => 'Primljeno, hvala!';
+
+  @override
+  String get featurePollThanksBody =>
+      'Tvoj odgovor računa se za sljedeću verziju.';
+
+  @override
+  String get suggestIdeaRow => 'Predloži ideju';
+
+  @override
+  String get suggestIdeaTitle => 'Pomozi odlučiti što slijedi';
+
+  @override
+  String get suggestIdeaSubtitle =>
+      'Čitamo svaki prijedlog. Najbolji ulaze u sljedeće verzije.';
+
+  @override
+  String get suggestIdeaPlaceholder => 'Napiši što bi ti olakšalo svakodnevicu';
+
+  @override
+  String get suggestIdeaSend => 'Pošalji ideju';
+
+  @override
+  String get suggestIdeaCancel => 'Odustani';
+
+  @override
+  String get suggestIdeaSuccessBody =>
+      'Tvoja ideja je na popisu. Ako uđe u neku verziju, saznat ćeš to ovdje u aplikaciji.';
+
+  @override
+  String get suggestIdeaError =>
+      'Slanje trenutačno nije uspjelo. Tvoj tekst je i dalje ovdje.';
+
+  @override
+  String get featurePollMore => 'Više';
+
+  @override
+  String get featurePollOptionExportExcelPdf => 'Izvoz u Excel i PDF';
+
+  @override
+  String get featurePollOptionBillReminder => 'Podsjetnik na račune';
+
+  @override
+  String get featurePollOptionSync => 'Sinkronizacija';
 }

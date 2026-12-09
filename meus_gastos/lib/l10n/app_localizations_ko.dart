@@ -737,4 +737,58 @@ class AppLocalizationsKo extends AppLocalizations {
 
   @override
   String get planMonthly => 'Monthly';
+
+  @override
+  String get featurePollTitle => '가장 먼저 보고 싶은 건 무엇인가요?';
+
+  @override
+  String get featurePollSubtitle => '한 번만 탭하면 돼요. 다음에 무엇이 나올지는 사용자가 정해요.';
+
+  @override
+  String get featurePollOther => '다른 것…';
+
+  @override
+  String get featurePollClose => '닫기';
+
+  @override
+  String get featurePollThanksTitle => '받았어요, 고마워요!';
+
+  @override
+  String get featurePollThanksBody => '답변은 다음 버전에 반영돼요.';
+
+  @override
+  String get suggestIdeaRow => '아이디어 제안하기';
+
+  @override
+  String get suggestIdeaTitle => '다음에 나올 기능을 함께 정해 주세요';
+
+  @override
+  String get suggestIdeaSubtitle => '모든 제안을 읽어요. 좋은 제안은 다음 버전에 들어가요.';
+
+  @override
+  String get suggestIdeaPlaceholder => '일상에 도움이 될 만한 것을 알려 주세요';
+
+  @override
+  String get suggestIdeaSend => '아이디어 보내기';
+
+  @override
+  String get suggestIdeaCancel => '취소';
+
+  @override
+  String get suggestIdeaSuccessBody => '아이디어가 목록에 올라갔어요. 버전에 반영되면 앱에서 알려 드릴게요.';
+
+  @override
+  String get suggestIdeaError => '지금은 보낼 수 없어요. 작성한 내용은 그대로 있어요.';
+
+  @override
+  String get featurePollMore => '더 보기';
+
+  @override
+  String get featurePollOptionExportExcelPdf => 'Excel·PDF로 내보내기';
+
+  @override
+  String get featurePollOptionBillReminder => '납부 기한 알림';
+
+  @override
+  String get featurePollOptionSync => '동기화';
 }

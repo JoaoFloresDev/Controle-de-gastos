@@ -768,4 +768,64 @@ class AppLocalizationsRo extends AppLocalizations {
 
   @override
   String get planMonthly => 'Lunar';
+
+  @override
+  String get featurePollTitle => 'Ce vrei să vezi mai întâi?';
+
+  @override
+  String get featurePollSubtitle =>
+      'O atingere e de ajuns. Cei care o folosesc decid ce urmează.';
+
+  @override
+  String get featurePollOther => 'Altceva…';
+
+  @override
+  String get featurePollClose => 'Închide';
+
+  @override
+  String get featurePollThanksTitle => 'Am primit, mulțumim!';
+
+  @override
+  String get featurePollThanksBody =>
+      'Răspunsul tău contează pentru următoarea versiune.';
+
+  @override
+  String get suggestIdeaRow => 'Sugerează o idee';
+
+  @override
+  String get suggestIdeaTitle => 'Ajută-ne să decidem ce urmează';
+
+  @override
+  String get suggestIdeaSubtitle =>
+      'Citim fiecare sugestie. Cele mai bune ajung în versiunile următoare.';
+
+  @override
+  String get suggestIdeaPlaceholder =>
+      'Spune-ne ce ar face diferența în ziua ta';
+
+  @override
+  String get suggestIdeaSend => 'Trimite ideea';
+
+  @override
+  String get suggestIdeaCancel => 'Anulează';
+
+  @override
+  String get suggestIdeaSuccessBody =>
+      'Ideea ta e pe listă. Dacă ajunge într-o versiune, afli aici, în aplicație.';
+
+  @override
+  String get suggestIdeaError =>
+      'Nu s-a putut trimite acum. Textul tău e tot aici.';
+
+  @override
+  String get featurePollMore => 'Mai multe';
+
+  @override
+  String get featurePollOptionExportExcelPdf => 'Export în Excel și PDF';
+
+  @override
+  String get featurePollOptionBillReminder => 'Aviz pentru facturi scadente';
+
+  @override
+  String get featurePollOptionSync => 'Sincronizare';
 }

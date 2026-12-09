@@ -93,7 +93,7 @@ import 'app_localizations_zh.dart';
 /// property.
 abstract class AppLocalizations {
   AppLocalizations(String locale)
-      : localeName = intl.Intl.canonicalizedLocale(locale.toString());
+    : localeName = intl.Intl.canonicalizedLocale(locale.toString());
 
   final String localeName;
 
@@ -116,11 +116,11 @@ abstract class AppLocalizations {
   /// of delegates is preferred or required.
   static const List<LocalizationsDelegate<dynamic>> localizationsDelegates =
       <LocalizationsDelegate<dynamic>>[
-    delegate,
-    GlobalMaterialLocalizations.delegate,
-    GlobalCupertinoLocalizations.delegate,
-    GlobalWidgetsLocalizations.delegate,
-  ];
+        delegate,
+        GlobalMaterialLocalizations.delegate,
+        GlobalCupertinoLocalizations.delegate,
+        GlobalWidgetsLocalizations.delegate,
+      ];
 
   /// A list of this localizations delegate's supported locales.
   static const List<Locale> supportedLocales = <Locale>[
@@ -155,7 +155,7 @@ abstract class AppLocalizations {
     Locale('tr'),
     Locale('uk'),
     Locale('vi'),
-    Locale('zh')
+    Locale('zh'),
   ];
 
   /// No description provided for @transaction.
@@ -1615,6 +1615,114 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Monthly'**
   String get planMonthly;
+
+  /// No description provided for @featurePollTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'What do you want to see first?'**
+  String get featurePollTitle;
+
+  /// No description provided for @featurePollSubtitle.
+  ///
+  /// In en, this message translates to:
+  /// **'One tap answers. The people who use it decide what comes next.'**
+  String get featurePollSubtitle;
+
+  /// No description provided for @featurePollOther.
+  ///
+  /// In en, this message translates to:
+  /// **'Something else…'**
+  String get featurePollOther;
+
+  /// No description provided for @featurePollClose.
+  ///
+  /// In en, this message translates to:
+  /// **'Close'**
+  String get featurePollClose;
+
+  /// No description provided for @featurePollThanksTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Got it, thank you!'**
+  String get featurePollThanksTitle;
+
+  /// No description provided for @featurePollThanksBody.
+  ///
+  /// In en, this message translates to:
+  /// **'Your answer counts toward the next version.'**
+  String get featurePollThanksBody;
+
+  /// No description provided for @suggestIdeaRow.
+  ///
+  /// In en, this message translates to:
+  /// **'Suggest an idea'**
+  String get suggestIdeaRow;
+
+  /// No description provided for @suggestIdeaTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Help decide what\'s next'**
+  String get suggestIdeaTitle;
+
+  /// No description provided for @suggestIdeaSubtitle.
+  ///
+  /// In en, this message translates to:
+  /// **'We read every suggestion. The best ones make it into future versions.'**
+  String get suggestIdeaSubtitle;
+
+  /// No description provided for @suggestIdeaPlaceholder.
+  ///
+  /// In en, this message translates to:
+  /// **'Tell us what would make a difference in your day'**
+  String get suggestIdeaPlaceholder;
+
+  /// No description provided for @suggestIdeaSend.
+  ///
+  /// In en, this message translates to:
+  /// **'Send idea'**
+  String get suggestIdeaSend;
+
+  /// No description provided for @suggestIdeaCancel.
+  ///
+  /// In en, this message translates to:
+  /// **'Cancel'**
+  String get suggestIdeaCancel;
+
+  /// No description provided for @suggestIdeaSuccessBody.
+  ///
+  /// In en, this message translates to:
+  /// **'Your idea is on the list. If it makes it into a version, you\'ll hear about it here in the app.'**
+  String get suggestIdeaSuccessBody;
+
+  /// No description provided for @suggestIdeaError.
+  ///
+  /// In en, this message translates to:
+  /// **'Couldn\'t send it right now. Your text is still here.'**
+  String get suggestIdeaError;
+
+  /// No description provided for @featurePollMore.
+  ///
+  /// In en, this message translates to:
+  /// **'More'**
+  String get featurePollMore;
+
+  /// No description provided for @featurePollOptionExportExcelPdf.
+  ///
+  /// In en, this message translates to:
+  /// **'Export to Excel and PDF'**
+  String get featurePollOptionExportExcelPdf;
+
+  /// No description provided for @featurePollOptionBillReminder.
+  ///
+  /// In en, this message translates to:
+  /// **'Bill due reminders'**
+  String get featurePollOptionBillReminder;
+
+  /// No description provided for @featurePollOptionSync.
+  ///
+  /// In en, this message translates to:
+  /// **'Sync'**
+  String get featurePollOptionSync;
 }
 
 class _AppLocalizationsDelegate
@@ -1628,39 +1736,39 @@ class _AppLocalizationsDelegate
 
   @override
   bool isSupported(Locale locale) => <String>[
-        'ar',
-        'ca',
-        'cs',
-        'da',
-        'de',
-        'el',
-        'en',
-        'es',
-        'fi',
-        'fr',
-        'he',
-        'hi',
-        'hr',
-        'hu',
-        'id',
-        'it',
-        'ja',
-        'ko',
-        'ms',
-        'nb',
-        'nl',
-        'pl',
-        'pt',
-        'ro',
-        'ru',
-        'sk',
-        'sv',
-        'th',
-        'tr',
-        'uk',
-        'vi',
-        'zh'
-      ].contains(locale.languageCode);
+    'ar',
+    'ca',
+    'cs',
+    'da',
+    'de',
+    'el',
+    'en',
+    'es',
+    'fi',
+    'fr',
+    'he',
+    'hi',
+    'hr',
+    'hu',
+    'id',
+    'it',
+    'ja',
+    'ko',
+    'ms',
+    'nb',
+    'nl',
+    'pl',
+    'pt',
+    'ro',
+    'ru',
+    'sk',
+    'sv',
+    'th',
+    'tr',
+    'uk',
+    'vi',
+    'zh',
+  ].contains(locale.languageCode);
 
   @override
   bool shouldReload(_AppLocalizationsDelegate old) => false;
@@ -1736,8 +1844,9 @@ AppLocalizations lookupAppLocalizations(Locale locale) {
   }
 
   throw FlutterError(
-      'AppLocalizations.delegate failed to load unsupported locale "$locale". This is likely '
-      'an issue with the localizations generation tool. Please file an issue '
-      'on GitHub with a reproducible sample app and the gen-l10n configuration '
-      'that was used.');
+    'AppLocalizations.delegate failed to load unsupported locale "$locale". This is likely '
+    'an issue with the localizations generation tool. Please file an issue '
+    'on GitHub with a reproducible sample app and the gen-l10n configuration '
+    'that was used.',
+  );
 }

@@ -765,4 +765,63 @@ class AppLocalizationsSk extends AppLocalizations {
 
   @override
   String get planMonthly => 'Mesačne';
+
+  @override
+  String get featurePollTitle => 'Čo chcete vidieť ako prvé?';
+
+  @override
+  String get featurePollSubtitle =>
+      'Stačí jedno ťuknutie. O tom, čo príde ďalej, rozhodujú používatelia.';
+
+  @override
+  String get featurePollOther => 'Niečo iné…';
+
+  @override
+  String get featurePollClose => 'Zavrieť';
+
+  @override
+  String get featurePollThanksTitle => 'Prijaté, ďakujeme!';
+
+  @override
+  String get featurePollThanksBody =>
+      'Vaša odpoveď sa započíta do ďalšej verzie.';
+
+  @override
+  String get suggestIdeaRow => 'Navrhnúť nápad';
+
+  @override
+  String get suggestIdeaTitle => 'Pomôžte rozhodnúť, čo príde ďalej';
+
+  @override
+  String get suggestIdeaSubtitle =>
+      'Čítame každý návrh. Tie najlepšie sa dostanú do ďalších verzií.';
+
+  @override
+  String get suggestIdeaPlaceholder => 'Napíšte, čo by vám uľahčilo každý deň';
+
+  @override
+  String get suggestIdeaSend => 'Odoslať nápad';
+
+  @override
+  String get suggestIdeaCancel => 'Zrušiť';
+
+  @override
+  String get suggestIdeaSuccessBody =>
+      'Váš nápad je na zozname. Ak sa dostane do verzie, dozviete sa to tu v aplikácii.';
+
+  @override
+  String get suggestIdeaError =>
+      'Teraz sa to nepodarilo odoslať. Váš text tu zostáva.';
+
+  @override
+  String get featurePollMore => 'Viac';
+
+  @override
+  String get featurePollOptionExportExcelPdf => 'Export do Excelu a PDF';
+
+  @override
+  String get featurePollOptionBillReminder => 'Upozornenie na splatné účty';
+
+  @override
+  String get featurePollOptionSync => 'Synchronizácia';
 }

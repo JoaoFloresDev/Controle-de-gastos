@@ -736,4 +736,58 @@ class AppLocalizationsZh extends AppLocalizations {
 
   @override
   String get planMonthly => 'Monthly';
+
+  @override
+  String get featurePollTitle => '你最想先看到什么？';
+
+  @override
+  String get featurePollSubtitle => '点一下就能回答。下一步做什么，由用户决定。';
+
+  @override
+  String get featurePollOther => '其他…';
+
+  @override
+  String get featurePollClose => '关闭';
+
+  @override
+  String get featurePollThanksTitle => '已收到，谢谢！';
+
+  @override
+  String get featurePollThanksBody => '你的回答会计入下一个版本。';
+
+  @override
+  String get suggestIdeaRow => '提个建议';
+
+  @override
+  String get suggestIdeaTitle => '帮我们决定接下来做什么';
+
+  @override
+  String get suggestIdeaSubtitle => '每条建议我们都会看。最好的会出现在之后的版本里。';
+
+  @override
+  String get suggestIdeaPlaceholder => '说说什么能让你的日常更方便';
+
+  @override
+  String get suggestIdeaSend => '发送建议';
+
+  @override
+  String get suggestIdeaCancel => '取消';
+
+  @override
+  String get suggestIdeaSuccessBody => '你的建议已在清单上。如果被做进某个版本，你会在应用里看到。';
+
+  @override
+  String get suggestIdeaError => '暂时无法发送。你写的内容还在。';
+
+  @override
+  String get featurePollMore => '更多';
+
+  @override
+  String get featurePollOptionExportExcelPdf => '导出为 Excel 和 PDF';
+
+  @override
+  String get featurePollOptionBillReminder => '账单到期提醒';
+
+  @override
+  String get featurePollOptionSync => '同步';
 }

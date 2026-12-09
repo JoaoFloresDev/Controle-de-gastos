@@ -765,4 +765,64 @@ class AppLocalizationsNb extends AppLocalizations {
 
   @override
   String get planMonthly => 'Månedlig';
+
+  @override
+  String get featurePollTitle => 'Hva vil du se først?';
+
+  @override
+  String get featurePollSubtitle =>
+      'Ett trykk holder. De som bruker appen, bestemmer hva som kommer.';
+
+  @override
+  String get featurePollOther => 'Noe annet…';
+
+  @override
+  String get featurePollClose => 'Lukk';
+
+  @override
+  String get featurePollThanksTitle => 'Mottatt, takk!';
+
+  @override
+  String get featurePollThanksBody =>
+      'Svaret ditt teller med til neste versjon.';
+
+  @override
+  String get suggestIdeaRow => 'Foreslå en idé';
+
+  @override
+  String get suggestIdeaTitle => 'Hjelp oss å bestemme hva som kommer';
+
+  @override
+  String get suggestIdeaSubtitle =>
+      'Vi leser hvert forslag. De beste kommer med i de neste versjonene.';
+
+  @override
+  String get suggestIdeaPlaceholder =>
+      'Fortell hva som ville gjort en forskjell i hverdagen din';
+
+  @override
+  String get suggestIdeaSend => 'Send idé';
+
+  @override
+  String get suggestIdeaCancel => 'Avbryt';
+
+  @override
+  String get suggestIdeaSuccessBody =>
+      'Ideen din står på listen. Kommer den med i en versjon, får du vite det her i appen.';
+
+  @override
+  String get suggestIdeaError =>
+      'Kunne ikke sendes nå. Teksten din er fortsatt her.';
+
+  @override
+  String get featurePollMore => 'Mer';
+
+  @override
+  String get featurePollOptionExportExcelPdf => 'Eksport til Excel og PDF';
+
+  @override
+  String get featurePollOptionBillReminder => 'Påminnelse om regninger';
+
+  @override
+  String get featurePollOptionSync => 'Synkronisering';
 }

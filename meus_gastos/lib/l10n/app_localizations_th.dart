@@ -757,4 +757,62 @@ class AppLocalizationsTh extends AppLocalizations {
 
   @override
   String get planMonthly => 'รายเดือน';
+
+  @override
+  String get featurePollTitle => 'อยากเห็นอะไรก่อน?';
+
+  @override
+  String get featurePollSubtitle =>
+      'แตะครั้งเดียวก็ตอบได้ ผู้ใช้เป็นคนเลือกว่าจะมีอะไรต่อไป';
+
+  @override
+  String get featurePollOther => 'อย่างอื่น…';
+
+  @override
+  String get featurePollClose => 'ปิด';
+
+  @override
+  String get featurePollThanksTitle => 'ได้รับแล้ว ขอบคุณ!';
+
+  @override
+  String get featurePollThanksBody => 'คำตอบของคุณจะถูกนับในเวอร์ชันถัดไป';
+
+  @override
+  String get suggestIdeaRow => 'เสนอไอเดีย';
+
+  @override
+  String get suggestIdeaTitle => 'ช่วยเลือกว่าจะมีอะไรต่อไป';
+
+  @override
+  String get suggestIdeaSubtitle =>
+      'เราอ่านทุกข้อเสนอ ข้อที่ดีที่สุดจะได้อยู่ในเวอร์ชันถัดไป';
+
+  @override
+  String get suggestIdeaPlaceholder =>
+      'เล่าให้ฟังว่าอะไรจะช่วยให้แต่ละวันง่ายขึ้น';
+
+  @override
+  String get suggestIdeaSend => 'ส่งไอเดีย';
+
+  @override
+  String get suggestIdeaCancel => 'ยกเลิก';
+
+  @override
+  String get suggestIdeaSuccessBody =>
+      'ไอเดียของคุณอยู่ในรายการแล้ว ถ้าได้อยู่ในเวอร์ชันไหน คุณจะรู้ได้ที่นี่ในแอป';
+
+  @override
+  String get suggestIdeaError => 'ส่งไม่ได้ในตอนนี้ ข้อความของคุณยังอยู่';
+
+  @override
+  String get featurePollMore => 'เพิ่มเติม';
+
+  @override
+  String get featurePollOptionExportExcelPdf => 'ส่งออกเป็น Excel และ PDF';
+
+  @override
+  String get featurePollOptionBillReminder => 'แจ้งเตือนบิลใกล้ครบกำหนด';
+
+  @override
+  String get featurePollOptionSync => 'ซิงค์';
 }

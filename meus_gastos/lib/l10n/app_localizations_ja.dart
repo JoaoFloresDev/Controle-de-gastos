@@ -736,4 +736,59 @@ class AppLocalizationsJa extends AppLocalizations {
 
   @override
   String get planMonthly => 'Monthly';
+
+  @override
+  String get featurePollTitle => 'まず何が欲しいですか？';
+
+  @override
+  String get featurePollSubtitle => 'タップひとつで回答完了。次に何を作るかは、使う人が決めます。';
+
+  @override
+  String get featurePollOther => 'その他…';
+
+  @override
+  String get featurePollClose => '閉じる';
+
+  @override
+  String get featurePollThanksTitle => '受け取りました。ありがとうございます！';
+
+  @override
+  String get featurePollThanksBody => '回答は次のバージョンづくりに活かします。';
+
+  @override
+  String get suggestIdeaRow => 'アイデアを提案';
+
+  @override
+  String get suggestIdeaTitle => '次に作るものを一緒に決めましょう';
+
+  @override
+  String get suggestIdeaSubtitle => 'いただいた提案はすべて読んでいます。良いものは今後のバージョンに入ります。';
+
+  @override
+  String get suggestIdeaPlaceholder => '毎日がもっと便利になるアイデアを教えてください';
+
+  @override
+  String get suggestIdeaSend => 'アイデアを送る';
+
+  @override
+  String get suggestIdeaCancel => 'キャンセル';
+
+  @override
+  String get suggestIdeaSuccessBody =>
+      'アイデアはリストに入りました。バージョンに採用されたら、このアプリでお知らせします。';
+
+  @override
+  String get suggestIdeaError => '今は送信できませんでした。入力した文章は残っています。';
+
+  @override
+  String get featurePollMore => 'その他';
+
+  @override
+  String get featurePollOptionExportExcelPdf => 'ExcelとPDFに書き出し';
+
+  @override
+  String get featurePollOptionBillReminder => '支払期限のお知らせ';
+
+  @override
+  String get featurePollOptionSync => '同期';
 }

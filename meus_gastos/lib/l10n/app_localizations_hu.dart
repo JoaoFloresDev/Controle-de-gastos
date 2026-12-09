@@ -770,4 +770,64 @@ class AppLocalizationsHu extends AppLocalizations {
 
   @override
   String get planMonthly => 'Havi';
+
+  @override
+  String get featurePollTitle => 'Mit szeretnél először látni?';
+
+  @override
+  String get featurePollSubtitle =>
+      'Egy koppintás elég. A felhasználók döntik el, mi jön ezután.';
+
+  @override
+  String get featurePollOther => 'Valami mást…';
+
+  @override
+  String get featurePollClose => 'Bezárás';
+
+  @override
+  String get featurePollThanksTitle => 'Megkaptuk, köszönjük!';
+
+  @override
+  String get featurePollThanksBody =>
+      'A válaszod számít a következő verziónál.';
+
+  @override
+  String get suggestIdeaRow => 'Ötlet beküldése';
+
+  @override
+  String get suggestIdeaTitle => 'Segíts eldönteni, mi jöjjön';
+
+  @override
+  String get suggestIdeaSubtitle =>
+      'Minden javaslatot elolvasunk. A legjobbak bekerülnek a következő verziókba.';
+
+  @override
+  String get suggestIdeaPlaceholder =>
+      'Írd meg, mi könnyítené meg a mindennapjaidat';
+
+  @override
+  String get suggestIdeaSend => 'Ötlet küldése';
+
+  @override
+  String get suggestIdeaCancel => 'Mégsem';
+
+  @override
+  String get suggestIdeaSuccessBody =>
+      'Az ötleted listára került. Ha bekerül egy verzióba, itt az appban értesülsz róla.';
+
+  @override
+  String get suggestIdeaError =>
+      'Most nem sikerült elküldeni. A szöveged megmaradt.';
+
+  @override
+  String get featurePollMore => 'Továbbiak';
+
+  @override
+  String get featurePollOptionExportExcelPdf => 'Exportálás Excelbe és PDF-be';
+
+  @override
+  String get featurePollOptionBillReminder => 'Emlékeztető a lejáró számlákra';
+
+  @override
+  String get featurePollOptionSync => 'Szinkronizálás';
 }

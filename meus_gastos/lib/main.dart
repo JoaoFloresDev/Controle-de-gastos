@@ -18,6 +18,7 @@ import 'package:meus_gastos/services/ProManeger.dart';
 import 'package:meus_gastos/services/firebase/FirebaseServiceSingleton.dart';
 import 'package:firebase_crashlytics/firebase_crashlytics.dart';
 import 'package:meus_gastos/services/AnalyticsService.dart';
+import 'package:meus_gastos/feature_poll/mg_feature_poll.dart';
 import 'package:meus_gastos/controllers/Onboarding/OnboardingScreen.dart';
 import 'package:meus_gastos/controllers/Purchase/ProModal.dart';
 import 'package:shared_preferences/shared_preferences.dart';
@@ -53,6 +54,8 @@ void main() async {
   }
   // inicializa a ponte com o widget nativo de adição rápida (App Group)
   await WidgetBridge.init();
+  // One-tap feature poll (card #375): analytics hook + the session record behind its rule.
+  await startMgFeaturePoll();
   final prefs = await SharedPreferences.getInstance();
   final hasSeenOnboarding =
       prefs.getBool(OnboardingScreen.hasSeenKey) ?? false;

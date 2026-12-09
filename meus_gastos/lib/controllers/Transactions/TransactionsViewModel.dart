@@ -1,5 +1,6 @@
 import 'package:flutter/cupertino.dart';
 import 'package:in_app_review/in_app_review.dart';
+import 'package:meus_gastos/feature_poll/feature_poll.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 import 'package:meus_gastos/ViewsModelsGerais/SyncViewModel.dart';
 import 'package:meus_gastos/ViewsModelsGerais/addCardViewModel.dart';
@@ -73,12 +74,15 @@ class TransactionsViewModel extends ChangeNotifier {
     final prefs = await SharedPreferences.getInstance();
     final alreadyRequested = prefs.getBool('review_requested') ?? false;
     if (alreadyRequested) return;
+    // A session that showed the feature poll leaves the review ask for the next add.
+    if (FeaturePollService.instance.isCardVisibleThisSession) return;
 
     final count = (prefs.getInt('add_card_count') ?? 0) + 1;
     await prefs.setInt('add_card_count', count);
 
     if (count == 5) {
       await prefs.setBool('review_requested', true);
+      FeaturePollService.instance.noteReviewRequested();
       final inAppReview = InAppReview.instance;
       if (await inAppReview.isAvailable()) {
         inAppReview.requestReview();

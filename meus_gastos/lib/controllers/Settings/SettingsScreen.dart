@@ -14,6 +14,7 @@ import 'package:meus_gastos/controllers/RecurrentExpense/RecurrentExpenseScreen.
 import 'package:meus_gastos/designSystem/Constants/AppColors.dart';
 import 'package:meus_gastos/l10n/app_localizations.dart';
 import 'package:meus_gastos/services/ProManeger.dart';
+import 'package:meus_gastos/feature_poll/mg_feature_poll.dart';
 import 'package:in_app_review/in_app_review.dart';
 import 'package:provider/provider.dart';
 
@@ -68,6 +69,9 @@ class SettingsScreenCompact extends StatelessWidget {
 
                       // Opções
                       _buildOptionsCard(context),
+
+                      const SizedBox(height: 16),
+                      const MgSuggestIdeaCard(),
 
                       const SizedBox(height: 32),
                     ],

@@ -767,4 +767,64 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String get planMonthly => 'Hàng tháng';
+
+  @override
+  String get featurePollTitle => 'Bạn muốn thấy điều gì trước?';
+
+  @override
+  String get featurePollSubtitle =>
+      'Chỉ một chạm là xong. Người dùng quyết định điều gì đến tiếp theo.';
+
+  @override
+  String get featurePollOther => 'Điều khác…';
+
+  @override
+  String get featurePollClose => 'Đóng';
+
+  @override
+  String get featurePollThanksTitle => 'Đã nhận, cảm ơn bạn!';
+
+  @override
+  String get featurePollThanksBody =>
+      'Câu trả lời của bạn được tính cho phiên bản tiếp theo.';
+
+  @override
+  String get suggestIdeaRow => 'Đề xuất ý tưởng';
+
+  @override
+  String get suggestIdeaTitle => 'Giúp chọn điều gì đến tiếp theo';
+
+  @override
+  String get suggestIdeaSubtitle =>
+      'Chúng tôi đọc từng góp ý. Những ý hay nhất sẽ có trong các phiên bản tới.';
+
+  @override
+  String get suggestIdeaPlaceholder =>
+      'Cho chúng tôi biết điều gì sẽ giúp ngày của bạn tốt hơn';
+
+  @override
+  String get suggestIdeaSend => 'Gửi ý tưởng';
+
+  @override
+  String get suggestIdeaCancel => 'Hủy';
+
+  @override
+  String get suggestIdeaSuccessBody =>
+      'Ý tưởng của bạn đã có trong danh sách. Nếu nó có trong một phiên bản, bạn sẽ biết ngay trong ứng dụng.';
+
+  @override
+  String get suggestIdeaError =>
+      'Chưa gửi được lúc này. Nội dung của bạn vẫn còn đây.';
+
+  @override
+  String get featurePollMore => 'Thêm';
+
+  @override
+  String get featurePollOptionExportExcelPdf => 'Xuất ra Excel và PDF';
+
+  @override
+  String get featurePollOptionBillReminder => 'Nhắc hóa đơn sắp đến hạn';
+
+  @override
+  String get featurePollOptionSync => 'Đồng bộ';
 }
