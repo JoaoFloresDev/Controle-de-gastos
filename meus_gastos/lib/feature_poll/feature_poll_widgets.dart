@@ -52,6 +52,10 @@ class _FeaturePollCardState extends State<FeaturePollCard> {
     _position?.removeListener(_checkVisible);
     _position = Scrollable.maybeOf(context)?.position;
     _position?.addListener(_checkVisible);
+    // Tabs in an IndexedStack stay laid out while hidden: re-check when this tab shows.
+    if (Visibility.of(context)) {
+      WidgetsBinding.instance.addPostFrameCallback((_) => _checkVisible());
+    }
   }
 
   @override
@@ -79,6 +83,8 @@ class _FeaturePollCardState extends State<FeaturePollCard> {
     if (!mounted || _service.isCardVisibleThisSession) return;
     // A route pushed over the tab (paywall, detail, sheet) hides the card.
     if (!(ModalRoute.of(context)?.isCurrent ?? true)) return;
+    // A hidden tab of an IndexedStack (laid out, not painted) is not on screen.
+    if (!Visibility.of(context)) return;
     final box = context.findRenderObject() as RenderBox?;
     if (box == null || !box.hasSize || !box.attached) return;
     final top = box.localToGlobal(Offset.zero).dy;
