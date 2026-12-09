@@ -157,6 +157,10 @@ class FeaturePollService extends ChangeNotifier {
   factory FeaturePollService.forTesting() => FeaturePollService._();
 
   // Storage keys (same names as the Swift kit).
+  /// Capture builds only (`--dart-define=FEATURE_POLL_PREVIEW=true`): the card opens regardless
+  /// of the rule, for screenshots / UX review. Store builds never define it.
+  static const bool previewBuild = bool.fromEnvironment('FEATURE_POLL_PREVIEW');
+
   static const String useDaysKey = 'gck.poll.useDays';
   static const String firstUseKey = 'gck.poll.firstUse';
   static const String lastVersionKey = 'gck.poll.lastVersion';
@@ -249,6 +253,7 @@ class FeaturePollService extends ChangeNotifier {
   bool shouldShow(String pollId, {required bool isBlocked, DateTime? now}) {
     if (_prefs == null || phase == FeaturePollPhase.closed) return false;
     if (isCardVisibleThisSession) return !isBlocked || phase == FeaturePollPhase.thanks;
+    if (previewBuild) return !isBlocked;
     return FeaturePollRule.isEligible(
       distinctUseDays: distinctUseDays,
       daysSinceInstall: daysSinceInstall(now: now),
