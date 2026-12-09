@@ -594,8 +594,7 @@ class AppLocalizationsHi extends AppLocalizations {
   String get unlockPro => 'PRO अनलॉक करें';
 
   @override
-  String get proDescription =>
-      'असीमित फ़ीचर्स, कोई विज्ञापन नहीं और क्लाउड सिंक';
+  String get proDescription => 'लॉग इन करें और अपने खर्च क्लाउड में सिंक करें';
 
   @override
   String get subscribeNow => 'अभी सब्सक्राइब करें';

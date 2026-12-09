@@ -589,8 +589,7 @@ class AppLocalizationsIt extends AppLocalizations {
   String get unlockPro => 'Sblocca PRO';
 
   @override
-  String get proDescription =>
-      'Funzioni illimitate, senza pubblicità e sincronizzazione cloud';
+  String get proDescription => 'Accedi e sincronizza le tue spese nel cloud';
 
   @override
   String get subscribeNow => 'Abbonati ora';

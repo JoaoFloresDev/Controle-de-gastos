@@ -592,7 +592,7 @@ class AppLocalizationsCs extends AppLocalizations {
 
   @override
   String get proDescription =>
-      'Neomezené funkce, bez reklam a se synchronizací na cloud';
+      'Přihlaste se a synchronizujte své výdaje v cloudu';
 
   @override
   String get subscribeNow => 'Předplatit nyní';

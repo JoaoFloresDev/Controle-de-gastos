@@ -599,7 +599,7 @@ class AppLocalizationsCa extends AppLocalizations {
 
   @override
   String get proDescription =>
-      'Funcions il·limitades, sense anuncis i sincronització al núvol';
+      'Inicia sessió i sincronitza les teves despeses al núvol';
 
   @override
   String get subscribeNow => 'Subscriu-te ara';

@@ -582,7 +582,7 @@ class AppLocalizationsHe extends AppLocalizations {
   String get unlockPro => 'פתיחת PRO';
 
   @override
-  String get proDescription => 'תכונות ללא הגבלה, ללא פרסומות וסנכרון בענן';
+  String get proDescription => 'התחברו וסנכרנו את ההוצאות שלכם בענן';
 
   @override
   String get subscribeNow => 'הירשם עכשיו';

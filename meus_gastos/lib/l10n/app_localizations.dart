@@ -1277,7 +1277,7 @@ abstract class AppLocalizations {
   /// No description provided for @proDescription.
   ///
   /// In en, this message translates to:
-  /// **'Unlimited features, no ads and cloud sync'**
+  /// **'Log in and sync your expenses to the cloud'**
   String get proDescription;
 
   /// No description provided for @subscribeNow.

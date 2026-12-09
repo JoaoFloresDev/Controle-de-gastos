@@ -596,8 +596,7 @@ class AppLocalizationsPl extends AppLocalizations {
   String get unlockPro => 'Odblokuj PRO';
 
   @override
-  String get proDescription =>
-      'Nielimitowane funkcje, brak reklam i synchronizacja z chmurą';
+  String get proDescription => 'Zaloguj się i synchronizuj wydatki w chmurze';
 
   @override
   String get subscribeNow => 'Subskrybuj teraz';

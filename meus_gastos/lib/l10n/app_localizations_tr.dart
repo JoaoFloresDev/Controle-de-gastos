@@ -588,7 +588,7 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String get proDescription =>
-      'Sınırsız özellik, reklamsız ve bulut senkronizasyon';
+      'Giriş yapın ve harcamalarınızı buluta senkronize edin';
 
   @override
   String get subscribeNow => 'Hemen abone ol';

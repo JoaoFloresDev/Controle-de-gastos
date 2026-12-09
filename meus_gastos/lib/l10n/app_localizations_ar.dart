@@ -577,7 +577,7 @@ class AppLocalizationsAr extends AppLocalizations {
   String get unlockPro => 'فتح PRO';
 
   @override
-  String get proDescription => 'ميزات غير محدودة، بدون إعلانات، ومزامنة سحابية';
+  String get proDescription => 'سجّل الدخول وزامن مصاريفك في السحابة';
 
   @override
   String get subscribeNow => 'اشترك الآن';

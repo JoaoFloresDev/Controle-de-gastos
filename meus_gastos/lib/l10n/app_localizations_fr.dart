@@ -598,7 +598,7 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String get proDescription =>
-      'Fonctionnalités illimitées, sans pub et sync cloud';
+      'Connectez-vous et synchronisez vos dépenses dans le cloud';
 
   @override
   String get subscribeNow => 'S\'abonner maintenant';

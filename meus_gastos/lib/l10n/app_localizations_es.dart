@@ -593,7 +593,7 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get proDescription =>
-      'Funciones ilimitadas, sin anuncios y sincronización en la nube';
+      'Inicia sesión y sincroniza tus gastos en la nube';
 
   @override
   String get subscribeNow => 'Suscribirse ahora';

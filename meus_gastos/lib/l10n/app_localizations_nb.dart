@@ -591,8 +591,7 @@ class AppLocalizationsNb extends AppLocalizations {
   String get unlockPro => 'Lås opp PRO';
 
   @override
-  String get proDescription =>
-      'Ubegrensede funksjoner, ingen reklame og skysynkronisering';
+  String get proDescription => 'Logg inn og synkroniser utgiftene dine i skyen';
 
   @override
   String get subscribeNow => 'Abonner nå';

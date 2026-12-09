@@ -595,8 +595,7 @@ class AppLocalizationsUk extends AppLocalizations {
   String get unlockPro => 'Розблокувати PRO';
 
   @override
-  String get proDescription =>
-      'Безлімітні функції, без реклами та хмарна синхронізація';
+  String get proDescription => 'Увійдіть і синхронізуйте витрати з хмарою';
 
   @override
   String get subscribeNow => 'Оформити підписку';

@@ -590,8 +590,7 @@ class AppLocalizationsSv extends AppLocalizations {
   String get unlockPro => 'Lås upp PRO';
 
   @override
-  String get proDescription =>
-      'Obegränsade funktioner, reklamfritt och molnsynkronisering';
+  String get proDescription => 'Logga in och synka dina utgifter till molnet';
 
   @override
   String get subscribeNow => 'Prenumerera nu';

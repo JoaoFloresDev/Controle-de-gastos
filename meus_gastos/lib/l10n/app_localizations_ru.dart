@@ -593,8 +593,7 @@ class AppLocalizationsRu extends AppLocalizations {
   String get unlockPro => 'Разблокировать PRO';
 
   @override
-  String get proDescription =>
-      'Безлимитные функции, без рекламы и с облачной синхронизацией';
+  String get proDescription => 'Войдите и синхронизируйте расходы с облаком';
 
   @override
   String get subscribeNow => 'Оформить подписку';

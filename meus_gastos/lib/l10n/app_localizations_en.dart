@@ -592,7 +592,7 @@ class AppLocalizationsEn extends AppLocalizations {
   String get unlockPro => 'Unlock PRO';
 
   @override
-  String get proDescription => 'Unlimited features, no ads and cloud sync';
+  String get proDescription => 'Log in and sync your expenses to the cloud';
 
   @override
   String get subscribeNow => 'Subscribe Now';

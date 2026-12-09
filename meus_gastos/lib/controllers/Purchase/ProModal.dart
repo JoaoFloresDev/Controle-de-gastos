@@ -373,6 +373,8 @@ class _ProModalState extends State<ProModal> {
                       ),
                       child: Column(
                         children: [
+                          // Never "no ads" as a benefit (lab rule; the app
+                          // has no ads).
                           _buildFeatureRow(
                             icon: Icons.file_download_outlined,
                             title: l.exportToExcelOrPdf,
@@ -384,8 +386,8 @@ class _ProModalState extends State<ProModal> {
                           ),
                           const SizedBox(height: 14),
                           _buildFeatureRow(
-                            icon: Icons.block_rounded,
-                            title: l.adFreeFeature,
+                            icon: Icons.sync_rounded,
+                            title: l.backupSyncDesc,
                           ),
                         ],
                       ),

@@ -594,7 +594,7 @@ class AppLocalizationsRo extends AppLocalizations {
 
   @override
   String get proDescription =>
-      'Funcții nelimitate, fără reclame și sincronizare cloud';
+      'Conectează-te și sincronizează-ți cheltuielile în cloud';
 
   @override
   String get subscribeNow => 'Abonează-te acum';

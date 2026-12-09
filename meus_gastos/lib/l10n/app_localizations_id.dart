@@ -590,8 +590,7 @@ class AppLocalizationsId extends AppLocalizations {
   String get unlockPro => 'Buka PRO';
 
   @override
-  String get proDescription =>
-      'Fitur tanpa batas, bebas iklan, dan sinkron cloud';
+  String get proDescription => 'Masuk dan sinkronkan pengeluaran Anda ke cloud';
 
   @override
   String get subscribeNow => 'Berlangganan sekarang';

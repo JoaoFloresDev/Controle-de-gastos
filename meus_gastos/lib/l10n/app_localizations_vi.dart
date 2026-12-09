@@ -594,7 +594,7 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String get proDescription =>
-      'Tính năng không giới hạn, không quảng cáo và đồng bộ đám mây';
+      'Đăng nhập và đồng bộ chi tiêu của bạn lên đám mây';
 
   @override
   String get subscribeNow => 'Đăng ký ngay';

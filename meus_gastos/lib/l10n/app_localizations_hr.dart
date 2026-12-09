@@ -597,7 +597,7 @@ class AppLocalizationsHr extends AppLocalizations {
 
   @override
   String get proDescription =>
-      'Neograničene mogućnosti, bez oglasa i sinkronizacija u oblaku';
+      'Prijavite se i sinkronizirajte svoje troškove u oblaku';
 
   @override
   String get subscribeNow => 'Pretplati se sada';

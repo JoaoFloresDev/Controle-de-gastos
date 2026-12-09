@@ -593,7 +593,7 @@ class AppLocalizationsSk extends AppLocalizations {
 
   @override
   String get proDescription =>
-      'Neobmedzené funkcie, bez reklám a cloudová synchronizácia';
+      'Prihláste sa a synchronizujte svoje výdavky v cloude';
 
   @override
   String get subscribeNow => 'Predplatiť teraz';

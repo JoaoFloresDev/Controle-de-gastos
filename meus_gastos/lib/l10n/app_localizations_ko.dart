@@ -568,7 +568,7 @@ class AppLocalizationsKo extends AppLocalizations {
   String get unlockPro => 'PRO 잠금 해제';
 
   @override
-  String get proDescription => '무제한 기능, 광고 없음, 클라우드 동기화';
+  String get proDescription => '로그인하고 지출을 클라우드에 동기화하세요';
 
   @override
   String get subscribeNow => '지금 구독하기';

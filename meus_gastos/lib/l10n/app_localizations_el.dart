@@ -598,7 +598,7 @@ class AppLocalizationsEl extends AppLocalizations {
 
   @override
   String get proDescription =>
-      'Απεριόριστες δυνατότητες, χωρίς διαφημίσεις και συγχρονισμός στο cloud';
+      'Συνδεθείτε και συγχρονίστε τα έξοδά σας στο cloud';
 
   @override
   String get subscribeNow => 'Συνδρομή τώρα';

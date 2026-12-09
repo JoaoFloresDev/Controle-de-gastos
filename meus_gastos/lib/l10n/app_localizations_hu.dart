@@ -597,7 +597,7 @@ class AppLocalizationsHu extends AppLocalizations {
 
   @override
   String get proDescription =>
-      'Korlátlan funkciók, hirdetésmentesség és felhőszinkronizálás';
+      'Jelentkezz be, és szinkronizáld a kiadásaidat a felhőbe';
 
   @override
   String get subscribeNow => 'Előfizetés most';

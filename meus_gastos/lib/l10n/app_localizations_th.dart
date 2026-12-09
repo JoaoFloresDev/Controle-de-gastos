@@ -585,7 +585,7 @@ class AppLocalizationsTh extends AppLocalizations {
   String get unlockPro => 'ปลดล็อก PRO';
 
   @override
-  String get proDescription => 'ใช้งานฟีเจอร์ไม่จำกัด ไร้โฆษณา และซิงค์คลาวด์';
+  String get proDescription => 'เข้าสู่ระบบและซิงค์ค่าใช้จ่ายของคุณไปยังคลาวด์';
 
   @override
   String get subscribeNow => 'สมัครสมาชิกเลย';

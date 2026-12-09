@@ -600,7 +600,7 @@ class AppLocalizationsMs extends AppLocalizations {
 
   @override
   String get proDescription =>
-      'Ciri tanpa had, bebas iklan dan penyelarasan awan';
+      'Log masuk dan segerakkan perbelanjaan anda ke awan';
 
   @override
   String get subscribeNow => 'Langgan Sekarang';

@@ -567,7 +567,7 @@ class AppLocalizationsZh extends AppLocalizations {
   String get unlockPro => '解锁专业版';
 
   @override
-  String get proDescription => '无限功能、无广告、云同步';
+  String get proDescription => '登录并将支出同步到云端';
 
   @override
   String get subscribeNow => '立即订阅';

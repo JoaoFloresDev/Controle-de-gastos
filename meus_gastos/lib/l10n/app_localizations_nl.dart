@@ -596,7 +596,7 @@ class AppLocalizationsNl extends AppLocalizations {
 
   @override
   String get proDescription =>
-      'Onbeperkte functies, geen reclame en cloudsynchronisatie';
+      'Log in en synchroniseer je uitgaven in de cloud';
 
   @override
   String get subscribeNow => 'Nu abonneren';

@@ -567,7 +567,7 @@ class AppLocalizationsJa extends AppLocalizations {
   String get unlockPro => 'Proを解放';
 
   @override
-  String get proDescription => '無制限の機能、広告なし、クラウド同期';
+  String get proDescription => 'ログインして支出をクラウドに同期';
 
   @override
   String get subscribeNow => '今すぐ登録';

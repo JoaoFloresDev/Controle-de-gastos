@@ -586,8 +586,7 @@ class AppLocalizationsFi extends AppLocalizations {
   String get unlockPro => 'Avaa PRO';
 
   @override
-  String get proDescription =>
-      'Rajoittamattomat ominaisuudet, ei mainoksia ja pilvisynkronointi';
+  String get proDescription => 'Kirjaudu sisään ja synkronoi kulusi pilveen';
 
   @override
   String get subscribeNow => 'Tilaa nyt';

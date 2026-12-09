@@ -151,7 +151,9 @@ void main() {
       await tester.pumpAndSettle();
 
       final banned = RegExp(
-        r'trial|days free|best value|popular|gr[aá]tis|teste|melhor valor',
+        // Never "no ads" as a benefit: the app has no ads.
+        r'trial|days free|best value|popular|gr[aá]tis|teste|melhor valor'
+        r'|an[uú]ncio|\bads?\b|ad-free',
         caseSensitive: false,
       );
       final texts = tester
