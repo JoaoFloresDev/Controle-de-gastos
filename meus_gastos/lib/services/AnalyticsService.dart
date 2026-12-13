@@ -134,8 +134,22 @@ class AnalyticsService {
 
   Future<void> purchaseRestored() => logEvent('purchase_restored');
 
-  Future<void> purchaseFailed(String productId) =>
-      logEvent('purchase_fail', {'product_id': productId});
+  /// The user closed the App Store sheet: a cancel, never a failure.
+  Future<void> purchaseCancelled(String productId) =>
+      logEvent('purchase_cancelled', {'product_id': productId});
+
+  /// A purchase that failed, always with the store's error code.
+  Future<void> purchaseFailed(String productId, {String errorCode = 'unknown'}) async {
+    await logEvent('purchase_failed', {
+      'product_id': productId,
+      'error_code': errorCode,
+    });
+    await logEvent('purchase_fail', {'product_id': productId});   // legacy, one release
+  }
+
+  /// The plans could not be loaded (paywall shows "could not load plans").
+  Future<void> paywallProductsFailed(String errorCode) =>
+      logEvent('paywall_products_failed', {'error_code': errorCode});
 
   // MARK: - Onboarding
   Future<void> onboardingStarted() => logEvent('onboarding_start');

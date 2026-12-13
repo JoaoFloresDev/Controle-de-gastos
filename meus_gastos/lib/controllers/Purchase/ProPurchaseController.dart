@@ -5,6 +5,7 @@ import 'package:flutter/foundation.dart';
 import 'package:flutter/services.dart';
 import 'package:in_app_purchase/in_app_purchase.dart';
 import 'package:intl/intl.dart';
+import 'package:meus_gastos/controllers/Purchase/PurchaseEntitlement.dart';
 import 'package:meus_gastos/services/AnalyticsService.dart';
 import 'package:meus_gastos/services/StoreKitBootstrap.dart';
 import 'package:shared_preferences/shared_preferences.dart';
@@ -135,12 +136,18 @@ class ProPurchaseController extends ChangeNotifier {
     });
   }
 
+  /// Grants only: a stored Pro flag is never set back to false here, so users
+  /// who already have Pro keep it. Refunded, revoked or expired transactions
+  /// do not unlock (PurchaseEntitlement), and every pending one is finished.
+  @visibleForTesting
+  void handlePurchaseUpdates(List<PurchaseDetails> purchaseDetailsList) =>
+      _listenToPurchaseUpdated(purchaseDetailsList);
+
   void _listenToPurchaseUpdated(List<PurchaseDetails> purchaseDetailsList) {
     bool isPurchaseUpdated = false;
 
     for (var purchaseDetails in purchaseDetailsList) {
-      if (purchaseDetails.status == PurchaseStatus.purchased ||
-          purchaseDetails.status == PurchaseStatus.restored) {
+      if (PurchaseEntitlement.grantsAccess(purchaseDetails)) {
         if (purchaseDetails.status == PurchaseStatus.purchased) {
           AnalyticsService().purchaseCompleted(purchaseDetails.productID);
         } else {
@@ -155,7 +162,12 @@ class ProPurchaseController extends ChangeNotifier {
           saveIsPremiummonthly();
         }
       } else if (purchaseDetails.status == PurchaseStatus.error) {
-        AnalyticsService().purchaseFailed(purchaseDetails.productID);
+        AnalyticsService().purchaseFailed(
+          purchaseDetails.productID,
+          errorCode: purchaseDetails.error?.code ?? 'unknown',
+        );
+      } else if (purchaseDetails.status == PurchaseStatus.canceled) {
+        AnalyticsService().purchaseCancelled(purchaseDetails.productID);
       }
       if (purchaseDetails.pendingCompletePurchase) {
         unawaited(InAppPurchase.instance
@@ -198,20 +210,28 @@ class ProPurchaseController extends ChangeNotifier {
 
     ProductDetails? yearly;
     ProductDetails? monthly;
+    String failure = 'empty_response';
     try {
       final bool available = await InAppPurchase.instance.isAvailable();
       if (available) {
         final ProductDetailsResponse response = await InAppPurchase.instance
             .queryProductDetails({yearlyProId, monthlyProId});
+        if (response.error != null) failure = response.error!.code;
         if (response.error == null) {
           // Safe lookup: the store may return only one of the two plans
           // (Crashlytics c20c4994 — firstWhere threw "No element").
           yearly = _productById(response.productDetails, yearlyProId);
           monthly = _productById(response.productDetails, monthlyProId);
         }
+      } else {
+        failure = 'store_unavailable';
       }
     } catch (error, stack) {
+      failure = error is PlatformException ? error.code : 'exception';
       _reportStoreError(error, stack, 'query_products');
+    }
+    if (yearly == null && monthly == null) {
+      AnalyticsService().paywallProductsFailed(failure);
     }
 
     _update(() {
@@ -271,11 +291,15 @@ class ProPurchaseController extends ChangeNotifier {
           .buyNonConsumable(purchaseParam: purchaseParam);
     } catch (error, stack) {
       if (_isUserCancellation(error)) {
-        // User closed the App Store sheet: not an error, just stop loading.
+        // User closed the App Store sheet: a cancel, not a failure.
+        AnalyticsService().purchaseCancelled(productId);
         _endPurchaseAttempt(productId);
         return;
       }
-      AnalyticsService().purchaseFailed(productId);
+      AnalyticsService().purchaseFailed(
+        productId,
+        errorCode: error is PlatformException ? error.code : 'exception',
+      );
       _reportStoreError(error, stack, 'buy');
       _endPurchaseAttempt(productId);
     }
