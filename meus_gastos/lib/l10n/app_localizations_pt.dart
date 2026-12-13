@@ -317,7 +317,7 @@ class AppLocalizationsPt extends AppLocalizations {
   String get transactions => 'Transações';
 
   @override
-  String get dashboards => 'Graficos';
+  String get dashboards => 'Gráficos';
 
   @override
   String get calendar => 'Calendário';

@@ -1,3 +1,4 @@
+import 'dart:convert';
 import 'dart:async';
 import 'dart:io';
 import 'dart:ui' show PlatformDispatcher;
@@ -41,6 +42,7 @@ import 'package:provider/provider.dart';
 
 void main() async {
   WidgetsFlutterBinding.ensureInitialized();
+  await _seedShotDataIfRequested();
   SystemChrome.setSystemUIOverlayStyle(SystemUiOverlayStyle.light);
   // inapp
   await configureStoreKit();
@@ -51,7 +53,15 @@ void main() async {
     if (kDebugMode && Platform.environment['MG_SHOT_MODE'] == '1') {
       // 1440x900 lógico = 2880x1800 físico, exatamente o tamanho máximo de
       // screenshot de Mac da App Store.
-      setWindowFrame(const Rect.fromLTWH(60, 60, 1440, 900));
+      // MG_SHOT_SIZE=WxH picks a smaller logical window, so the UI reads
+      // bigger once the window fills the print.
+      final List<double> size = (Platform.environment['MG_SHOT_SIZE'] ?? '')
+          .split('x')
+          .map((v) => double.tryParse(v) ?? 0)
+          .toList();
+      final bool custom = size.length == 2 && size[0] >= 940 && size[1] >= 640;
+      setWindowFrame(Rect.fromLTWH(
+          60, 60, custom ? size[0] : 1440, custom ? size[1] : 900));
     }
   }
   // inicializa firebase
@@ -268,6 +278,13 @@ class MyHomePageState extends State<MyHomePage> with TickerProviderStateMixin {
     final int seconds =
         int.tryParse(Platform.environment['MG_SHOT_INTERVAL'] ?? '') ?? 5;
     int next = 1;
+    final int start =
+        int.tryParse(Platform.environment['MG_SHOT_START'] ?? '') ?? 0;
+    if (start > 0 && start < _tabScreenNames.length) {
+      WidgetsBinding.instance
+          .addPostFrameCallback((_) => _onTabSelected(start));
+      next = _tabScreenNames.length; // stay on the requested tab
+    }
     Timer.periodic(Duration(seconds: seconds), (timer) {
       if (!mounted || next >= _tabScreenNames.length) {
         timer.cancel();
@@ -532,4 +549,41 @@ class MyHomePageState extends State<MyHomePage> with TickerProviderStateMixin {
       ),
     );
   }
+}
+
+// MARK: - Screenshot tooling (debug only)
+
+/// `MG_SHOT_SEED` carries demo data for the store screenshots as JSON
+/// (`{"cards":[{amount,description,date,categoryId}],"budgets":[...]}`). The
+/// app writes it into its own preferences at boot, so the capture never has to
+/// touch the sandbox container from outside. Behind [kDebugMode]: gone in Release.
+Future<void> _seedShotDataIfRequested() async {
+  if (!kDebugMode) return;
+  final String? raw = Platform.environment['MG_SHOT_SEED'];
+  if (raw == null || raw.isEmpty) return;
+  final Map<String, dynamic> seed = jsonDecode(raw) as Map<String, dynamic>;
+  final SharedPreferences prefs = await SharedPreferences.getInstance();
+  final Map<String, dynamic> categories = {};
+  for (final String entry in prefs.getStringList('categories') ?? <String>[]) {
+    final Map<String, dynamic> cat = jsonDecode(entry) as Map<String, dynamic>;
+    categories[cat['id'] as String] = cat;
+  }
+  final List<Map<String, dynamic>> cards = [];
+  for (final dynamic c in seed['cards'] as List<dynamic>) {
+    final dynamic category = categories[c['categoryId']];
+    if (category == null) continue;
+    cards.add({
+      'id': 'demo-${cards.length}',
+      'amount': (c['amount'] as num).toDouble(),
+      'description': c['description'],
+      'date': c['date'],
+      'category': category,
+      'idFixoControl': '0',
+      'updatedAt': c['date'],
+      'deleted': false,
+    });
+  }
+  await prefs.setString('cardModels', jsonEncode(cards));
+  await prefs.setString('budgets', jsonEncode(seed['budgets']));
+  await prefs.setBool('gate.answeredYes', true);
 }

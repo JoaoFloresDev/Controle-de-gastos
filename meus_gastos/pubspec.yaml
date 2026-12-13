@@ -2,7 +2,7 @@ name: meus_gastos
 description: "A new Flutter project."
 publish_to: 'none'
 
-version: 45.4.1+45
+version: 45.4.2+46
 
 environment:
   sdk: '>=3.3.2 <4.0.0'

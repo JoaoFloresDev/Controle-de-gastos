@@ -1,0 +1,14 @@
+{
+ "pt": [["Controle seus gastos","em segundos"],["Saiba para onde","vai seu dinheiro"],["Sem susto no","fim do mês"],["Todos os gastos","em um só lugar"],["Veja seus gastos","dia a dia"]],
+ "en": [["Track expenses","in seconds"],["See where your","money goes"],["Stay on budget","every month"],["All your expenses","in one place"],["See your spending","day by day"]],
+ "es": [["Controla tus gastos","en segundos"],["Descubre en qué","se va tu dinero"],["Sin sustos a","fin de mes"],["Todos tus gastos","en un solo lugar"],["Mira tus gastos","día a día"]],
+ "fr": [["Suivez vos dépenses","en quelques secondes"],["Voyez où part","votre argent"],["Respectez votre","budget chaque mois"],["Toutes vos dépenses","au même endroit"],["Vos dépenses","jour après jour"]],
+ "de": [["Ausgaben erfassen","in Sekunden"],["Sieh, wohin dein","Geld fließt"],["Keine Überraschung","am Monatsende"],["Alle Ausgaben","an einem Ort"],["Deine Ausgaben","Tag für Tag"]],
+ "it": [["Registra le spese","in pochi secondi"],["Scopri dove vanno","i tuoi soldi"],["Nessuna sorpresa","a fine mese"],["Tutte le spese","in un solo posto"],["Le tue spese","giorno per giorno"]],
+ "ja": [["支出の記録が","数秒で完了"],["お金の行き先が","ひと目でわかる"],["月末に慌てない","カテゴリ別の予算"],["すべての支出を","ひとつの場所に"],["毎日の支出を","カレンダーで確認"]],
+ "ko": [["지출 기록을","단 몇 초 만에"],["돈이 어디로 가는지","한눈에 확인"],["월말에도","걱정 없는 예산"],["모든 지출을","한곳에서"],["매일의 지출을","달력으로 확인"]],
+ "zh": [["几秒钟","记下每笔支出"],["钱花在哪里","一目了然"],["按类别做预算","月底不再吃紧"],["所有支出","集中一处"],["每天花了多少","日历上一看便知"]],
+ "ar": [["سجّل مصاريفك","في ثوانٍ"],["اعرف أين","تذهب أموالك"],["لا مفاجآت","في نهاية الشهر"],["كل مصاريفك","في مكان واحد"],["تابع مصاريفك","يومًا بيوم"]],
+ "id": [["Catat pengeluaran","dalam hitungan detik"],["Lihat ke mana","uangmu pergi"],["Tanpa kaget","di akhir bulan"],["Semua pengeluaran","di satu tempat"],["Pengeluaranmu","hari demi hari"]],
+ "tr": [["Harcamalarını","saniyeler içinde kaydet"],["Paranın nereye","gittiğini gör"],["Ay sonunda","sürpriz yok"],["Tüm harcamaların","tek bir yerde"],["Harcamalarını","gün gün takip et"]]
+}

@@ -1,3 +1,6 @@
+import 'dart:io' show Platform;
+
+import 'package:flutter/foundation.dart' show kDebugMode;
 import 'package:intl/intl.dart';
 import 'package:meus_gastos/ViewsModelsGerais/addCardViewModel.dart';
 import 'package:meus_gastos/controllers/Calendar/ViewComponents/CalendarHeader.dart';
@@ -54,6 +57,11 @@ class _TransactionsScreanState extends State<TransactionsScrean> {
   void initState() {
     super.initState();
     currentDate = DateTime.now();
+    // Store-screenshot tooling (debug only): MG_SHOT_CALENDAR=1 opens the
+    // calendar view so the capture run can photograph it without a click.
+    if (kDebugMode && Platform.environment['MG_SHOT_CALENDAR'] == '1') {
+      calendarView = true;
+    }
     print("AAAAAAAAAAAAAAAAAAAAAAAAAA $currentDate");
     // Carrega dados iniciais após o primeiro frame
     WidgetsBinding.instance.addPostFrameCallback((_) {

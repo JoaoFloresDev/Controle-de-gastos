@@ -1,3 +1,4 @@
+import 'package:flutter/foundation.dart' show kDebugMode;
 import 'package:meus_gastos/l10n/app_localizations.dart';
 import 'dart:io';
 import 'package:flutter/cupertino.dart';
@@ -84,6 +85,13 @@ class HeaderCardState extends State<HeaderCard> with TickerProviderStateMixin {
       decimalSeparator: locale.languageCode == 'pt' ? ',' : '.',
       initialValue: 0.0,
     );
+    // Store-screenshot tooling (debug only): MG_SHOT_AMOUNT / MG_SHOT_DESC
+    // prefill the form so the capture shows an expense being logged.
+    final String? shotAmount = Platform.environment['MG_SHOT_AMOUNT'];
+    if (kDebugMode && shotAmount != null) {
+      valorController.updateValue(double.tryParse(shotAmount) ?? 0);
+      descricaoController.text = Platform.environment['MG_SHOT_DESC'] ?? '';
+    }
     lastDateSelected = DateTime.now();
   }
 

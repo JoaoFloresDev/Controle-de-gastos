@@ -589,7 +589,7 @@ class AppLocalizationsEs extends AppLocalizations {
   String get popularBadge => 'POPULAR';
 
   @override
-  String get settings => 'Settings';
+  String get settings => 'Ajustes';
 
   @override
   String get unlockPro => 'Desbloquea PRO';

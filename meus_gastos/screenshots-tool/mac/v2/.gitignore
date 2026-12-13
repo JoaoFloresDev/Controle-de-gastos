@@ -1,0 +1,6 @@
+raw/
+out/
+sheets/
+render
+winpid
+*.log
